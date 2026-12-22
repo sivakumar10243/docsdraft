@@ -1,0 +1,27 @@
+<!-- start custom head snippets -->
+
+{% if site.url contains "faveodemo.com" %}
+<!-- Demo site only: keep it out of search engines -->
+<meta name="robots" content="noindex, nofollow">
+{% endif %}
+
+<!-- Apply saved / system colour theme before first paint (avoids a flash) -->
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('fv-theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    } catch (e) {}
+  })();
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+
+<meta name="theme-color" content="#0284c7">
+<link rel="icon" type="image/png" href="{{ '/assets/images/logo.png' | relative_url }}">
+
+<!-- end custom head snippets -->
