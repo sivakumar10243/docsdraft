@@ -62,6 +62,26 @@
       markSection();
     }
 
+    // Progress line under the header: how far down the page the reader is
+    var progress = document.querySelector('.scroll-progress');
+    if (progress) {
+      var bar = progress.querySelector('.scroll-progress__bar'), waiting = false;
+      var drawProgress = function () {
+        waiting = false;
+        var distance = root.scrollHeight - window.innerHeight;
+        var done = distance > 0 ? Math.min(1, Math.max(0, window.scrollY / distance)) : 0;
+        if (distance - window.scrollY < 1) done = 1; // fractional pixels at the very end
+        progress.classList.toggle('is-active', distance > 1);
+        bar.style.transform = 'scaleX(' + done + ')';
+      };
+      var queueProgress = function () { if (!waiting) { waiting = true; requestAnimationFrame(drawProgress); } };
+      window.addEventListener('scroll', queueProgress, { passive: true });
+      window.addEventListener('resize', queueProgress);
+      // Images loading or opening the search changes the page height
+      if (window.ResizeObserver) new ResizeObserver(queueProgress).observe(document.body);
+      drawProgress();
+    }
+
     // Copy buttons on code blocks
     document.querySelectorAll('div.highlighter-rouge, figure.highlight').forEach(function (block) {
       if (block.parentElement.closest('div.highlighter-rouge, figure.highlight')) return;
