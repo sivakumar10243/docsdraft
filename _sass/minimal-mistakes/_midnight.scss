@@ -1,0 +1,88 @@
+/* ==========================================================================
+   Midnight design: navy header and sidebar, white reading area.
+   Loaded after _modern.scss. Remove its @import to return to the
+   previous light header and sidebar.
+   ========================================================================== */
+
+:root {
+  --fv-primary: #2563eb;
+  --fv-primary-hover: #1d4ed8;
+  --fv-primary-soft: #dbeafe;
+  --fv-navy: #0f1b33;
+  --fv-navy-panel: #14213d;
+  --fv-navy-hover: #213257;
+}
+
+[data-theme="dark"] {
+  --fv-primary: #60a5fa;
+  --fv-primary-hover: #93c5fd;
+  --fv-primary-soft: rgba(96, 165, 250, 0.15);
+}
+
+/* White text needs the deeper blue in both modes */
+.btn--info,
+.btn--primary {
+  background: #2563eb;
+
+  &:hover { background: #1d4ed8; }
+}
+
+/* ---------- Header ---------- */
+
+.masthead {
+  background: var(--fv-navy);
+  border-bottom-color: #22304f;
+}
+
+.greedy-nav {
+  a { color: #f1f5f9; }
+  a:hover { color: #7dd3fc; }
+  .visible-links a:before { background: #7dd3fc; }
+
+  /* Overflow menu keeps the page colours */
+  .hidden-links a { color: var(--fv-heading); }
+  .hidden-links a:hover { color: var(--fv-primary); background: var(--fv-bg-soft); }
+}
+
+.site-subtitle { color: #9fb0cc; }
+
+.search__toggle,
+.theme__toggle {
+  color: #f1f5f9;
+  background: #1b2a49;
+  border-color: #33466f;
+
+  &:hover { color: #7dd3fc; border-color: #7dd3fc; }
+}
+
+.navicon,
+.navicon:before,
+.navicon:after { background: #f1f5f9; }
+
+.greedy-nav__toggle:hover .navicon,
+.greedy-nav__toggle:hover .navicon:before,
+.greedy-nav__toggle:hover .navicon:after { background: #7dd3fc; }
+
+/* The open menu shows a cross: hide the middle bar */
+.greedy-nav__toggle.close .navicon { background: transparent; }
+
+/* ---------- Sidebar (desktop only; mobile keeps the page colours) ---------- */
+
+@include breakpoint($large) {
+  .sidebar.sticky {
+    padding: 0.25rem 0.75rem 1rem;
+    background: var(--fv-navy-panel);
+    border: 0;
+    border-radius: 12px;
+    color-scheme: dark;
+  }
+
+  .sidebar .nav__list .nav__items {
+    a { color: #d5deee; }
+    a:hover { background: var(--fv-navy-hover); color: #fff; }
+    a.active,
+    a.active:hover { background: #2563eb; color: #fff; }
+  }
+
+  .sidebar .nav__sub-title { color: #93a5c6; }
+}

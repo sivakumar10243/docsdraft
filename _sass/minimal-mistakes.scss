@@ -39,5 +39,8 @@
 @import "minimal-mistakes/sidebar";
 @import "minimal-mistakes/print";
 
-/* Modern Faveo layer (must stay last) */
+/* Modern Faveo layer (after the theme defaults) */
 @import "minimal-mistakes/modern";
+
+/* Midnight design (after the modern layer) */
+@import "minimal-mistakes/midnight";
