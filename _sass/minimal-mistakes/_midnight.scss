@@ -5,26 +5,36 @@
    ========================================================================== */
 
 :root {
-  --fv-primary: #2563eb;
-  --fv-primary-hover: #1d4ed8;
-  --fv-primary-soft: #dbeafe;
+  --fv-brand: #3da6d7; /* Faveo blue: links, buttons, sidebar and accents in both modes */
+  --fv-brand-hover: #62b8e0;
+  --fv-primary: var(--fv-brand);
+  --fv-primary-hover: #2a86b3;
+  --fv-primary-soft: rgba(61, 166, 215, 0.14);
   --fv-navy: #0f1b33;
   --fv-navy-panel: #14213d;
   --fv-navy-hover: #213257;
 }
 
 [data-theme="dark"] {
-  --fv-primary: #60a5fa;
-  --fv-primary-hover: #93c5fd;
-  --fv-primary-soft: rgba(96, 165, 250, 0.15);
+  --fv-primary: var(--fv-brand);
+  --fv-primary-hover: var(--fv-brand-hover);
+  --fv-primary-soft: rgba(61, 166, 215, 0.18);
 }
 
-/* White text needs the deeper blue in both modes */
+/* Navy text on the brand blue: white text is too faint on it */
 .btn--info,
 .btn--primary {
-  background: #2563eb;
+  background: var(--fv-brand);
+  color: var(--fv-navy) !important;
 
-  &:hover { background: #1d4ed8; }
+  &:hover { background: var(--fv-brand-hover); color: var(--fv-navy) !important; }
+}
+
+.notice--primary,
+.notice--info {
+  background: rgba(#3da6d7, 0.08);
+  border-color: rgba(#3da6d7, 0.3);
+  border-left-color: #3da6d7;
 }
 
 /* ---------- Header ---------- */
@@ -36,8 +46,8 @@
 
 .greedy-nav {
   a { color: #f1f5f9; }
-  a:hover { color: #7dd3fc; }
-  .visible-links a:before { background: #7dd3fc; }
+  a:hover { color: var(--fv-brand); }
+  .visible-links a:before { background: var(--fv-brand); }
 
   /* Overflow menu keeps the page colours */
   .hidden-links a { color: var(--fv-heading); }
@@ -52,7 +62,7 @@
   background: #1b2a49;
   border-color: #33466f;
 
-  &:hover { color: #7dd3fc; border-color: #7dd3fc; }
+  &:hover { color: var(--fv-brand); border-color: var(--fv-brand); }
 }
 
 .navicon,
@@ -61,7 +71,7 @@
 
 .greedy-nav__toggle:hover .navicon,
 .greedy-nav__toggle:hover .navicon:before,
-.greedy-nav__toggle:hover .navicon:after { background: #7dd3fc; }
+.greedy-nav__toggle:hover .navicon:after { background: var(--fv-brand); }
 
 /* The open menu shows a cross: hide the middle bar */
 .greedy-nav__toggle.close .navicon { background: transparent; }
@@ -81,7 +91,7 @@
     a { color: #d5deee; }
     a:hover { background: var(--fv-navy-hover); color: #fff; }
     a.active,
-    a.active:hover { background: #2563eb; color: #fff; }
+    a.active:hover { background: var(--fv-brand); color: var(--fv-navy); }
   }
 
   .sidebar .nav__sub-title { color: #93a5c6; }
