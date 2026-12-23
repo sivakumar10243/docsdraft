@@ -1,24 +1,79 @@
 /* ==========================================================================
-   Midnight design: navy header and sidebar, white reading area.
-   Loaded after _modern.scss. Remove its @import to return to the
-   previous light header and sidebar.
+   Midnight design: header, sidebar and "On this page" navigation.
+   Loaded after _modern.scss.
+
+   Every hover, active and accent colour comes from the Faveo blue, #3da6d7.
+   Text on a tinted background uses a darker (light theme) or lighter (dark
+   theme) shade of it, so it stays readable.
    ========================================================================== */
 
+$fv-brand: #3da6d7;
+
 :root {
-  --fv-brand: #3da6d7; /* Faveo blue: links, buttons, sidebar and accents in both modes */
+  --fv-brand: #{$fv-brand};
   --fv-brand-hover: #62b8e0;
+  --fv-navy: #0f1b33;
+
   --fv-primary: var(--fv-brand);
   --fv-primary-hover: #2a86b3;
-  --fv-primary-soft: rgba(61, 166, 215, 0.14);
-  --fv-navy: #0f1b33;
-  --fv-navy-panel: #14213d;
-  --fv-navy-hover: #213257;
+  --fv-primary-soft: #{rgba($fv-brand, 0.14)};
+
+  /* Layout */
+  --fv-header-height: 4rem;
+  --fv-gutter: 1rem;
+  --fv-max-width: 1440px;
+  --fv-sticky-top: 5.5rem; /* header + 1.5rem gap */
+
+  /* Header */
+  --fv-header-bg: #0f1b33;
+  --fv-header-border: #22304f;
+  --fv-header-text: #dbe5f1;
+
+  /* Navigation (sidebar and "On this page") */
+  --fv-nav-bg: #f5fafd;
+  --fv-nav-border: #d9e9f2;
+  --fv-nav-text: #334155;
+  --fv-nav-heading: #526577;
+  --fv-nav-hover-bg: #{rgba($fv-brand, 0.12)};
+  --fv-nav-hover-text: #155673;
+  --fv-nav-active-bg: #{rgba($fv-brand, 0.2)};
+  --fv-nav-active-text: #104a64;
+  --fv-nav-scrollbar: #{rgba($fv-brand, 0.55)};
 }
 
 [data-theme="dark"] {
   --fv-primary: var(--fv-brand);
   --fv-primary-hover: var(--fv-brand-hover);
-  --fv-primary-soft: rgba(61, 166, 215, 0.18);
+  --fv-primary-soft: #{rgba($fv-brand, 0.18)};
+
+  --fv-header-bg: #0f1a2e;
+  --fv-header-border: #1f2d47;
+
+  --fv-nav-bg: #0f1829;
+  --fv-nav-border: #1d2a42;
+  --fv-nav-text: #c3cfdf;
+  --fv-nav-heading: #8b9fb8;
+  --fv-nav-hover-bg: #{rgba($fv-brand, 0.14)};
+  --fv-nav-hover-text: #e6f4fb;
+  --fv-nav-active-bg: #{rgba($fv-brand, 0.22)};
+  --fv-nav-active-text: #9bd6f0;
+}
+
+@include breakpoint($large) {
+  :root { --fv-gutter: 1.5rem; }
+}
+
+/* ---------- Shared ---------- */
+
+/* Jumping to a heading must not hide it under the sticky header */
+html { scroll-padding-top: var(--fv-sticky-top); }
+
+/* Visible keyboard focus everywhere */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--fv-brand);
+  outline-offset: 2px;
 }
 
 /* Navy text on the brand blue: white text is too faint on it */
@@ -32,42 +87,152 @@
 
 .notice--primary,
 .notice--info {
-  background: rgba(#3da6d7, 0.08);
-  border-color: rgba(#3da6d7, 0.3);
-  border-left-color: #3da6d7;
+  background: rgba($fv-brand, 0.08);
+  border-color: rgba($fv-brand, 0.3);
+  border-left-color: $fv-brand;
+}
+
+/* ---------- Page frame: header, content and footer share the same edges ---------- */
+
+#main {
+  max-width: var(--fv-max-width);
+  margin-top: 1.5rem;
+  padding-left: var(--fv-gutter);
+  padding-right: var(--fv-gutter);
+}
+
+.page__footer footer {
+  max-width: var(--fv-max-width);
+  padding-left: var(--fv-gutter);
+  padding-right: var(--fv-gutter);
+}
+
+@include breakpoint($large) {
+  .page .page__inner-wrap { margin-top: 0; }
+  .page__content { padding-left: 1rem; padding-right: 0; }
+  .page__inner-wrap > header,
+  .page__inner-wrap > .page__meta { padding-left: 1rem; }
 }
 
 /* ---------- Header ---------- */
 
 .masthead {
-  background: var(--fv-navy);
-  border-bottom-color: #22304f;
+  background: var(--fv-header-bg);
+  border-bottom-color: var(--fv-header-border);
+}
+
+.masthead__inner-wrap {
+  max-width: var(--fv-max-width);
+  padding: 0 var(--fv-gutter);
 }
 
 .greedy-nav {
-  a { color: #f1f5f9; }
-  a:hover { color: var(--fv-brand); }
-  .visible-links a:before { background: var(--fv-brand); }
+  min-height: var(--fv-header-height);
 
-  /* Overflow menu keeps the page colours */
-  .hidden-links a { color: var(--fv-heading); }
-  .hidden-links a:hover { color: var(--fv-primary); background: var(--fv-bg-soft); }
+  a { color: var(--fv-header-text); }
+  a:hover { color: #fff; }
+
+  a.site-logo { flex: none; margin-right: 0.75rem; }
+  a.site-title { margin-right: 1rem; }
+
+  .visible-links {
+    align-items: center;
+    gap: 0;
+    /* room for the focus ring, which overflow: hidden would cut off */
+    padding: 4px;
+
+    li { margin: 0; }
+
+    a {
+      margin: 0 0.125rem;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      line-height: 1.5;
+      border-radius: 8px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+
+      &:before { display: none; }
+      &:hover { background: rgba($fv-brand, 0.18); }
+
+      &[aria-current] {
+        background: rgba($fv-brand, 0.22);
+        color: #9bd6f0;
+      }
+    }
+  }
+
+  /* Overflow menu on small screens uses the page colours */
+  .hidden-links {
+    min-width: 13rem;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.22);
+
+    &:before,
+    &:after { display: none; }
+
+    li { border-bottom: 0; }
+
+    a {
+      padding: 0.625rem 0.75rem;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      line-height: 1.5;
+      color: var(--fv-nav-text);
+      border-radius: 8px;
+
+      &:hover { background: var(--fv-nav-hover-bg); color: var(--fv-nav-hover-text); }
+
+      &[aria-current] {
+        background: var(--fv-nav-active-bg);
+        color: var(--fv-nav-active-text);
+      }
+    }
+  }
 }
 
-.site-subtitle { color: #9fb0cc; }
+.site-logo img { max-height: 2rem; }
+
+.site-title {
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.site-subtitle {
+  color: #9fb0cc;
+  font-size: 0.75rem;
+}
 
 .search__toggle,
 .theme__toggle {
-  color: #f1f5f9;
-  background: #1b2a49;
-  border-color: #33466f;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0 0 0 0.5rem;
+  color: var(--fv-header-text);
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
 
-  &:hover { color: var(--fv-brand); border-color: var(--fv-brand); }
+  &:hover {
+    color: #fff;
+    background: rgba($fv-brand, 0.22);
+    border-color: var(--fv-brand);
+  }
+}
+
+.greedy-nav__toggle {
+  flex: none;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  margin-left: 0.25rem;
 }
 
 .navicon,
 .navicon:before,
-.navicon:after { background: #f1f5f9; }
+.navicon:after { background: var(--fv-header-text); }
 
 .greedy-nav__toggle:hover .navicon,
 .greedy-nav__toggle:hover .navicon:before,
@@ -76,23 +241,199 @@
 /* The open menu shows a cross: hide the middle bar */
 .greedy-nav__toggle.close .navicon { background: transparent; }
 
-/* ---------- Sidebar (desktop only; mobile keeps the page colours) ---------- */
+@include breakpoint(max-width $small - 1px) {
+  .site-subtitle { display: none; }
+  .greedy-nav a.site-title { margin-right: auto; font-size: 0.9375rem; }
+}
+
+/* ---------- Sidebar ---------- */
+
+.sidebar .nav__list {
+  margin: 0;
+
+  .nav__items {
+    font-size: 0.875rem;
+
+    li {
+      margin: 0;
+      font-size: inherit;
+      line-height: 1.4;
+    }
+
+    > li > ul { margin: 0; }
+    > li + li { margin-top: 1.25rem; }
+
+    a {
+      position: relative;
+      margin: 0 0 2px;
+      padding: 0.45rem 0.75rem;
+      color: var(--fv-nav-text);
+      border-radius: 8px;
+
+      &:hover {
+        background: var(--fv-nav-hover-bg);
+        color: var(--fv-nav-hover-text);
+        text-decoration: none;
+      }
+    }
+
+    a.active,
+    a.active:hover {
+      background: var(--fv-nav-active-bg);
+      color: var(--fv-nav-active-text);
+      font-weight: 600;
+
+      /* Marker bar, so the current page is not shown by colour alone */
+      &:before {
+        content: "";
+        position: absolute;
+        top: 0.45rem;
+        bottom: 0.45rem;
+        left: 0;
+        width: 3px;
+        border-radius: 3px;
+        background: var(--fv-brand);
+      }
+    }
+  }
+
+  .nav__sub-title {
+    margin: 0 0 0.375rem;
+    padding: 0 0.75rem;
+    color: var(--fv-nav-heading);
+    font-size: 0.75rem;
+    line-height: 1.5;
+    letter-spacing: 0.06em;
+  }
+}
 
 @include breakpoint($large) {
   .sidebar.sticky {
-    padding: 0.25rem 0.75rem 1rem;
-    background: var(--fv-navy-panel);
-    border: 0;
+    top: var(--fv-sticky-top);
+    max-height: calc(100vh - 7rem);
+    padding: 1rem 0.5rem;
+    background: var(--fv-nav-bg);
+    border: 1px solid var(--fv-nav-border);
     border-radius: 12px;
-    color-scheme: dark;
+    overscroll-behavior: contain;
+
+    /* Slim scrollbar that only shows while the sidebar is in use */
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+
+    &:hover,
+    &:focus-within { scrollbar-color: var(--fv-nav-scrollbar) transparent; }
+
+    > * { margin-top: 0; margin-bottom: 0; }
+  }
+}
+
+/* Phones and tablets: full-width menu button with large touch targets */
+@include breakpoint(max-width $large - 1px) {
+  .sidebar .nav__list {
+    label,
+    label:hover,
+    input:checked + label {
+      display: block;
+      padding: 0.75rem 1rem;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--fv-nav-text);
+      background: var(--fv-nav-bg);
+      border-color: var(--fv-nav-border);
+      border-radius: 10px;
+
+      &:before,
+      &:after {
+        top: calc(50% - 1px);
+        height: 2px;
+        background-color: var(--fv-brand);
+      }
+    }
+
+    input:checked + label { border-color: var(--fv-brand); }
+
+    .nav__items a { padding: 0.7rem 0.75rem; }
+  }
+}
+
+/* ---------- "On this page" ---------- */
+
+.toc {
+  background: var(--fv-nav-bg);
+  border-color: var(--fv-nav-border);
+  border-radius: 12px;
+
+  .nav__title {
+    padding: 0.875rem 1rem 0.375rem;
+    color: var(--fv-nav-heading);
+    background: none;
+    border-bottom: 0;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
   }
 
-  .sidebar .nav__list .nav__items {
-    a { color: #d5deee; }
-    a:hover { background: var(--fv-navy-hover); color: #fff; }
-    a.active,
-    a.active:hover { background: var(--fv-brand); color: var(--fv-navy); }
+  .toc__menu {
+    padding: 0 0.5rem 0.625rem;
+    font-size: 0.8125rem;
+
+    li { margin: 0; font-size: inherit; }
+
+    a,
+    .active a {
+      margin: 0;
+      padding-top: 0.3rem;
+      padding-bottom: 0.3rem;
+      background: none;
+      color: var(--fv-nav-text);
+      font-weight: 400;
+      line-height: 1.45;
+      border-left: 2px solid transparent;
+      border-radius: 0 6px 6px 0;
+    }
+
+    > li > a,
+    > li.active > a { padding-left: 0.5rem; font-weight: 600; }
+
+    li a:hover {
+      background: var(--fv-nav-hover-bg);
+      color: var(--fv-nav-hover-text);
+    }
+
+    li a.is-current,
+    li a.is-current:hover {
+      background: var(--fv-nav-active-bg);
+      color: var(--fv-nav-active-text);
+      border-left-color: var(--fv-brand);
+      font-weight: 600;
+    }
+  }
+}
+
+@include breakpoint($large) {
+  /* Stay in view while reading, so the current section is always visible */
+  .layout--single:not(.wide) .page__content > .sidebar__right {
+    position: -webkit-sticky;
+    position: sticky;
+    top: var(--fv-sticky-top);
+    float: right;
+    margin-bottom: 0;
+    padding-left: 1.5rem;
   }
 
-  .sidebar .nav__sub-title { color: #93a5c6; }
+  .toc .toc__menu {
+    max-height: calc(100vh - 10rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--fv-nav-scrollbar) transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }

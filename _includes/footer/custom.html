@@ -11,6 +11,57 @@
       });
     });
 
+    // Sidebar: bring the current page into view when it is below the fold
+    var sidebar = document.querySelector('.sidebar.sticky');
+    var currentPage = sidebar && sidebar.querySelector('a.active');
+    if (currentPage && sidebar.scrollHeight > sidebar.clientHeight) {
+      var gap = currentPage.getBoundingClientRect().top - sidebar.getBoundingClientRect().top;
+      if (gap > sidebar.clientHeight - 80) sidebar.scrollTop = gap - sidebar.clientHeight / 2;
+    }
+
+    // Links to headings: use the browser's own scrolling, which leaves room for
+    // the sticky header (scroll-padding-top). The theme's script does not.
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('a[href^="#"]');
+      if (!link || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if (link.hash.length > 1) e.stopPropagation();
+    }, true);
+
+    // "On this page": highlight the section being read
+    var tocMenu = document.querySelector('.toc__menu');
+    if (tocMenu) {
+      var sections = [];
+      tocMenu.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        var id = link.getAttribute('href').slice(1);
+        var heading = document.getElementById(id);
+        if (!heading) { try { heading = document.getElementById(decodeURIComponent(id)); } catch (e) {} }
+        if (heading) sections.push({ link: link, heading: heading });
+      });
+      var currentLink = null, queued = false;
+      var markSection = function () {
+        queued = false;
+        if (!sections.length) return;
+        var line = (parseFloat(getComputedStyle(root).scrollPaddingTop) || 88) + 24;
+        var found = sections[0];
+        sections.forEach(function (s) { if (s.heading.getBoundingClientRect().top <= line) found = s; });
+        if (window.scrollY > 0 && window.innerHeight + window.scrollY >= root.scrollHeight - 2) found = sections[sections.length - 1];
+        if (found.link === currentLink) return;
+        if (currentLink) { currentLink.classList.remove('is-current'); currentLink.removeAttribute('aria-current'); }
+        currentLink = found.link;
+        currentLink.classList.add('is-current');
+        currentLink.setAttribute('aria-current', 'true');
+        if (tocMenu.scrollHeight > tocMenu.clientHeight) {
+          var top = currentLink.getBoundingClientRect().top - tocMenu.getBoundingClientRect().top;
+          if (top < 0 || top > tocMenu.clientHeight - 40) tocMenu.scrollTop += top - tocMenu.clientHeight / 2;
+        }
+      };
+      var queue = function () { if (!queued) { queued = true; requestAnimationFrame(markSection); } };
+      window.addEventListener('scroll', queue, { passive: true });
+      window.addEventListener('resize', queue);
+      window.addEventListener('load', queue);
+      markSection();
+    }
+
     // Copy buttons on code blocks
     document.querySelectorAll('div.highlighter-rouge, figure.highlight').forEach(function (block) {
       if (block.parentElement.closest('div.highlighter-rouge, figure.highlight')) return;

@@ -19,7 +19,7 @@
         <ul>
           {% for child in nav.children %}
             {%- assign child_url = child.url | append: '/' | replace: '//', '/' -%}
-            <li><a href="{{ child.url | relative_url }}"{% if child_url == current_url %} class="active"{% endif %}>{{ child.title }}</a></li>
+            <li><a href="{{ child.url | relative_url }}"{% if child_url == current_url %} class="active" aria-current="page"{% endif %}>{{ child.title }}</a></li>
           {% endfor %}
         </ul>
         {% endif %}
