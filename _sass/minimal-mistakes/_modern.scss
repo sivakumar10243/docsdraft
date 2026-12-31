@@ -572,3 +572,109 @@ html:not([data-theme="dark"]) .page__content img.logo-white-text {
 
   .social-logo { width: 1.1rem; height: 1.1rem; fill: currentColor; }
 }
+
+/* ---------- Home page: guide cards (content is in _data/home_cards.yml) ---------- */
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.home-card {
+  padding: 1.25rem;
+  background: var(--fv-bg-elev);
+  border: 1px solid var(--fv-border);
+  border-radius: $fv-radius-box;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover,
+  &:focus-within { border-color: var(--fv-primary); box-shadow: var(--fv-shadow); }
+}
+
+.home-card__head { display: flex; gap: 0.85rem; align-items: flex-start; }
+
+.home-card__icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: $fv-radius-box;
+  background: var(--fv-primary-soft);
+  color: var(--fv-primary);
+
+  svg {
+    width: 1.35rem;
+    height: 1.35rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+.page__content {
+  .home-card__title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--fv-heading);
+  }
+
+  .home-card__text {
+    margin: 0.15rem 0 0;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: var(--fv-muted);
+  }
+
+  .home-card__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+
+    li { margin: 0; }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.3rem 0.65rem;
+      border: 1px solid var(--fv-border);
+      border-radius: $border-radius;
+      background: var(--fv-bg);
+      color: var(--fv-text);
+      font-size: 0.82rem;
+      font-weight: 500;
+      line-height: 1.4;
+      text-decoration: none;
+
+      &:hover {
+        border-color: var(--fv-primary);
+        background: var(--fv-nav-hover-bg);
+        color: var(--fv-nav-hover-text);
+        text-decoration: none;
+      }
+    }
+  }
+}
+
+.home-card__badge {
+  padding: 0 0.35rem;
+  border-radius: $fv-radius-tag;
+  background: #15803d;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+/* Long web addresses wrap instead of making the page scroll sideways on phones */
+.page__content a { overflow-wrap: anywhere; }
+.home-card__links a { overflow-wrap: normal; }

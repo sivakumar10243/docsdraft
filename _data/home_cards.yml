@@ -1,0 +1,114 @@
+# Cards on the home page (shown by _includes/home-cards.html).
+# To add a guide, copy a "- title / url" pair under the right card.
+# "badge" is optional and shows a small label next to the link.
+
+- title: "Linux Installation"
+  text: "Step-by-step setup with Apache or Nginx"
+  icon: '<path d="M12 19h8" /><path d="m4 17 6-6-6-6" />'
+  links:
+    - title: "Ubuntu"
+      url: /docs/helpers/choose-ubuntu/
+      badge: "Recommended"
+    - title: "Debian"
+      url: /docs/helpers/choose-debian/
+    - title: "RHEL"
+      url: /docs/helpers/choose-rhel/
+    - title: "Alma Linux"
+      url: /docs/helpers/choose-alma/
+    - title: "Rocky Linux"
+      url: /docs/helpers/choose-rocky/
+    - title: "Script installer"
+      url: /docs/installation/providers/enterprise/script-installers/
+
+- title: "Windows Installation"
+  text: "Run Faveo on Windows Server"
+  icon: '<rect x="2" y="4" width="20" height="16" rx="2" /><path d="M14 4v4" /><path d="M18 4v4" /><path d="M2 8h20" />'
+  links:
+    - title: "IIS"
+      url: /docs/installation/providers/enterprise/windows-iis/
+    - title: "Apache"
+      url: /docs/installation/providers/enterprise/apache-windows/
+    - title: "WAMP"
+      url: /docs/installation/providers/enterprise/wamp-windows/
+    - title: "XAMPP"
+      url: /docs/installation/providers/enterprise/xampp-windows/
+
+- title: "Docker & Kubernetes"
+  text: "Container and cluster deployment"
+  icon: '<path d="M22 7.7c0-.6-.4-1.2-.8-1.5l-6.3-3.9a1.72 1.72 0 0 0-1.7 0l-10.3 6c-.5.2-.9.8-.9 1.4v6.6c0 .5.4 1.2.8 1.5l6.3 3.9a1.72 1.72 0 0 0 1.7 0l10.3-6c.5-.3.9-1 .9-1.5Z" /><path d="M10 21.9V14L2.1 9.1" /><path d="m10 14 11.9-6.9" /><path d="M14 19.8v-8.1" /><path d="M18 17.5V9.4" />'
+  links:
+    - title: "Faveo on Docker"
+      url: /docs/installation/providers/enterprise/faveo-helpdesk-docker/
+    - title: "Faveo on Kubernetes"
+      url: /docs/installation/providers/enterprise/faveo-helpdesk-k8s/
+    - title: "Invoicing on Docker"
+      url: /docs/installation/providers/enterprise/faveo-invoicing-docker/
+    - title: "Network Discovery on Docker"
+      url: /docs/installation/providers/enterprise/faveo-nd-docker/
+
+- title: "Services & Add-ons"
+  text: "Extra services that work with Faveo"
+  icon: '<path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2" /><rect x="14" y="2" width="8" height="8" rx="1" />'
+  links:
+    - title: "WebSockets"
+      url: /docs/installation/providers/enterprise/websockets/
+    - title: "Meilisearch"
+      url: /docs/installation/providers/enterprise/meilisearch/
+    - title: "Memcached"
+      url: /docs/installation/providers/enterprise/memcached/
+    - title: "Email server"
+      url: /docs/helpers/email-server/
+    - title: "Network Discovery"
+      url: /docs/installation/providers/enterprise/network-discovery/
+    - title: "Node"
+      url: /docs/helpers/node
+    - title: "NATS"
+      url: /docs/helpers/nats/
+    - title: "MeshCentral"
+      url: /docs/helpers/meshcentral/
+    - title: "Custom domain"
+      url: /docs/helper/cname/
+
+- title: "Security & SSL"
+  text: "Protect your server, data and logins"
+  icon: '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" />'
+  links:
+    - title: "Secure your server"
+      url: /docs/helpers/server-hardening/home
+    - title: "Database SSL and encryption"
+      url: /docs/installation/providers/enterprise/db-ssl-encryption
+    - title: "LDAPS"
+      url: /docs/helpers/ldaps/
+
+- title: "Upgrade, Backup & Migration"
+  text: "Keep Faveo up to date and your data safe"
+  icon: '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" />'
+  links:
+    - title: "Upgrade PHP"
+      url: /docs/helpers/choose-php/
+    - title: "Automated backup"
+      url: /docs/helpers/choose-backup/
+    - title: "Migrate or clone"
+      url: /docs/installation/providers/enterprise/generic-migration/
+
+- title: "Elea AI"
+  text: "Set up the AI assistant and voice bot"
+  icon: '<path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" />'
+  links:
+    - title: "MongoDB for Elea"
+      url: /docs/installation/providers/enterprise/mongodb/
+    - title: "Voice bot with Twilio"
+      url: /docs/installation/providers/enterprise/elea-voice-bot/
+
+- title: "Troubleshooting & Support"
+  text: "Find and fix problems, or ask for help"
+  icon: '<circle cx="12" cy="12" r="10" /><path d="m4.93 4.93 4.24 4.24" /><path d="m14.83 9.17 4.24-4.24" /><path d="m14.83 14.83 4.24 4.24" /><path d="m9.17 14.83-4.24 4.24" /><circle cx="12" cy="12" r="4" />'
+  links:
+    - title: "Troubleshooting script"
+      url: /docs/installation/providers/enterprise/basic-troubleshooting-script/
+    - title: "Self-healing script"
+      url: /docs/installation/providers/enterprise/setup-self-healing/
+    - title: "SSL errors on Linux"
+      url: /docs/installation/providers/enterprise/ssl-error/
+    - title: "Contact support"
+      url: https://support.faveohelpdesk.com/

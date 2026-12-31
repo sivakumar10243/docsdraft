@@ -31,6 +31,10 @@ description: "Install and deploy Faveo Self-Hosted Helpdesk on Linux, Windows, D
 
 Everything you need to install, deploy, configure and maintain Faveo Self-Hosted across various operating systems and server environments.
 
+## Browse the Guides
+
+{% include home-cards.html %}
+
 ## About Faveo
 
 Faveo is a leading open-source, enterprise-grade software suite designed to simplify customer support, IT service management and business operations.
