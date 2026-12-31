@@ -4,6 +4,8 @@ permalink: /
 type: docs
 author_profile: false
 toc: true
+toc_min: 2 # leave the page title out of "On this page"
+description: "Everything you need to install, deploy, configure and maintain Faveo Self-Hosted across various operating systems and server environments."
 ---
 
 <style>
@@ -24,23 +26,34 @@ toc: true
 .NEW {background-color: #FFF933;} /* yellow */
 </style>
 
-Welcome to the Faveo installation documentation.
-This documentation shows how to install Faveo Helpdesk on various platforms(OS)
+# Faveo Installation Guide
 
-# About Faveo
-Faveo is a leading open source, self-hosted, on-premise help desk software. 
+Everything you need to install, deploy, configure and maintain Faveo Self-Hosted across various operating systems and server environments.
+
+## About Faveo
+
+Faveo is a leading open-source, enterprise-grade software suite designed to simplify customer support, IT service management and business operations.
+
+The Faveo suite includes:
+
+- **Faveo Helpdesk** – Customer support and ticket management.
+- **Faveo ServiceDesk** – IT service management (ITSM) and asset management.
+- **Faveo Network Discovery** – Network and device discovery.
+- **Faveo Invoicing** – Subscription billing and invoicing.
+
+Faveo offers self-hosted and cloud deployment options, giving organizations the flexibility to choose an infrastructure that meets their business, security and data privacy requirements.
 
 [Find out more >>](https://www.faveohelpdesk.com){: .btn .btn--info}
 
-# Installing Faveo <!-- omit in toc -->
+## Installation Documentation
 
-Faveo can be installed on a variety of platforms. The choice of the platform is yours.
+Explore step-by-step technical guides for installing and configuring Faveo across Linux, Windows, Docker and Kubernetes environments.
 
 - [About Faveo](#about-faveo)
 - [Requirements](#requirements)
 - [Installation instructions for specific platforms](#installation-instructions-for-specific-platforms)
 - [Installation instructions for Freelancer, Paid, Enterprise and Community editions](#installation-instructions-for-freelancer-paid-enterprise-and-community-editions)
-- [Installation on a shared server](#installation-on-a-shared-server)
+- [Installation on a shared server](#installation-on-a-shared-server-not-recommended)
 - [One click installers](#one-click-installers)
 - [Installation via scripts](#installation-via-scripts)
 - [Help](#help)
