@@ -27,7 +27,12 @@ $footer-background-color: #f8fafc;
 $masthead-link-color: #0f172a;
 $masthead-link-color-hover: #3da6d7;
 $navicon-link-color-hover: #3da6d7;
-$border-radius: 8px;
+
+/* Rounded corners for the whole site */
+$fv-radius-box: 6px; /* panels, code blocks, tables, images */
+$border-radius: 4px; /* buttons, menu highlights, notices, inputs */
+$fv-radius-tag: 3px; /* inline code */
+
 
 /* Code blocks: dark theme in both modes (base16 "tomorrow night"-ish) */
 $base00: #0f172a;

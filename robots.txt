@@ -1,0 +1,10 @@
+---
+layout: null
+sitemap: false
+---
+# All search engines may read every page of the docs
+User-agent: *
+Allow: /
+
+# List of all pages
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

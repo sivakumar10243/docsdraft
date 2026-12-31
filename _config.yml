@@ -206,6 +206,7 @@ defaults:
       comments: true
       share: true
       related: true
+      sitemap: false # sample posts that came with the theme
       sidebar:
        nav: "docs"
   # _pages
@@ -229,6 +230,22 @@ defaults:
       comments: false
       sidebar:
         nav: "docs"
+  # Old copies of docs and script READMEs: keep them out of the sitemap
+  - scope:
+      path: "_docs/installation/providers/enterprise/Archive"
+      type: docs
+    values:
+      sitemap: false
+  - scope:
+      path: "_docs/installation/providers/enterprise/Correction"
+      type: docs
+    values:
+      sitemap: false
+  - scope:
+      path: "scripts"
+      type: pages
+    values:
+      sitemap: false
   # _recipes
   - scope:
       path: ""

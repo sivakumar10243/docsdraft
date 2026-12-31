@@ -127,7 +127,7 @@ hr { border-top-color: var(--fv-border); }
 .search__toggle,
 .theme__toggle {
   color: var(--fv-heading);
-  border-radius: 8px;
+  border-radius: $border-radius;
   height: 2.25rem;
   width: 2.25rem;
   padding: 0;
@@ -195,7 +195,7 @@ hr { border-top-color: var(--fv-border); }
   .header-link { color: var(--fv-muted); }
 
   img {
-    border-radius: 10px;
+    border-radius: $fv-radius-box;
     border: 1px solid var(--fv-border);
     box-shadow: var(--fv-shadow);
   }
@@ -203,7 +203,7 @@ hr { border-top-color: var(--fv-border); }
   blockquote {
     border-left: 4px solid var(--fv-primary);
     background: var(--fv-bg-soft);
-    border-radius: 0 8px 8px 0;
+    border-radius: 0 $border-radius $border-radius 0;
     padding: 0.75em 1em;
     margin-left: 0;
     font-style: normal;
@@ -236,7 +236,7 @@ hr { border-top-color: var(--fv-border); }
     background: var(--fv-bg-soft);
     color: var(--fv-heading);
     border: 1px solid var(--fv-border);
-    border-radius: 8px;
+    border-radius: $border-radius;
   }
 
   .nav__items {
@@ -246,7 +246,7 @@ hr { border-top-color: var(--fv-border); }
       display: block;
       padding: 0.35em 0.75em;
       color: var(--fv-text);
-      border-radius: 6px;
+      border-radius: $border-radius;
       line-height: 1.4;
       transition: background-color 0.15s ease, color 0.15s ease;
 
@@ -264,7 +264,7 @@ hr { border-top-color: var(--fv-border); }
       background: var(--fv-primary-soft);
       color: var(--fv-primary);
       font-weight: 600;
-      border-radius: 6px;
+      border-radius: $border-radius;
     }
 
     > li > ul { margin-bottom: 1em; }
@@ -292,7 +292,7 @@ hr { border-top-color: var(--fv-border); }
 
 .toc {
   border: 1px solid var(--fv-border);
-  border-radius: 10px;
+  border-radius: $fv-radius-box;
   background: var(--fv-bg-elev);
   box-shadow: none;
   overflow: hidden;
@@ -342,13 +342,13 @@ h1 > code, h2 > code, h3 > code, h4 > code {
   font-size: 0.85em;
   background: var(--fv-inline-code-bg);
   color: var(--fv-inline-code-text);
-  border-radius: 5px;
+  border-radius: $fv-radius-tag;
   border: 1px solid var(--fv-border);
 }
 
 div.highlighter-rouge,
 figure.highlight {
-  border-radius: 10px;
+  border-radius: $fv-radius-box;
   border: 1px solid #1e293b;
   box-shadow: var(--fv-shadow);
   font-size: 0.85rem;
@@ -377,7 +377,7 @@ figure.highlight {
   background: #1e293b;
   border: 1px solid #334155;
   box-shadow: -10px 0 10px -2px #0f172a;
-  border-radius: 6px;
+  border-radius: $border-radius;
   cursor: pointer;
   opacity: 0;
   transition: opacity 0.15s ease, background-color 0.15s ease;
@@ -400,7 +400,7 @@ table {
   display: table;
   width: 100%;
   border: 1px solid var(--fv-border);
-  border-radius: 10px;
+  border-radius: $fv-radius-box;
   border-collapse: separate;
   border-spacing: 0;
   overflow: hidden;
@@ -425,7 +425,7 @@ th, td { padding: 0.6em 0.9em; }
   background: rgba($accent, 0.08);
   border: 1px solid rgba($accent, 0.25);
   border-left: 4px solid $accent;
-  border-radius: 8px;
+  border-radius: $border-radius;
   box-shadow: none;
   color: var(--fv-text);
   font-size: 0.925rem !important;
@@ -448,7 +448,7 @@ th, td { padding: 0.6em 0.9em; }
 /* ---------- Buttons ---------- */
 
 .btn {
-  border-radius: 8px;
+  border-radius: $border-radius;
   font-weight: 600;
   padding: 0.55em 1.1em;
   transition: transform 0.1s ease, box-shadow 0.15s ease, background-color 0.15s ease;
@@ -483,7 +483,7 @@ th, td { padding: 0.6em 0.9em; }
 
 .search-content .list__item {
   border: 1px solid var(--fv-border);
-  border-radius: 10px;
+  border-radius: $fv-radius-box;
   padding: 0.25em 1em;
   margin-bottom: 0.75em;
   background: var(--fv-bg-elev);
@@ -513,7 +513,7 @@ th, td { padding: 0.6em 0.9em; }
 
 .pagination--pager {
   color: var(--fv-heading);
-  border-radius: 8px;
+  border-radius: $border-radius;
   &:hover { background: var(--fv-bg-soft); color: var(--fv-primary); }
 }
 

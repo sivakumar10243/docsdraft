@@ -1,4 +1,5 @@
 ---
+sitemap: true # still linked from the home page
 layout: single
 type: docs
 permalink: /docs/installation/providers/enterprise/wkhtmltopdf/

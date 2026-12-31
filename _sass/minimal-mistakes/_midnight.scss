@@ -186,7 +186,7 @@ input:focus-visible {
       font-size: 0.9375rem;
       font-weight: 500;
       line-height: 1.5;
-      border-radius: 8px;
+      border-radius: $border-radius;
       transition: background-color 0.15s ease, color 0.15s ease;
 
       &:before { display: none; }
@@ -205,7 +205,7 @@ input:focus-visible {
     margin-top: 0.5rem;
     padding: 0.5rem;
     background: var(--fv-bg-elev);
-    border-radius: 12px;
+    border-radius: $fv-radius-box;
     box-shadow: 0 12px 32px rgba(17, 24, 39, 0.18);
 
     &:before,
@@ -219,7 +219,7 @@ input:focus-visible {
       font-weight: 500;
       line-height: 1.5;
       color: var(--fv-nav-text);
-      border-radius: 8px;
+      border-radius: $border-radius;
 
       &:hover { background: var(--fv-nav-hover-bg); color: var(--fv-nav-hover-text); }
 
@@ -253,7 +253,7 @@ input:focus-visible {
   color: var(--fv-nav-text);
   background: var(--fv-control-bg);
   border: 1px solid var(--fv-control-border);
-  border-radius: 8px;
+  border-radius: $border-radius;
 
   &:hover {
     color: var(--fv-nav-hover-text);
@@ -366,7 +366,7 @@ input:focus-visible {
       margin: 0 0 2px;
       padding: 0.45rem 0.75rem;
       color: var(--fv-nav-text);
-      border-radius: 8px;
+      border-radius: $border-radius;
 
       &:hover {
         background: var(--fv-nav-hover-bg);
@@ -400,7 +400,7 @@ input:focus-visible {
     padding: 1rem 0.5rem;
     background: var(--fv-nav-bg);
     border: 1px solid var(--fv-nav-border);
-    border-radius: 12px;
+    border-radius: $fv-radius-box;
     overscroll-behavior: contain;
 
     /* Slim scrollbar that only shows while the sidebar is in use */
@@ -427,7 +427,7 @@ input:focus-visible {
       color: var(--fv-nav-text);
       background: var(--fv-nav-bg);
       border-color: var(--fv-nav-border);
-      border-radius: 10px;
+      border-radius: $fv-radius-box;
 
       &:before,
       &:after {
@@ -448,7 +448,7 @@ input:focus-visible {
 .toc {
   background: var(--fv-nav-bg);
   border-color: var(--fv-nav-border);
-  border-radius: 12px;
+  border-radius: $fv-radius-box;
 
   .nav__title {
     padding: 0.875rem 1rem 0.375rem;
@@ -476,7 +476,7 @@ input:focus-visible {
       color: var(--fv-nav-text);
       font-weight: 400;
       line-height: 1.45;
-      border-radius: 6px;
+      border-radius: $border-radius;
     }
 
     > li > a,

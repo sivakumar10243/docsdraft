@@ -1,35 +1,23 @@
 ---
-layout: archive
+layout: single
 title: "Sitemap"
 permalink: /sitemap/
 author_profile: false
+toc: true
 ---
 
-A list of all the posts and pages found on the site. For you robots out there is an [XML version]({{ "sitemap.xml" | relative_url }}) available for digesting as well.
+All the pages in the Faveo documentation, in one place.
 
-<h2>Pages</h2>
-{% for post in site.pages %}
-  {% include archive-single.html %}
-{% endfor %}
+{% capture listed %}|{% endcapture %}
+{% for section in site.data.navigation.docs %}{% if section.children %}
+## {{ section.title }}
 
-<h2>Posts</h2>
-{% for post in site.posts %}
-  {% include archive-single.html %}
-{% endfor %}
+{% for item in section.children %}{% if item.url %}- [{{ item.title | strip }}]({{ item.url | relative_url }})
+{% capture listed %}{{ listed }}{{ item.url | append: '/' | replace: '//', '/' }}|{% endcapture %}{% endif %}{% endfor %}
+{% endif %}{% endfor %}
 
-{% capture written_label %}'None'{% endcapture %}
+## More guides
 
-{% for collection in site.collections %}
-{% unless collection.output == false or collection.label == "posts" %}
-  {% capture label %}{{ collection.label }}{% endcapture %}
-  {% if label != written_label %}
-  <h2>{{ label }}</h2>
-  {% capture written_label %}{{ label }}{% endcapture %}
-  {% endif %}
-{% endunless %}
-{% for post in collection.docs %}
-  {% unless collection.output == false or collection.label == "posts" %}
-  {% include archive-single.html %}
-  {% endunless %}
-{% endfor %}
-{% endfor %}
+{% assign guides = site.docs | sort: "title" %}
+{% for guide in guides %}{% unless guide.sitemap == false %}{% capture key %}|{{ guide.url | append: '/' | replace: '//', '/' }}|{% endcapture %}{% unless listed contains key %}- [{{ guide.title | strip }}]({{ guide.url | relative_url }})
+{% capture listed %}{{ listed }}{{ guide.url | append: '/' | replace: '//', '/' }}|{% endcapture %}{% endunless %}{% endunless %}{% endfor %}

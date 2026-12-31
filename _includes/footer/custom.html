@@ -11,6 +11,17 @@
       });
     });
 
+    // Links to other websites open in a new tab; links within the docs do not
+    var ownHosts = [location.host, {{ site.url | split: '://' | last | split: '/' | first | jsonify }}];
+    // (runs once the page is ready, because the footer comes after this script)
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('a[href]').forEach(function (link) {
+        if (!/^https?:$/.test(link.protocol) || ownHosts.indexOf(link.host) !== -1) return;
+        link.target = '_blank';
+        link.relList.add('noopener');
+      });
+    });
+
     // Sidebar: bring the current page into view when it is below the fold
     var sidebar = document.querySelector('.sidebar.sticky');
     var currentPage = sidebar && sidebar.querySelector('a.active');
