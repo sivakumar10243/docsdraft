@@ -7,10 +7,12 @@ redirect_from:
 last_modified_at: 2026-09-17
 last_modified_by: Sivakumar_C
 toc: true
+meta_title: "Install Faveo Invoicing on Docker | Faveo Docs"
+description: "Deploy Faveo Invoicing using Docker with this technical guide to container installation and application configuration."
 ---
 ---
 # <b>Deploying Faveo Invoicing (Community Edition) on Docker</b>   <!-- omit in toc -->
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/960px-Docker_%28container_engine%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="drawing" width="300"/>
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/960px-Docker_%28container_engine%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Docker logo" width="300"/>
 
 ## <b>Faveo Invoicing on Docker</b>
 

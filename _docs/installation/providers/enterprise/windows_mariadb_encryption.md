@@ -8,6 +8,8 @@ last_modified_at: 2025-10-24
 last_modified_by: Sivakumar
 toc: true
 title: Windows - MariaDB File Key Management Setup Guide
+meta_title: "MariaDB Encryption on Windows | Faveo Docs"
+description: "Enable MariaDB data-at-rest encryption on Windows with the File Key Management plugin, including keys and server configuration."
 ---
 <img alt="Windows - MariaDB File Key Management Setup Guide" src="/docs/installation/providers/enterprise/AdvancedEncryptionEngine.png" width="200" />
 

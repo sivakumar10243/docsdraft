@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2023-12-02
 toc: true
 title: Installing Faveo Helpdesk on Alma Linux 8
+meta_title: "Install Faveo on AlmaLinux 8 Apache | Faveo Docs"
+description: "Older guide to installing Faveo Helpdesk on AlmaLinux 8 with the Apache web server."
 ---
 
 <img alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/AlmaLinux_Icon_Logo.svg/1024px-AlmaLinux_Icon_Logo.svg.png?20211201021832" width="200"  />

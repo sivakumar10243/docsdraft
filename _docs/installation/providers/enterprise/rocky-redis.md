@@ -8,6 +8,8 @@ last_modified_at: 2026-04-09
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install and configure Redis, Supervisor and Worker for Faveo on Rocky OS
+meta_title: "Redis and Supervisor on Rocky Linux | Faveo Docs"
+description: "Install and configure Redis, Supervisor and the queue worker for Faveo Helpdesk on Rocky Linux to process background jobs faster."
 ---
 
 

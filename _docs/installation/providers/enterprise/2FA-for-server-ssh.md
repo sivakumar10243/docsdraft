@@ -8,6 +8,8 @@ last_modified_at: 2023-07-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "How to enable two-factor authentication (2FA) for SSH"
+meta_title: "Two-Factor Authentication for SSH | Faveo Docs"
+description: "Enable or disable two-factor authentication (2FA) for SSH logins on a Linux server to add an extra layer of security."
 ---
   - [<strong>1. Create a normal user account</strong>](#1Create-a-normal-user-account)
   - [<strong>2. Disable SSH logins for root</strong>](#2Disable-SSH-logins-for-root)

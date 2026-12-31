@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install Let’s Encrypt SSL for Faveo on Debian Running Apache Web Server
+meta_title: "Let's Encrypt SSL on Debian Apache | Faveo Docs"
+description: "Install a free Let's Encrypt SSL certificate for Faveo on Debian running Apache, and set up automatic renewal of the certificate."
 ---
 
 <img alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="100" height="100" />

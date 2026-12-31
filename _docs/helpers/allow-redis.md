@@ -8,6 +8,8 @@ last_modified_at: 2024-09-19
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Allow Redis Connection for Faveo Network Discovery"
+meta_title: "Allow Redis for Network Discovery | Faveo Docs"
+description: "Allow the Faveo Network Discovery server to connect securely to the Redis database on your Faveo Helpdesk server, on Linux and Windows."
 ---
 
 <img alt="Redis" src="https://upload.wikimedia.org/wikipedia/en/6/6b/Redis_Logo.svg" width="200"  /> 

@@ -8,6 +8,8 @@ last_modified_at: 2024-11-20
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install Paid SSL for Faveo on Alma Linux
+meta_title: "Paid SSL for Faveo on AlmaLinux Apache | Faveo Docs"
+description: "Install a paid SSL certificate for Faveo Helpdesk on AlmaLinux with Apache, including certificate file locations and web server configuration."
 ---
 
 <img alt="Alma linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/AlmaLinux_Icon_Logo.svg/1024px-AlmaLinux_Icon_Logo.svg.png?20211201021832" width="100"  />

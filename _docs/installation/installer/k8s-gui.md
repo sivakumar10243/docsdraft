@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2020-06-09
 toc: true
 title: "Faveo Web GUI Installer"
+meta_title: "Faveo Web Installer on Kubernetes | Faveo Docs"
+description: "Complete the Faveo setup on Kubernetes with the web installer: check requirements, set up the database and enter the license code."
 ---
 
 Faveo comes with a web-based installer to help and guide you through the installation process. While the installer provides step by step guide during the installation, it's important and helpful to have general knowledge about Web servers, PHP and MySQL.
@@ -29,14 +31,14 @@ You can get the installer by simply browsing the Faveo URL (Faveo Hosted URL). F
 
 The installer will perform the system requirement test and if it spots any errors then it will not allow you to continue until all the requirements are met. When all your server checklists are configured correctly it displays as “Enabled” and you click on the Continue button to move on with the installation process.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/probe-page.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/probe-page.png?raw=true" alt="Server Requirements page in the Faveo web installer" />
     
 <a id="step2" name="step2"></a>
 ### Step 2: License Agreement
 
 Accept the License Agreement and click on Continue to proceed with the installation.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/license.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/license.png?raw=true" alt="License Agreement page in the Faveo web installer" />
 
 <a id="step3" name="step3"></a>    
 ### Step 3: Database Setup
@@ -44,34 +46,34 @@ Accept the License Agreement and click on Continue to proceed with the installat
 Establish the database connection by providing the database details.
 
 Fill the Database Name, Database username, and password in the specified boxes like below.
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/Db-normal.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/Db-normal.png?raw=true" alt="Database Setup page in the Faveo web installer" />
 
 If you need to use SSL for a secured connection to the DB, click on the click here option and you can add the SSL details on the respective feilds like below.
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/db-ssl.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/db-ssl.png?raw=true" alt="Database Setup page with SSL connection options in the Faveo web installer" />
 
 Click on the Continue button. If the given database details are valid it will show the “Database connection successful” message as below. If any error message is received refill the details and retry the connection of the database.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/Db-complition.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/Db-complition.png?raw=true" alt="Successful database connection in the Faveo web installer" />
 
 
 <a id="step4" name="step4"></a>
 ### Step 4: Locale Information
 
 Provide the system locale information as system login details and system language, system time.
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/user-create.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/user-create.png?raw=true" alt="Admin account and system information form in the Faveo web installer" />
 
 And we have an option to change queue, storage drive and enviornment to redis as shown in below snaps.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/RDS-cache.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/RDS-cache.png?raw=true" alt="Redis cache settings in the Faveo web installer" />
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/environment-options.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/environment-options.png?raw=true" alt="Environment options in the Faveo web installer" />
 
 <a id="step5" name="step5"></a>
 ### Step 5: License Key
 
 Product License Key: Provide the license key received for the purchased product and click on the Continue button. Refer the link [How to get the product license key?](/docs/helpers/license-key)
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/license-code.jpg?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/license-code.jpg?raw=true" alt="License code page in the Faveo web installer" />
     
 Congratulations! Faveo is installed and operational!
 
@@ -79,7 +81,7 @@ Congratulations! Faveo is installed and operational!
 ### Step 6: Start using Faveo
 
 Go to the browser and hit the Faveo URL to login and start using faveo
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/faveo-login.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/faveo-login.png?raw=true" alt="Faveo web installer showing that the helpdesk is ready" />
 
 **Note:** Installer performs basic configuration, required to get Faveo up and running. Further configuration is required post-install, to make the system fully functional like
 - Email configuration

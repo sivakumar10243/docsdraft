@@ -7,9 +7,11 @@ redirect_from:
 last_modified_at: 2024-11-20
 last_modified_by: Mohammad_Asif
 toc: true
+meta_title: "Deploy Faveo on Kubernetes | Faveo Docs"
+description: "Deploy Faveo Helpdesk on managed Kubernetes with configuration steps for ingress, SSL, databases and application services."
 ---
 # Deploying Faveo Helpdesk on managed Kubernetes Cluster <!-- omit in toc -->
-<img src="https://support.faveohelpdesk.com/uploads/2021/kubernetes-logo.png" alt="drawing" width="300"/>
+<img src="https://support.faveohelpdesk.com/uploads/2021/kubernetes-logo.png" alt="Kubernetes logo" width="300"/>
 
 # Introduction
 
@@ -26,7 +28,7 @@ In this article, we’ll be deploying Faveo Helpdesk app on top of Kubernetes. B
 * A fully registered domain name with an available A record.You can use the domain registrar of your choice. Don’t worry about associating your domain’s A record with an IP at this time. Once you deploy Nginx ingress controller and your Load balancer is attached to your cluster, you will connect your_domain to the proper IP.
  
 Before beginning the installation take a look at the simplified Architectural Diagram of Faveo Helpdesk on kubernetes. This will help you understand the different components used and how they are inter connected to make Faveo Helpdesk work.
-<img src="https://support.faveohelpdesk.com/uploads/2021/faveo-kubernetes.png">
+<img alt="Faveo on Kubernetes diagram with load balancer, NGINX ingress, app nodes, database, Redis and S3 storage" src="https://support.faveohelpdesk.com/uploads/2021/faveo-kubernetes.png">
 
 Note: Digital Ocean allows you to install some of the resources or addons via one-click installers. But we recommend to follow the steps in this guide, which uses the Offcial documentaion of that addons to install them, as you will have complete control over there versions.
 

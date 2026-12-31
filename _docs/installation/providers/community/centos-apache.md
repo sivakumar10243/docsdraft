@@ -6,6 +6,8 @@ redirect_from:
   - /theme-setup/
 last_modified_at: 2023-03-06
 toc: true
+meta_title: "Faveo Community on CentOS 7 Apache | Faveo Docs"
+description: "Install the Faveo Helpdesk Community Edition on CentOS 7 with the Apache web server using this step-by-step guide."
 ---
 # Installing Faveo Helpdesk Community on Cent OS 7 <!-- omit in toc -->
 

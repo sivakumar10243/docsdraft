@@ -6,6 +6,8 @@ last_modified_at: 2026-12-18
 last_modified_by: Sivakumar
 toc: true
 title: Setting Up the Elea Voice Bot Service for Twilio (Server Admin)
+meta_title: "Set Up Elea Voice Bot with Twilio | Faveo Docs"
+description: "Configure the Faveo Elea Voice Bot service with Twilio using this step-by-step server administration and setup guide."
 ---
 
 <img alt="Elea voice bot with Twilio" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/elea-voice-bot.svg" width="520" height="337" />

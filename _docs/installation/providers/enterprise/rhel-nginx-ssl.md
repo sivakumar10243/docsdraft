@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2023-12-14
 last_modified_by: TamilSelvan_M
 toc: true
+meta_title: "Let's Encrypt SSL on RHEL Nginx | Faveo Docs"
+description: "Install a free Let's Encrypt SSL certificate for Faveo on RHEL running Nginx, and set up automatic renewal of the certificate."
 ---
 
 # Install LetsEncrypt SSL for Faveo on RHEL OS Running NGINX Web Server <!-- omit in toc -->

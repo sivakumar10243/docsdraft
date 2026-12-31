@@ -4,6 +4,8 @@ title: "Sitemap"
 permalink: /sitemap/
 author_profile: false
 toc: true
+meta_title: "Sitemap | Faveo Docs"
+description: "Browse all the installation, configuration and maintenance guides in the Faveo documentation in one place."
 ---
 
 All the pages in the Faveo documentation, in one place.

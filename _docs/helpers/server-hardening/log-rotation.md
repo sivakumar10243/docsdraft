@@ -8,6 +8,8 @@ last_modified_at: 2024-09-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "OS Patching and House Keeping on Linux Servers"
+meta_title: "OS Patching and Log Rotation | Faveo Docs"
+description: "Automate operating system patching, log rotation and temporary folder cleanup on Linux servers using cron jobs."
 ---
 
 

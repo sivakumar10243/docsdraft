@@ -8,6 +8,8 @@ last_modified_at: 2023-12-09
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing DynamoDB for Faveo.
+meta_title: "Install DynamoDB Local for Faveo | Faveo Docs"
+description: "Install and run DynamoDB Local on your server for use with Faveo Helpdesk."
 ---
 <img alt="DynamoDB" src="https://insightsoftware.com/wp-content/uploads/2022/12/DynamoDB-ODBC-Driver.png" width="200"  />
 

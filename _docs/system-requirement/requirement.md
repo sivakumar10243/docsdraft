@@ -8,6 +8,8 @@ last_modified_at: 2026-02-26
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Faveo Helpdesk System Requirements"
+meta_title: "Faveo System Requirements | Faveo Docs"
+description: "Check the server requirements for Faveo Helpdesk, including the PHP version, extensions and settings, and file permissions."
 ---
 
 - [1. PHP Version](#1-php-version)

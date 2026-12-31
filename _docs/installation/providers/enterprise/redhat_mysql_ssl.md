@@ -8,6 +8,8 @@ last_modified_at: 2025-10-24
 last_modified_by: Sivakumar
 toc: true
 title: Red Hat - MySQL or MariaDB SSL Setup Guide
+meta_title: "MySQL and MariaDB SSL on Red Hat | Faveo Docs"
+description: "Set up SSL certificates for MySQL or MariaDB on Red Hat to encrypt connections between Faveo and the database server."
 ---
 <img alt="Red Hat - MySQL or MariaDB SSL Setup Guide" src="/docs/installation/providers/enterprise/AdvancedEncryptionEngine.png" width="200" />
 

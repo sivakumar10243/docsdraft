@@ -8,6 +8,8 @@ last_modified_at: 2025-06-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install Self-Signed SSL for Faveo on Windows
+meta_title: "Self-Signed SSL on Windows IIS | Faveo Docs"
+description: "Create a self-signed SSL certificate with OpenSSL and install it for Faveo Helpdesk on Windows Server running IIS."
 ---
 
 <img alt="Windows" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Windows_logo_and_wordmark_-_2021.svg/250px-Windows_logo_and_wordmark_-_2021.svg.png" width="200"  />
@@ -166,10 +168,10 @@ The certificate is installed successfully, since this is a self-signed certifica
 
 - Open IIS manager and go to *Server Certificates*, double click on it a new tab will appear.
 
- <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/servercertificates.png" alt="" style=" width:580px ; height:330px ">
+ <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/servercertificates.png" alt="IIS Manager home with Server Certificates highlighted" style=" width:580px ; height:330px ">
 
 - Click on *Import*, a small tab will open, click on three dots and navigate to the *faveo.pfx* file, select the *faveo.pfx file* and enter the password if the certicate is password protected, then click on *OK*, the SSL certificate will be exported.
 
- <img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/certificateadd.png?raw=true" alt="" style=" width:580px ; height:330px ">
+ <img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/certificateadd.png?raw=true" alt="IIS Import Certificate window with the pfx file selected" style=" width:580px ; height:330px ">
 
 - Now add Bindings for the certificate as shown as shown above.

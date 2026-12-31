@@ -8,9 +8,11 @@ last_modified_at: 2025-01-14
 last_modified_by: Mohammad_Asif
 toc: true
 title: AIDE – File Integrity Monitoring (SOC 2 Compliant
+meta_title: "AIDE File Integrity Monitoring | Faveo Docs"
+description: "Set up AIDE file integrity monitoring on your Linux server to detect unauthorised file changes and support SOC 2 compliance."
 ---
 
-<img src="https://linuxaarif.wordpress.com/wp-content/uploads/2013/04/aide_logo.gif?w=200">
+<img alt="AIDE file integrity monitoring logo" src="https://linuxaarif.wordpress.com/wp-content/uploads/2013/04/aide_logo.gif?w=200">
 
 ## 1. Purpose
 This document explains how AIDE is configured, monitored, and alerted across all Linux servers.

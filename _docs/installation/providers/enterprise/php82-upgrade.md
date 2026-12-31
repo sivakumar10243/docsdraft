@@ -8,6 +8,8 @@ last_modified_at: 2024-11-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Upgrade From PHP 8.1.x to PHP 8.2.x for Faveo
+meta_title: "Upgrade PHP 8.1 to 8.2 for Faveo | Faveo Docs"
+description: "Upgrade from PHP 8.1 to PHP 8.2 for Faveo Helpdesk on Ubuntu, Debian, AlmaLinux, Rocky Linux, RHEL, Windows Server and cPanel."
 ---
 
 #  <!-- omit in toc -->
@@ -251,11 +253,11 @@ sudo systemctl restart nginx
 
 -   <a href="https://windows.php.net/downloads/releases/archives/" target="_blank" rel="noopener">Click Here</a> to download php 8.2.9 NTS 64bit file. Extract the zip file & rename it to <code><b>php8.2</b></code>. Now move the renamed <code><b>php8.2</b></code> folder to <code><b>C:\php8.2</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php82-a.png" alt="" style=" width:400px ; height:80px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php82-a.png" alt="PHP 8.2 download list with the 64-bit NTS zip file highlighted" style=" width:400px ; height:80px ">
 
 -   Open <code><b>php8.2</b></code> folder, find <code><b>php.ini-development</b></code> & rename it to <code><b>php.ini</b></code> to make it php configuration file.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/phpconfig.png?raw=true" alt="" style=" width:400px ; height:230px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/phpconfig.png?raw=true" alt="Renaming the php.ini-development file in the PHP folder" style=" width:400px ; height:230px ">
 
 -   Open <code><b>php.ini</b></code> using Notepad++, add the below lines at the end of this file & save the file:
 
@@ -297,15 +299,15 @@ extension=pdo_mysql
 ### Update the Environment Variable for PHP Binary
 - Right click on This PC, go to Properties > Advanced System Settings > Environment Variables.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env1.png" alt="" style=" width:500px ; height:200px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env1.png" alt="Windows System page with Advanced system settings highlighted" style=" width:500px ; height:200px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env2.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env2.png" alt="System Properties window with Environment Variables highlighted" style=" width:500px ; height:300px ">
 
 - Now click on Path > Edit > New & add copied path C:\php8.2\ here and click OK in all 3 tabs.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envpath.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envpath.png" alt="Environment Variables window with Path and Edit highlighted" style=" width:500px ; height:300px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php82-b.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php82-b.png" alt="Windows Path variable with the PHP 8.2 folder added" style=" width:500px ; height:300px ">
 
 ### Enable cacert.pem File in PHP Configuration File
 
@@ -337,13 +339,13 @@ zend_extension = "C:\php8.2\ext\ioncube_loader_win_8.2.dll"
 
 - Open Server Manager, locate <code><b>Tools</b></code> on the top right corner  of the Dashboard, Open <code><b>Internet Information Services (IIS) Manager</b></code>.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/iis.png?raw=true" alt="" style=" width:550px ; height:120px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/iis.png?raw=true" alt="Server Manager Tools menu with IIS Manager highlighted" style=" width:550px ; height:120px ">
 
 
 - Now in the Left Panel of the IIS Manager select the server then you will find the <code><b>Handler Mappings</b></code> it will populate the available options to configure.
 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/handlermap.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/handlermap.png" alt="IIS Manager home with Handler Mappings highlighted" style=" width:400px ; height:250px ">
 
 
 - Open <code><b>Handler Mappings</b></code>, Select <code><b>FastCGI</b></code> Click on <code><b>Edit</b></code> in the Right Panel and update <code><b>c:\php8.2\php-cgi.exe</b></code> path.
@@ -355,7 +357,7 @@ zend_extension = "C:\php8.2\ext\ioncube_loader_win_8.2.dll"
 
 <a href="https://pecl.php.net/package/redis/6.1.0/windows" target="_blank" rel="noopener">Click Here</a> to download PHP 8.2 NTS x64 zip file.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/PHPredis.png" style=" width:400px ; height:250px ">
+<img alt="PHP Redis extension download list for Windows" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/PHPredis.png" style=" width:400px ; height:250px ">
 
 - Unzip the php-redis zip file, a folder will be created, go inside the folder, copy the *php_redis.dll* file and paste it in *C:\php8.2\ext.* *(C:\php\ext incase of Apache WebServer).* 
 - Now enable php redis extension in *php.ini* configuration located in *C:\php8.2.*  *(C:\php incase of Apache WebServer).*
@@ -378,11 +380,11 @@ extension=php_redis.dll
 
 - Login to the cPanel and search for <code><b>MultiPHP Manager</b></code>  as shown in the below snap.
 
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/multi-php-manager.png?raw=true"/>
+<img alt="cPanel search results with MultiPHP Manager highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/multi-php-manager.png?raw=true"/>
 
 - After opening the MultiPHP Manager select the *"checkbox"* of the domain, change the PHP version from the drop-down to PHP 8.2 and click <code><b>Apply</b></code> as shown in the below snap.
 
-<img alt="" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/multiphpmanager.png"/>
+<img alt="Changing a domain to PHP 8.2 in the cPanel MultiPHP Manager" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/multiphpmanager.png"/>
 
 > **Note:** If you are not able to find the PHP version in the drop-down then it is not installed on the server Please contact your Hosting provider and install PHP-8.2 and try again.
 
@@ -390,10 +392,10 @@ extension=php_redis.dll
 
 - Once PHP 8.2 is updated to the domain we need to update PHP version in cron as well to do so, search for <code><b>Cron Jobs</b></code> in the Cpanel search and click on it to open the cron jobs page as below.
 
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/cron-search.png?raw=true"/>
+<img alt="cPanel search results with Cron Jobs highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/cron-search.png?raw=true"/>
 
 
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/Screenshot%20from%202022-11-28%2011-30-14.png?raw=true"/>
+<img alt="Cron Jobs page in cPanel" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/Screenshot%20from%202022-11-28%2011-30-14.png?raw=true"/>
 
 - Once we get to the cronjobs page we need to edit the cron to use the php8.2, to do so we need to edit the cron job to use the domain-specific php path and save as shown in the below snap with the below commands.
 
@@ -402,14 +404,14 @@ Change This
 /usr/local/bin/ea-php8.1 
 ```
 
-<img alt="" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/cronjob1.png"/>
+<img alt="cPanel cron job with the PHP 8.1 path" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/cronjob1.png"/>
 
 To This
 ```
 /usr/local/bin/ea-php8.2
 ```
 
-<img alt="" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/cronjob2.png"/>
+<img alt="cPanel cron job with the PHP 8.2 path" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/cronjob2.png"/>
 
 
 ---

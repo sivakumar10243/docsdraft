@@ -6,6 +6,8 @@ redirect_from:
   - /theme-setup/
 last_modified_at: 2022-05-07
 toc: true
+meta_title: "Install Faveo on CentOS 7 Nginx | Faveo Docs"
+description: "Older guide to installing Faveo Helpdesk on CentOS 7 with the Nginx web server, including packages, database and cron job setup."
 ---
 
 # Installing Faveo Helpdesk Freelancer, paid and Enterprise on CentOS 7 with nginx <!-- omit in toc -->

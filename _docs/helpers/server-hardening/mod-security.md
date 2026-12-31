@@ -8,6 +8,8 @@ last_modified_at: 2024-09-17
 last_modified_by: Mohammad_Asif
 toc: true
 title: "How to enable MOD-SECURITY for Apache2"
+meta_title: "Enable ModSecurity for Apache | Faveo Docs"
+description: "Install ModSecurity on Apache with the OWASP rules to protect your Faveo server with a web application firewall."
 ---
 
 <img alt="ModSecurity" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYw07055f1tNUyhl6voanNZPF-ckTkednD9A&s"/>

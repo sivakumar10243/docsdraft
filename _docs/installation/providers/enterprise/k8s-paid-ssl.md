@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2024-08-27
 toc: true
 title: Install Paid SSL for Faveo on K8s
+meta_title: "Paid SSL for Faveo on Kubernetes | Faveo Docs"
+description: "Install a paid SSL certificate for Faveo on Kubernetes using Secrets, ConfigMaps and the NGINX Ingress."
 ---
 
 

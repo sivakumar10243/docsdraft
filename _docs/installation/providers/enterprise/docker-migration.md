@@ -8,8 +8,10 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Faveo Helpdesk Migration to Docker
+meta_title: "Migrate Faveo to Docker | Faveo Docs"
+description: "Move Faveo Helpdesk from an existing server to Docker, including file system and database backup and restore steps."
 ---
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Docker_Logo.png" alt="drawing" width="300"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Docker_Logo.png" alt="Docker logo" width="300"/>
 
 This documentation outlines the step-by-step process for migrating Faveo Helpdesk from a legacy server to a Dockerized environment.
 

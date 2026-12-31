@@ -8,6 +8,8 @@ last_modified_at: 2025-07-15
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Faveo Helpdesk on Windows Server
+meta_title: "Install Faveo on Windows IIS | Faveo Docs"
+description: "Install Faveo Self-Hosted Helpdesk on Windows Server with IIS. Follow the server setup, prerequisites and installation steps."
 ---
 <style>p>code, a>code, li>code, figcaption>code, td>code {background: #dedede;}</style>
 
@@ -45,9 +47,9 @@ Before we follow the installation steps <a href="https://notepad-plus-plus.org/d
 
 To install IIS Server open Server Manager and locate the <code><b>Manage</b></code> button on the top right corner click on it and select  <code><b>Add Roles and Features</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/servermanager.png" alt="" style=" width:550px ; height:120px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/servermanager.png" alt="Windows search result for Server Manager" style=" width:550px ; height:120px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/addroles.png" alt="" style=" width:550px ; height:120px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/addroles.png" alt="Server Manager Manage menu with Add Roles and Features highlighted" style=" width:550px ; height:120px ">
 
 - A wizard will open displaying the overview, click on <code><b>Next</b></code>, and under <code><b>Installation Type</b></code> select <code><b>Role-based and Feature-based installation</b></code> and select <code><b>Next</b></code>. 
 
@@ -57,17 +59,17 @@ To install IIS Server open Server Manager and locate the <code><b>Manage</b></co
 
 
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/Server-roles.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/Server-roles.png?raw=true" alt="Add Roles wizard with Web Server (IIS) selected" style=" width:400px ; height:250px ">
 
 
 - In the <code><b>Features</b></code> section locate the <code><b>.NET Framework 3.5 and .NET Framework 4.7</b></code> select the packages as shown in the below image:
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/netframeworl.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/netframeworl.png?raw=true" alt="Add Roles wizard with the .NET Framework features selected" style=" width:400px ; height:250px ">
 
 
 - In the <code><b>Role Services</b></code> section locate the <code><b>Application Development</b></code> select the package <code><b>CGI</b></code> and click <code><b>Next</b></code>.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/cgi.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/cgi.png?raw=true" alt="Add Roles wizard with CGI selected under Application Development" style=" width:400px ; height:250px ">
 
 
 
@@ -84,11 +86,11 @@ name="2Install-PHP-8.4"></a>
 
 -   <a href="https://windows.php.net/downloads/releases/archives/" target="_blank" rel="noopener">Click Here</a> to download php 8.4.9 NTS 64bit file. Extract the zip file & "rename it to <code><b>php8.4</b></code>. Now move the renamed <code><b>php8.4</b></code> folder to <code><b>C:\php8.4</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php84-a.png" alt="" style=" width:400px ; height:150px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php84-a.png" alt="PHP 8.4 download list with the 64-bit NTS zip file highlighted" style=" width:400px ; height:150px ">
 
 -   Open <code><b>php8.4</b></code> folder, find <code><b>php.ini-development</b></code> & rename it to <code><b>php.ini</b></code> to make it php configuration file.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/phpconfig.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/phpconfig.png?raw=true" alt="Renaming the php.ini-development file in the PHP folder" style=" width:400px ; height:250px ">
 
 -   Open <code><b>php.ini</b></code> using Notepad++, add the below lines at the end of this file & save the file:
 
@@ -128,15 +130,15 @@ extension=pdo_mysql
 ### <strong>2.a. Update the Environment Variable for PHP Binary</strong>
 - Right click on This PC, go to Properties > Advanced System Settings > Environment Variables.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env1.png" alt="" style=" width:500px ; height:200px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env1.png" alt="Windows System page with Advanced system settings highlighted" style=" width:500px ; height:200px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env2.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env2.png" alt="System Properties window with Environment Variables highlighted" style=" width:500px ; height:300px ">
 
 - Now click on Path > Edit > New & add copied path C:\php8.4\ here and click OK in all 3 tabs.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envpath.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envpath.png" alt="Environment Variables window with Path and Edit highlighted" style=" width:500px ; height:300px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php84-b.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php84-b.png" alt="Windows Path variable with the PHP 8.4 folder added" style=" width:500px ; height:300px ">
 
 ### <strong>2.b. Enable cacert.pem File in PHP Configuration File</strong>
 
@@ -160,12 +162,12 @@ name="3Create-FastCGI-Handler-Mapping"></a>
 
 
 - Open Server Manager, locate <code><b>Tools</b></code> on the top right corner  of the Dashboard, Open <code><b>Internet Information Services (IIS) Manager</b></code>.
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/iis.png?raw=true" alt="" style=" width:550px ; height:150px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/iis.png?raw=true" alt="Server Manager Tools menu with IIS Manager highlighted" style=" width:550px ; height:150px ">
 
 
 - Now in the Left Panel of the IIS Manager select the server then you will find the <code><b>Handler Mappings</b></code> it will populate the available options to configure.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/handlermap.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/handlermap.png" alt="IIS Manager home with Handler Mappings highlighted" style=" width:400px ; height:250px ">
 
 - Open <code><b>Handler Mappings</b></code>, Click on <code><b>Add Module Mapping</b></code> in the Right Panel, Add Module Mapping window will appear. Add the below values in the respective fields.
 
@@ -187,13 +189,13 @@ FastCgiModule
 FastCGI
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/modulemapping.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/modulemapping.png" alt="IIS Handler Mappings with the Add Module Mapping window for PHP" style=" width:400px ; height:250px ">
 
 By default, IIS configures PHP only to accept GET, POST, and HEAD request types. Since Faveo makes use of other requests types (such as DELETE and PUT), you must manually change the PHP handler to allow them.
 
 - Click on the <code><b>Request Restrictions</b></code> button, then switch to the <code><b>Verbs</b></code> tab. Switch the radio button to <code><b>All Verbs</b></code>, then click <code><b>OK</b></code> to close the window, then <code><b>OK</b></code> again to close the other.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Verbs2.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Verbs2.png?raw=true" alt="IIS Request Restrictions window with All verbs selected" style=" width:400px ; height:250px ">
 
 **Note:** You may be prompted with an alert to <code><b>fix</b></code> the path to the PHP executable. If so, just put double-quotation marks around the path that already exists in the <code><b>Executable</b></code> box and it will save successfully.
 
@@ -207,30 +209,30 @@ phpinfo();
 - Now go back to the main server configuration and select <code><b>Default Document</b></code>. Open <code><b>Default Document</b></code>, Click on <code><b>Add</b></code> from the Right Panel, a new window will appear. Add the value <code><b>index.php</b></code> and click <code><b>OK</b></code>.
 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/defaultdoc.png" alt="" style=" width:400px ; height:250px ">
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/indexphp.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/defaultdoc.png" alt="IIS Manager home with Default Document highlighted" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/indexphp.png?raw=true" alt="Adding index.php as a default document in IIS" style=" width:400px ; height:250px ">
 
 - Now if you visit "http://localhost" in the browser you should be able to see PHP Info page.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/phpinfo.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/phpinfo.png?raw=true" alt="PHP info page in the browser" style=" width:400px ; height:250px ">
 
 **Note:** If you don't see the above php page and see the error page like below, you need to install the relevant C++ Redistributable for Visual Studio.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/error-iis.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/error-iis.png" alt="IIS HTTP Error 500.0 Internal Server Error page" style=" width:400px ; height:250px ">
 
 #### Install Visual Studio (Conditional Step)
 - <a href="https://docs.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170" target="_blank" rel="noopener" > Click Here</a> to download the Visual Studio.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4.png" alt="Visual C++ Redistributable download page with the x64 link highlighted" style=" width:500px ; height:250px ">
 
 - Execute the installer to perform the required installation.
 - Accept the License Agreement terms and click <code><b>Install</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4a.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4a.png" alt="Visual C++ Redistributable setup with the license accepted" style=" width:500px ; height:250px ">
 
 - Click <code><b>Close</b></code> to finish the installation.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4b.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4b.png" alt="Visual C++ Redistributable setup completed successfully" style=" width:500px ; height:250px ">
 
 
 
@@ -271,27 +273,27 @@ Wkhtmltopdf is an open source simple and much effective command-line shell utili
 
 -   <a href="https://wkhtmltopdf.org/downloads.html" target="_blank" rel="noopener">Click Here</a> to download 64-bit wkhtmltopdf-0.12.6-1.exe installer file.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf.png" alt="wkhtmltopdf download page with the Windows 64-bit installer highlighted" style=" width:400px ; height:250px ">
 
 - Run the downloaded <code><b>wkhtmltopdf-0.12.6-1.exe installer</b></code>.
 
 - Click <code><b>I Agree</b></code> on the license agreement screen.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf1.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf1.png" alt="wkhtmltopdf setup license agreement with I Agree highlighted" style=" width:400px ; height:250px ">
 
 - Specify the installation destination folder or leave it as default location and click <code><b>Install</b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf2.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf2.png" alt="wkhtmltopdf setup with the install location and Install button" style=" width:400px ; height:250px ">
 
 - When installation is complete, click the <code><b>Close</b></code> button.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf3.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf3.png" alt="wkhtmltopdf setup showing that installation is complete" style=" width:400px ; height:250px ">
 
 - Now copy wkhtmltox.dll located at C:\Program Files\wkhtmltopdf\bin and paste it in C:\php8.4\ext
 
 - Update the Environmet variable for wkhtmltopdf. <code><b>Refer to section (2.a) for adding Environment Variable</b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envwkhtml.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envwkhtml.png" alt="Windows Path variable with the wkhtmltopdf bin folder added" style=" width:400px ; height:250px ">
 
 
 <a id="7Upload-Faveo" 
@@ -306,9 +308,9 @@ C:\inetpub\wwwroot\
 
 - Right click on <code><b>wwwroot</b></code> directory and in the security tab click on edit and add user <code><b>IUSR</b></code>. Give full permissions to <code><b>IIS_IUSRS</b></code>, <code><b>IUSR</b></code> and <code><b>Users</b></code> for the wwwroot folder.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Permission.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Permission.png?raw=true" alt="Windows folder permissions with full control allowed for Users" style=" width:400px ; height:250px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/permissioniis.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/permissioniis.png" alt="Windows folder permissions with full control allowed for IIS_IUSRS" style=" width:400px ; height:250px ">
 
 Give full permissions (same as above) to the Windows Temp folder as well:
 
@@ -332,7 +334,7 @@ name="8Configure-Faveo-in-IIS-Manager"></a>
 ``` 
 
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/BasicSettings.png?raw=true" alt="" style=" width:400px ; height:200px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/BasicSettings.png?raw=true" alt="IIS Basic Settings with the physical path of the website" style=" width:400px ; height:200px ">
 
 <a id="9Configure-web.config-file-for-IIS" 
 name="9Configure-web.config-file-for-IIS"></a>
@@ -380,7 +382,7 @@ name="9Configure-web.config-file-for-IIS"></a>
 -   <a href="https://www.iis.net/downloads/microsoft/url-rewrite" target="_blank" rel="noopener">Click Here</a> to download URL Rewrite. Click on <code><b>Install this Extension</b></code> execute the installer and click <code><b>Install</b></code>.
 - URL Rewrite enables Web administrators to create powerful rules to implement URLs that are easier for users to remember and easier for search engines to find.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/URL-Rewrite.png" alt="" style=" width:400px ; height:200px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/URL-Rewrite.png" alt="Microsoft IIS page for downloading the URL Rewrite extension" style=" width:400px ; height:200px ">
 
 <a id="10Setting-up-the-Database" 
 name="10Setting-up-the-Database"></a>
@@ -426,7 +428,7 @@ name="11Setting-up-Bindings"></a>
 
 - Then in the right panel, you will see the <code><b>Bindings</b></code> option click on it, a new window will open select HTTP and edit the hostname to your concerned Domain as  shown below:
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/bindingnew.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/bindingnew.png" alt="IIS site binding with the host name entered" style=" width:400px ; height:250px ">
 
 - After adding the Bindings we need to edit the <code><b>host file</b></code>, which will present be at this location.
 
@@ -458,7 +460,7 @@ name="12Configure-Task-Scheduler"></a>
 - To open Task scheduler press <code><b>Win+R</b></code> and type <code><b>taskschd.msc</b></code>.
 - On the Right pane of the Task scheduler select <code><b>Create Basic Task</b></code> enter a <code><b>Name</b></code> for the task and click <code><b>Next</b></code>.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/TaskScheduler.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/TaskScheduler.png?raw=true" alt="Run window and Task Scheduler with Create Basic Task highlighted" style=" width:400px ; height:250px ">
 
 - Under <code><b>Task Trigger</b></code>, section select <code><b>Daily</b></code> and click <code><b>Next</b></code> and leave the default values in <code><b>Daily</b></code> section tick the <code><b>Synchronize across time zones</b></code> and proceed <code><b>Next</b></code>.
 
@@ -476,17 +478,17 @@ C:\Windows\System32\cmd.exe
 /c php "c:\inetpub\wwwroot\artisan" schedule:run
 ```
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Taskschd.gif?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Taskschd.gif?raw=true" alt="Animation showing how to create a basic task in Task Scheduler" style=" width:400px ; height:250px ">
 
 - Finally under the <code><b>Finish</b></code> section select the <code><b>checkbox</b></code> to open the properties window after finish and click the <code><b>Finish</b></code> button.
 
 - In the properties window, select the <code><b>Triggers</b></code> tab, click on <code><b>Edit</b></code> and select the checkbox for <code><b>Repeat task every</b></code> set values to run every <code><b>5 minutes</b></code>, for a duration of <code><b>indefinitely</b></code> and click on <code><b>OK</b></code>.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/TaskTrigger.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/TaskTrigger.png?raw=true" alt="Task trigger set to repeat every 5 minutes indefinitely" style=" width:400px ; height:250px ">
 
 - Similarly add two more triggers <code><b>At log on</b></code> & <code><b>At startup up</b></code>, set values to run every <code><b>5 minutes</b></code>, for a duration of <code><b>indefinitely</b></code> and click on <code><b>OK</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/trigger.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/trigger.png" alt="Task Scheduler triggers for daily, at log on and at startup" style=" width:400px ; height:250px ">
 
 **Queue Drivers**
 

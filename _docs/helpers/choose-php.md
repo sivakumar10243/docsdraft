@@ -8,6 +8,8 @@ last_modified_at: 2023-02-04
 last_modified_by: Mohammad_Asif
 toc: true
 title: Upgrade PHP Version for Faveo
+meta_title: "Upgrade PHP for Faveo Helpdesk | Faveo Docs"
+description: "Follow the PHP upgrade guide for Faveo Helpdesk, including supported PHP versions, required extensions and server configuration."
 ---
 
 <img alt="PHP" src="https://www.php.net/images/logos/new-php-logo.svg" width="200" />

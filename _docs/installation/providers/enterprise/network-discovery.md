@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Faveo Network Discovery Tool on Linux Distributions.
+meta_title: "Install Faveo Network Discovery | Faveo Docs"
+description: "Install and configure the Faveo Network Discovery tool on Linux servers using this step-by-step technical setup guide."
 ---
 
 [<strong>Introduction :</strong>](#introduction:) 

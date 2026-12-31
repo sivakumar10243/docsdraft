@@ -8,6 +8,8 @@ last_modified_at: 2025-06-13
 last_modified_by: Sivakumar
 toc: true
 title: Install Paid SSL for Faveo on Debain
+meta_title: "Paid SSL for Faveo on Debian Nginx | Faveo Docs"
+description: "Install a paid SSL certificate for Faveo Helpdesk on Debian with Nginx, including certificate file locations and web server configuration."
 ---
 
 

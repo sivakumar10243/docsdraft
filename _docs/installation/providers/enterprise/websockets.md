@@ -8,6 +8,8 @@ last_modified_at: 2026-12-18
 last_modified_by: Sivakumar
 toc: true
 title: Enabling WebSockets in Faveo Helpdesk (Laravel Reverb)
+meta_title: "Enable WebSockets in Faveo | Faveo Docs"
+description: "Configure WebSockets and Laravel Reverb for Faveo Helpdesk to support real-time communication in your self-hosted installation."
 ---
 
 <img alt="WebSocket" src="https://upload.wikimedia.org/wikipedia/commons/c/cd/WebSocket_colored_logo.svg" width="150" height="150" />

@@ -9,6 +9,8 @@ last_modified_by: Sivakumar
 toc: true
 title: Install Self-Signed SSL for Faveo on RHEL
 
+meta_title: "Self-Signed SSL on RHEL Apache | Faveo Docs"
+description: "Create and install a self-signed SSL certificate for Faveo Helpdesk on RHEL with Apache, including the root CA and web server configuration."
 ---
 
 

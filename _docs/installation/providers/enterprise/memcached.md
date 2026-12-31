@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Memcached for Faveo
+meta_title: "Install Memcached for Faveo | Faveo Docs"
+description: "Set up Memcached for Faveo Helpdesk with installation instructions, server configuration and integration steps."
 ---
 <img alt="Memcached" src="https://cdn.icon-icons.com/icons2/2699/PNG/512/memcached_logo_icon_170963.png" width="200"  />
 
@@ -286,7 +288,7 @@ sudo systemctl restart memcached
 
 <a href="https://pecl.php.net/package/memcached/3.4.0/windows" target="_blank" rel="noopener">Click Here</a> to download PHP 8.4 x64 extension zip file (NTS or TS depending on the PHP type) for Memcached.
 
-<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/installation/providers/enterprise/windows-images/memcached-php84.png" alt="" style=" width:400px ; height:150px ">
+<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/installation/providers/enterprise/windows-images/memcached-php84.png" alt="PHP Memcached extension download list with PHP 8.4 NTS x64 highlighted" style=" width:400px ; height:150px ">
 
 - Unzip the downloaded zip file *(php_memcached-3.2.0rc2-8.4-nts-vs16-x64.zip file or php_memcached-3.4.0.8.4-nts-vs17-x64.zip file)*.
 

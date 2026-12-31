@@ -8,6 +8,8 @@ last_modified_at: 2024-11-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Faveo Installation on Windows with Wamp Server
+meta_title: "Install Faveo on WAMP | Faveo Docs"
+description: "Learn how to install Faveo Self-Hosted Helpdesk on Windows using WAMP, including prerequisites and configuration steps."
 ---
 
 <style>p>code, a>code, li>code, figcaption>code, td>code {background: #dedede;}</style>
@@ -42,7 +44,7 @@ title: Faveo Installation on Windows with Wamp Server
 Hover your mouse over "PHP," and you should see a list of available PHP versions.
 Select PHP 8.4 (if available) from the list.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/php-version.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/php-version.png" alt="WampServer menu for choosing the PHP version" style=" width:500px">
 
 
 <a id="2" name="2"></a>
@@ -66,7 +68,7 @@ C:\wamp64\www
 
 - Click the "Create" button.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/phpmyadmin.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/phpmyadmin.png" alt="phpMyAdmin Databases page with the Create button highlighted" style=" width:500px">
 
 - Your new database should now be created.
 
@@ -94,7 +96,7 @@ zend_extension = "C:\wamp64\bin\php\php8.4.13\ext\ioncube_loader_win_8.4.dll"
 http://127.0.0.1\loader-wizard.php
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache32.png" alt="" style=" width:500px ; height:150px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache32.png" alt="ionCube Loader Wizard showing that the loader is installed" style=" width:500px ; height:150px ">
 
 
 <a id="5" name="5"></a>
@@ -104,27 +106,27 @@ Wkhtmltopdf is an open source simple and much effective command-line shell utili
 
 -   <a href="https://wkhtmltopdf.org/downloads.html" target="_blank" rel="noopener">Click Here</a> to download 64-bit wkhtmltopdf-0.12.6-1.exe installer file.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf.png" alt="wkhtmltopdf download page with the Windows 64-bit installer highlighted" style=" width:400px ; height:250px ">
 
 - Run the downloaded <code><b>wkhtmltopdf-0.12.6-1.exe installer</b></code>.
 
 - Click <code><b>I Agree</b></code> on the license agreement screen.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf1.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf1.png" alt="wkhtmltopdf setup license agreement with I Agree highlighted" style=" width:400px ; height:250px ">
 
 - Specify the installation destination folder or leave it as default location and click <code><b>Install</b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf2.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf2.png" alt="wkhtmltopdf setup with the install location and Install button" style=" width:400px ; height:250px ">
 
 - When the installation is complete, click the <code><b>Close</b></code> button.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf3.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf3.png" alt="wkhtmltopdf setup showing that installation is complete" style=" width:400px ; height:250px ">
 
 - Now copy <code><b>wkhtmltox.dll</b></code> located at <code><b>C:\Program Files\wkhtmltopdf\bin</b></code> and paste it in <code><b>C:\wamp64\bin\php\php8.4.13\ext</b></code>
 
 - Update the Environment variable for <code><b>wkhtmltopdf</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envwkhtml.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envwkhtml.png" alt="Windows Path variable with the wkhtmltopdf bin folder added" style=" width:400px ; height:250px ">
 
 <a id="6" name="6"></a>
 ## 6. Configure the PHP 8.4
@@ -151,7 +153,7 @@ extension=soap
 extension=sockets
 extension=sodium
 ```
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/Extension.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/Extension.png" alt="WampServer menu with the list of PHP extensions" style=" width:500px">
 
 - PHP > PHP settings > ... several options to be modified
 
@@ -164,21 +166,21 @@ post_max_size = 1024M
 short_open_tag = On
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/PHP%20Setting.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/PHP%20Setting.png" alt="WampServer menu with the PHP settings" style=" width:500px">
 
 - Update the Environment Variable for PHP Binary.
 
 - Right click on This PC, go to <code><b>Properties > Advanced System Settings ></b></code> Environment Variables.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env1.png" alt="" style=" width:500px ; height:200px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env1.png" alt="Windows System page with Advanced system settings highlighted" style=" width:500px ; height:200px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env2.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env2.png" alt="System Properties window with Environment Variables highlighted" style=" width:500px ; height:300px ">
 
 - Now click on Path > Edit > New & add copied path <code><b>C:\php</b> </code> here and click OK in all 3 tabs.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envpath.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envpath.png" alt="Environment Variables window with Path and Edit highlighted" style=" width:500px ; height:300px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/php-env.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/php-env.png" alt="Windows Path variable with the WampServer PHP folder added" style=" width:500px ; height:300px ">
 
 
 <a id="7" name="7"></a>
@@ -187,7 +189,7 @@ short_open_tag = On
 
 <a href="https://pecl.php.net/package/redis/6.1.0/windows" target="_blank" rel="noopener">Click Here</a> to download PHP 8.4 Non Thread Safe (TS) x64 zip file.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/PHPredis.png" style=" width:400px ; height:250px ">
+<img alt="PHP Redis extension download list for Windows" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/PHPredis.png" style=" width:400px ; height:250px ">
 
 - Unzip the php-redis zip file, a folder will be created, go inside the folder, copy the <code><b>php_redis.dll</b></code> file and paste it in <code><b>C:\wamp64\bin\php\php8.4.13\ext</b></code>. (C:\xampp\php incase of Apache WebServer).
 - Now enable php redis extension in <code><b>phpForApache.ini</b></code> configuration located in <code><b>C:\wamp64\bin\php\php8.4.13</b></code>.  
@@ -203,7 +205,7 @@ extension=php_redis.dll
 - To open Task scheduler press <b>Win+R</b> and type <code><b>taskschd.msc</b></code>.
 - On the Right pane of the Task scheduler select <code><b>Create Basic Task</b></code> enter a <code><b>Name</b></code> for the task and click <code><b>Next</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache34.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache34.png" alt="Windows Task Scheduler with Create Basic Task highlighted" style=" width:500px ; height:250px ">
 
 - Under <code><b>Task Trigger</b></code>, section select <code><b>Daily</b></code> and click <code><b>Next</b></code> and leave the default values in <code><b>Daily</b></code> section tick the <code><b>Synchronize across time zones</b></code> and proceed <code><b>Next</b></code>.
 
@@ -220,17 +222,17 @@ C:\Windows\System32\cmd.exe
 ```
 /c php "C:\wamp64\www\faveo\artisan" schedule:run
 ```
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache35.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache35.png" alt="Create Basic Task wizard with the program and arguments filled in" style=" width:500px ; height:250px ">
 
 - Finally under the <code><b>Finish</b></code> section select the <code><b>checkbox</b></code> to open the properties window after finish and click the <code><b>Finish</b></code> button.
 
 - In the properties window, select the <code><b>Triggers</b></code> tab, click on <code><b>Edit</b></code> and select the checkbox for <code><b>Repeat task every</b></code> set values to run every <code><b>5 minutes</b></code>, for a duration of <code><b>indefinitely</b></code> and click on <code><b>OK</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache37.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache37.png" alt="Task trigger set to repeat every 5 minutes indefinitely" style=" width:500px ; height:250px ">
 
 - Similarly add two more triggers <code><b>At log on</b></code> & <code><b>At startup up</b></code>, set values to run every <code><b>5 minutes</b></code>, for a duration of <code><b>indefinitely</b></code> and click on <code><b>OK</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/trigger.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/trigger.png" alt="Task Scheduler triggers for daily, at log on and at startup" style=" width:400px ; height:250px ">
 
 
 <a id="9" name="9"></a>
@@ -260,7 +262,7 @@ Include conf/extra/httpd-ssl.conf
 LoadModule socache_shmcb_module modules/mod_socache_shmcb.so
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/httpd.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/httpd.png" alt="Apache conf folder with httpd.conf highlighted" style=" width:500px">
 
 
 ### Step 1: Install Chocolatey
@@ -273,7 +275,7 @@ LoadModule socache_shmcb_module modules/mod_socache_shmcb.so
 Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/chocol.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/chocol.png" alt="PowerShell window installing Chocolatey" style=" width:500px">
 
 - You may be prompted to confirm the execution of scripts. Enter <code><b>"A"</b></code> and press Enter to allow the script to run.
 
@@ -285,7 +287,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.We
 choco --version
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/choco-v.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/choco-v.png" alt="PowerShell showing the installed Chocolatey version" style=" width:500px">
 
 ### Step 2: Install OpenSSL
 
@@ -303,14 +305,14 @@ choco install openssl
 
 - Wait for the installation to complete. Chocolatey will download and install OpenSSL and its dependencies.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/openssl.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/openssl.png" alt="Command Prompt installing OpenSSL with Chocolatey" style=" width:500px">
 
 - To verify the OpenSSL installation, run: 
 ```
 openssl version
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-v.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-v.png" alt="Command Prompt showing the installed OpenSSL version" style=" width:500px">
 
 
 #### Generate a private key for the CA
@@ -325,7 +327,7 @@ Create a directory named SSL under C directory like <code><b>C:\SSL</b></code>, 
 openssl ecparam -out faveoroot.key -name prime256v1 -genkey
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-1.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-1.png" alt="OpenSSL command creating the root CA private key" style=" width:500px">
 
 #### Generate a certificate signing request for the CA
 
@@ -335,7 +337,7 @@ From the command prompt run the below command which will create a CSR (certifica
 openssl req -new -sha256 -key faveoroot.key -out faveoroot.csr
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-2.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-2.png" alt="OpenSSL command creating the root CA signing request" style=" width:500px">
 
 The above command will ask for the below information if needed you can provide them or you can just hit enter and skip them but it is recommended to give the meaningful details.
 
@@ -356,7 +358,7 @@ openssl x509 -req -sha256 -days 3650 -in faveoroot.csr -signkey faveoroot.key -o
 ```
 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-3.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-3.png" alt="OpenSSL command creating the root CA certificate" style=" width:500px">
 
 The above command will create a file and save it as faveorootCA.crt in the SSL directory.
 
@@ -368,7 +370,7 @@ The below command will create a private key file for the server SSL certificate.
 openssl ecparam -out private.key -name prime256v1 -genkey
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-4.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-4.png" alt="OpenSSL command creating the server private key" style=" width:500px">
 
 The above command will save a key file with the name private.key for the server SSL certificate.
 
@@ -380,7 +382,7 @@ The below command will create a Certificate Signing Request for the Server SSL.
 openssl req -new -sha256 -key private.key -out faveolocal.csr
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-5.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-5.png" alt="OpenSSL command creating the server certificate signing request" style=" width:500px">
 
 It will ask for the details below we should give the details as shown below.
 
@@ -400,7 +402,7 @@ The below command will create the server SSL certificate which is signed by the 
 openssl x509 -req -in faveolocal.csr -CA  faveorootCA.crt -CAkey faveoroot.key -CAcreateserial -out faveolocal.crt -days 3650 -sha256 
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-6.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-6.png" alt="OpenSSL command signing the server certificate with the root CA" style=" width:500px">
 
 The above command will create a server SSL file and save it in the name faveolocal.crt, this certificate will be valid for 3650 days which is ten years.
 
@@ -410,7 +412,7 @@ The above command will create a server SSL file and save it in the name faveoloc
 openssl x509 -in faveolocal.crt -text -noout  
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-7.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-7.png" alt="OpenSSL output with the server certificate details" style=" width:500px">
 
 #### Compiling the created certificate and key file as .pfx file
 
@@ -419,31 +421,31 @@ As windows need the certificate file in .pfx format which will contain the both 
 openssl pkcs12 -export -out cert.pfx -inkey private.key -in faveolocal.crt -certfile faveorootCA.crt
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-8.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/ssl-8.png" alt="OpenSSL command exporting the certificate to a pfx file" style=" width:500px">
 
 The above command will create a .pfx file with the name cert.pfx in the SSL directory.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/openssl-dir.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/openssl-dir.png" alt="SSL folder in Windows with the certificate and key files" style=" width:500px">
 
 #### Installing the SSL certificate
 
 - Navigate inside your SSL directory and double click on faveorootCA.crt
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-1.png" alt="" style=" width:300px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-1.png" alt="Windows certificate window with Install Certificate highlighted" style=" width:300px">
 
 - Click on Install Certificate → Select local machine→ Click on next
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-2.png" alt="" style=" width:300px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-2.png" alt="Certificate Import Wizard with Local Machine selected" style=" width:300px">
 
 - Select “Trusted Root Certification Authorities” directory and click on OK.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-3.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-3.png" alt="Certificate Import Wizard with the Trusted Root Certification Authorities store selected" style=" width:500px">
 
 - Click Next and Finish. You should get imported successful .
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-4.png" alt="" style=" width:300px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-4.png" alt="Last step of the Certificate Import Wizard with Finish highlighted" style=" width:300px">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-5.png" alt="" style=" width:300px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cert-5.png" alt="Message confirming that the certificate import was successful" style=" width:300px">
 
 ### Step 3: Download & Enable cacert.pem File in PHP Configuration File
 
@@ -458,11 +460,11 @@ curl.cainfo = "C:\wamp64\bin\php\php8.4.13\cacert.pem"
 
 - Edit the faveorootCA.crt and copy the content.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/faveorootCA.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/faveorootCA.png" alt="Content of the faveorootCA.crt certificate file" style=" width:500px">
 
 - Edit the cacert.pem file and append the content copied from faveorootCA.crt in this file.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cacert.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/cacert.png" alt="Root CA certificate content added to the cacert.pem file" style=" width:500px">
 
 - Save and Close the File.
 
@@ -471,11 +473,11 @@ curl.cainfo = "C:\wamp64\bin\php\php8.4.13\cacert.pem"
 
 - Open the hosts file from the path <code><b>C:\Windows\System32\drivers\etc </b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/hosts.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/hosts.png" alt="hosts file in the Windows etc folder" style=" width:500px">
 
 - Map your custom domain to 127.0.0.1
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/hosts-map.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/hosts-map.png" alt="hosts file with a custom domain mapped to 127.0.0.1" style=" width:500px">
 
 - Save and Close the File.
 
@@ -494,12 +496,12 @@ SSLCertificateKeyFile "C:\SSL\private.key"
 SSLCACertificateFile "C:\SSL\faveorootCA.crt"
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/httpd-ssl.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/httpd-ssl.png" alt="Apache httpd-ssl.conf with the certificate paths highlighted" style=" width:500px">
 
 Update  the “DocumentRoot” to value to “C:\wamp64\www” 
 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/https-ssl-doc.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Wamp-Images/https-ssl-doc.png" alt="Apache httpd-ssl.conf with the DocumentRoot highlighted" style=" width:500px">
 
 Restart the apache service from WAMP tray and visit https://faveo.localhost from your browser and Self Sign the certificate.
 

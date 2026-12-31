@@ -8,6 +8,8 @@ last_modified_at: 2023-11-3
 last_modified_by: TamilSelvan_M
 toc: true
 title: Faveo Installation on Ubuntu with Plesk Panel
+meta_title: "Install Faveo on Ubuntu with Plesk | Faveo Docs"
+description: "Install Faveo Helpdesk on Ubuntu with the Plesk panel, including domain, PHP, ionCube, database, scheduled task and SSL setup."
 ---
 
 <style>p>code, a>code, li>code, figcaption>code, td>code {background: #dedede;}</style>
@@ -37,11 +39,11 @@ title: Faveo Installation on Ubuntu with Plesk Panel
 
 - Go to <code><b>Websites & Domains</b></code>, click <code><b>Add Domain</b></code> and follow on-screen instructions.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-domain.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-domain.png" alt="Plesk Websites &amp; Domains page with the Add Domain button" style=" width:600px">
 
 - Click <code><b>Add Domain</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/new-domain.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/new-domain.png" alt="Plesk Adding New Domain form" style=" width:600px">
 
 The new domain name is now shown in the list at the bottom of the screen.
 
@@ -51,15 +53,15 @@ The new domain name is now shown in the list at the bottom of the screen.
 
 Go to <b>Websites & Domains > domain name > Files</b>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/upload-Faveo-zip.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/upload-Faveo-zip.png" alt="Plesk File Manager with Upload File highlighted" style=" width:600px">
 
 - Click the <code><b>httpdocs</b></code> folder to open it, click <code><b>Upload File</b></code>, select the archive file, and click <code><b>Open</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/Extract-zip.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/Extract-zip.png" alt="Plesk File Manager with Extract Files highlighted for the zip file" style=" width:600px">
 
 - Once the file has been uploaded, click the <code><b>checkbox</b></code> next to it and select the <code><b>Extract Files</b></code> option.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/Extract-files.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/Extract-files.png" alt="Plesk Extract Files window with Replace existing files selected" style=" width:600px">
 
 
 <a id="3" name="3"></a>
@@ -69,11 +71,11 @@ Go to <b>Websites & Domains > domain name > Files</b>.
 
 Step 1: In Plesk, go to <code><b>Tools & Settings</b></code> and click <code><b>Updates</b></code> (under Plesk).
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/updates.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/updates.png" alt="Plesk Tools &amp; Settings page with Updates highlighted" style=" width:600px">
 
 Step 2: On the Updates and Upgrades page, click <code><b>Add/Remove Components</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-remove-components.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-remove-components.png" alt="Plesk updates page with Add/Remove Components highlighted" style=" width:600px">
 
 Step 3: On the Add/Remove Components page, expand: 
 
@@ -81,33 +83,33 @@ Step 3: On the Add/Remove Components page, expand:
 
 - Select required PHP versions for installation/uninstallation and click <code><b>Continue</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/install-php8-1.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/install-php8-1.png" alt="Plesk component list with PHP versions selected" style=" width:600px">
 
 Step 4: Go to <b>Websites & Domains > Hosting Settings > PHP version</b>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/php-version.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/php-version.png" alt="Plesk domain dashboard with PHP highlighted" style=" width:600px">
 
 Step 5: Now select the <code><b>PHP Version 8.1.X</b></code>, then scroll down and press <code><b>OK</b></code>:
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/change-php-version.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/change-php-version.png" alt="Plesk PHP settings with version and performance values highlighted" style=" width:600px">
 
 ### 3.b. Setting Up ionCube
 
 Go to <b>Tools & Settings > PHP Settings</b>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/php-settings.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/php-settings.png" alt="Plesk Tools &amp; Settings page with PHP Settings highlighted" style=" width:600px">
 
 Click on the required PHP handler, for example, <code><b>8.1.X FPM application</b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/fpm-application.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/fpm-application.png" alt="Plesk PHP handlers with the 8.1 FPM application highlighted" style=" width:600px">
 
 Go to <code><b>Manage PECL Packages</b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/pecl-packages.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/pecl-packages.png" alt="Plesk PHP settings with Manage PECL Packages highlighted" style=" width:600px">
 
 Search <code><b>"ioncube"</b></code> and click <code><b>install</b></code> the ioncube loader
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/pecl-installer.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/pecl-installer.png" alt="Installing the ionCube Loader from the Plesk PECL packages" style=" width:600px">
 
 
 ### 3.c. Install wkhtmltopdf
@@ -128,7 +130,7 @@ Click <code><b>Databases</b></code> from the left-side menu to <b>create a new d
 
 Click the <code><b>Add Database</b></code> button.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-database.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-database.png" alt="Plesk Databases page with the Add Database button" style=" width:600px">
 
 Fill out the details for the new database
 
@@ -138,7 +140,7 @@ Fill out the details for the new database
 
 - You may keep the Related site's default value.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-a-database.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-a-database.png" alt="Plesk Add a Database form" style=" width:600px">
 
 Once done with the database name, you will need to create the database user. Fill out the details for the Users.
 
@@ -153,9 +155,9 @@ A confirmation will be displayed, and your new database is now added under your 
 
 go to <b>Tools & Settings > Scheduled Tasks (Cron jobs) > Add Task</b>. 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/scheduled-tasks.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/scheduled-tasks.png" alt="Plesk Tools &amp; Settings page with Scheduled Tasks highlighted" style=" width:600px">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-task.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/add-task.png" alt="Plesk Scheduled Tasks page with the Add Task button" style=" width:600px">
 
 Fill in the Command text field with the cron command
 
@@ -173,7 +175,7 @@ Fill in the Run text field with cron-style time syntax
 *****
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/schedule-a-task.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/schedule-a-task.png" alt="Plesk Schedule a Task form with the Faveo command and Cron style" style=" width:600px">
 
 
 <a id="6" name="6"></a>
@@ -193,11 +195,11 @@ This is an optional step and will improve system performance and is highly recom
 
 - Go to <b>Websites & Domains > domain name</b> and click <code><b>SSL/TLS Certificates</b></code>:
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/SSLTLS-Certificates.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/SSLTLS-Certificates.png" alt="Plesk domain dashboard with SSL/TLS Certificates highlighted" style=" width:600px">
 
 - At the bottom of the page, click <code><b>Install</b></code> in the section <b>More options > Install</b> a free basic certificate provided by Let's Encrypt:
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/install-ssl.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/install-ssl.png" alt="Plesk option for installing a free Let's Encrypt certificate" style=" width:600px">
 
 Select the desired options for the certificate to be issued. We recommend enabling the checkboxes:
 
@@ -210,7 +212,7 @@ Note: The specified Email address will be used to receive important notification
 
 - Click <code><b>Get it free</b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/install-ssl-1.png" alt="" style=" width:600px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/install-ssl-1.png" alt="Plesk Let's Encrypt form with the Get it free button" style=" width:600px">
 
 <a id="8" name="8"></a>
 ## 8. Install Faveo

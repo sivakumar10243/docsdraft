@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2026-11-03
 last_modified_by: Sivakumar_C
 toc: true
+meta_title: "Install Faveo Helpdesk on Docker | Faveo Docs"
+description: "Deploy Faveo Self-Hosted Helpdesk using Docker with this step-by-step container installation and configuration guide."
 ---
 ---
 # <b>Deploying Faveo Helpdesk on Docker</b>   <!-- omit in toc -->

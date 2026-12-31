@@ -8,6 +8,8 @@ last_modified_at: 2026-04-09
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Faveo Helpdesk on Ubuntu With Nginx Webserver
+meta_title: "Install Faveo on Ubuntu with Nginx | Faveo Docs"
+description: "Install Faveo Helpdesk on Ubuntu with the Nginx web server. Covers packages, database, cron job, Redis, SSL and final setup."
 ---
 
 

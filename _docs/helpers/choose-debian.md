@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Faveo on Debian
+meta_title: "Install Faveo on Debian | Faveo Docs"
+description: "Learn how to deploy Faveo Self-Hosted Helpdesk on Debian using Apache or Nginx with the required server configuration."
 ---
 
 <img alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="96" height="100" />

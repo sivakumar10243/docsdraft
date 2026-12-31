@@ -8,6 +8,8 @@ last_modified_at: 2023-11-3
 last_modified_by: TamilSelvan_M
 toc: true
 title: Redis Installation on Ubuntu with Plesk Panel
+meta_title: "Install Redis on Ubuntu with Plesk | Faveo Docs"
+description: "Install and configure Redis and Supervisor for Faveo Helpdesk on an Ubuntu server managed with the Plesk panel."
 ---
 
 <style>p>code, a>code, li>code, figcaption>code, td>code {background: #dedede;}</style>

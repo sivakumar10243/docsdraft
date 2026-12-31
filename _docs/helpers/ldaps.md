@@ -8,6 +8,8 @@ last_modified_at: 2024-07-23
 last_modified_by: Mohammad_Asif
 toc: true
 title: "LDAPS Self-Signed Certificate Trust Configuration"
+meta_title: "Configure LDAPS for Faveo | Faveo Docs"
+description: "Configure LDAPS certificate trust for Faveo Helpdesk, including self-signed certificate setup and secure LDAP connectivity."
 ---
 <img alt="ftp" src="https://i0.wp.com/ldap.com/wp-content/uploads/2018/04/ldapdotcom-white-background-with-text-1024x341.png?resize=1024%2C341&ssl=1" width="200"  />
 

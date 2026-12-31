@@ -8,9 +8,11 @@ last_modified_at: 2025-01-14
 last_modified_by: Mohammad_Asif
 toc: true
 title: rkhunter Installation, Configuration & Alerting
+meta_title: "rkhunter Setup and Alerting | Faveo Docs"
+description: "Install, configure and update rkhunter (Rootkit Hunter) on Linux servers, and send scan alerts to Google Chat."
 ---
 
-<img src="https://www.rkhunter.dev/icons/rkhunter-main-col.png?resize=1024%2C341&ssl=1">
+<img alt="rkhunter logo" src="https://www.rkhunter.dev/icons/rkhunter-main-col.png?resize=1024%2C341&ssl=1">
 
 ## Purpose
 

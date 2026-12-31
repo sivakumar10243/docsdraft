@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2022-12-20
 toc: true
 title: Cloning/Migrating Faveo Helpdesk from one server to another
+meta_title: "Migrate or Clone Faveo Helpdesk | Faveo Docs"
+description: "Learn how to migrate or clone Faveo Helpdesk between servers, including the required files, database and configuration."
 ---
 
 #  <!-- omit in toc -->
@@ -24,13 +26,13 @@ The easiest way to handle this is to simply run a system backup through your Fav
 
 - To take a backup of the faveo filesystem and database navigate to Admin Panel-> System Backups. Give the location of the backup path and make sure that the directory actually exists in the server if not create the directory and provide the necessary permission so the web server user is able to access that directory. Click on backup and the backup process will start in the background and you will get a notification once the backup is completed. The time to take backups depends on the size of the faveo file system and database.
 
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/backup1.png?raw=true"/>
+<img alt="Faveo System Backup page with a completed backup" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/backup1.png?raw=true"/>
 
 
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/backup2.png?raw=true"/>
+<img alt="Faveo System Backup page with the backup download icons highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/backup2.png?raw=true"/>
 
 
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/backup3.png?raw=true"/>
+<img alt="Downloading the file system and database backups in Faveo" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/backup3.png?raw=true"/>
 
 - Install all Faveo prerequisites on your target server.
 

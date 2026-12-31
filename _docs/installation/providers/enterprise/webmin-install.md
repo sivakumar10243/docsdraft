@@ -8,6 +8,8 @@ last_modified_at: 2023-07-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Webmin Installation on Linux Server"
+meta_title: "Install Webmin on Linux | Faveo Docs"
+description: "Install Webmin on a Linux server, add the CSF firewall module and enable two-factor authentication for Webmin logins."
 ---
 This document is divided into three sections:
 - Installing Webmin on Linux Server
@@ -135,15 +137,15 @@ http://your-server-ip:10000
 
 After successfully login you should select *Webmin* and *Webmin Configuration*:
 
-<img src="https://community.time4vps.com/uploads/editor/iz/pjb88drmelmd.png" alt="" style=" width:350px ; height:200px"/>
+<img src="https://community.time4vps.com/uploads/editor/iz/pjb88drmelmd.png" alt="Webmin menu with Webmin Configuration" style=" width:350px ; height:200px"/>
 
 In *Webmin Configuration* select *Webmin Modules*:
 
-<img src="https://community.time4vps.com/uploads/editor/75/ah6qrakw95ij.png" alt="" style=" width:500px ; height:250px"/>
+<img src="https://community.time4vps.com/uploads/editor/75/ah6qrakw95ij.png" alt="Webmin Configuration page with Webmin Modules" style=" width:500px ; height:250px"/>
 
 In *Webmin modules* select *From local files* and specify the path to module archive and isntall module.
 
-<img src="https://community.time4vps.com/uploads/editor/39/7tr2ct4zgtr6.png" alt="" style=" width:500px ; height:250px"/>
+<img src="https://community.time4vps.com/uploads/editor/39/7tr2ct4zgtr6.png" alt="Webmin Modules page for installing a module from a local file" style=" width:500px ; height:250px"/>
 
 > **NOTE:**
 > If you are using "Authentic Theme 18.10" you should remove "csf.min.js" file because of a bug.
@@ -158,21 +160,21 @@ rm /usr/libexec/webmin/authentic-theme/extensions/csf.min.js -f
 
 After successfully installation you can now configure your ConfigServer Security & Firewall. Select *System* and *ConfigServer Security & Firewall* in your Webmin instance:
 
-<img src="https://community.time4vps.com/uploads/editor/5h/0wx98dvaa200.png" alt="" style=" width:350px ; height:200px"/>
+<img src="https://community.time4vps.com/uploads/editor/5h/0wx98dvaa200.png" alt="ConfigServer Security &amp; Firewall in the Webmin System menu" style=" width:350px ; height:200px"/>
 
 You should now use the *Module config* button at the top left corner of the module:
 
 
-<img src="https://images.time4vps.com/images/2020/02/28/8d1950d6a6e500213ae02be5b6f4650b.png" alt="" style=" width:500px ; height:250px"/>
+<img src="https://images.time4vps.com/images/2020/02/28/8d1950d6a6e500213ae02be5b6f4650b.png" alt="Module config button in the CSF module in Webmin" style=" width:500px ; height:250px"/>
 
 
 First, we will turn of testing mode:
 
-<img src="https://community.time4vps.com/uploads/editor/i6/bmrazrq3bwko.png" alt="" style=" width:500px ; height:100px"/>
+<img src="https://community.time4vps.com/uploads/editor/i6/bmrazrq3bwko.png" alt="CSF setting for turning off testing mode" style=" width:500px ; height:100px"/>
 
 And then we should restrict syslog/rsyslog access:
 
-<img src="https://community.time4vps.com/uploads/editor/oa/7skmrd3f18r6.png" alt="" style=" width:500px ; height:100px"/>
+<img src="https://community.time4vps.com/uploads/editor/oa/7skmrd3f18r6.png" alt="CSF setting for restricting syslog and rsyslog access" style=" width:500px ; height:100px"/>
 
 >**NOTE:**
 > Since the CSF firewall will be enabled now, you need to allow the required ports and IPs in the CSF firewall 
@@ -188,49 +190,49 @@ Webmin provides Google Authenticator Two-Factor Authentication tokens to generat
 
 Step 1 : Visit the Webmin menu and select "Webmin Configuration".
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-1.png" alt="" style=" width:500px ; height:250px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-1.png" alt="Webmin menu with Webmin Configuration highlighted" style=" width:500px ; height:250px"/>
 
 Step 2 : Go to "Two-Factor Authentication".
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-2.png" alt="" style=" width:500px ; height:250px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-2.png" alt="Webmin Configuration page with Two-Factor Authentication highlighted" style=" width:500px ; height:250px"/>
 
 Step 3 : Select "Google Authenticator."
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-3.png" alt="" style=" width:500px ; height:160px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-3.png" alt="Webmin two-factor settings with Google Authenticator selected" style=" width:500px ; height:160px"/>
 
 Step 4 : Click on "Save." 
 
 Probably you will be told that "The Perl module Authen::OATH needed for two-factor authentication is not installed. Use the Perl Modules page in Webmin to install it".
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-4.png" alt="" style=" width:500px ; height:150px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-4.png" alt="Webmin error about the missing Perl module for two-factor authentication" style=" width:500px ; height:150px"/>
 
 Step 5 : Go ahead and select on the "Perl Modules" link and let it install automatically. Installing on Debian should be fairly easy, while you may need to install multiple modules for CentOS installation.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-5.png" alt="" style=" width:500px ; height:200px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-5.png" alt="Webmin terminal output showing that the Perl module is installed" style=" width:500px ; height:200px"/>
 
 
 Step 6 : In order to add on Google Authenticator as an extra layer of security, go back to the two-step verification screen and select "Google Authenticator." Select "save" after it's been selected.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-6.png" alt="" style=" width:500px ; height:150px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-6.png" alt="Webmin authentication provider set to Google Authenticator" style=" width:500px ; height:150px"/>
 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-7.png" alt="" style=" width:500px ; height:130px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-7.png" alt="Webmin message that two-factor authentication can now be enabled for users" style=" width:500px ; height:130px"/>
 
 Step 7 : Below the Webmin menu on this web page, click the "Webmin Users" link.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-8.png" alt="" style=" width:500px ; height:150px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-8.png" alt="Webmin menu with Webmin Users highlighted" style=" width:500px ; height:150px"/>
 
 Step 8 : Select the "Two-Factor Authentication" button.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-9.png" alt="" style=" width:500px ; height:200px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-9.png" alt="Webmin Users page with Two-Factor Authentication highlighted" style=" width:500px ; height:200px"/>
 
 Step 9 : Select "Enroll for Two-Factor Authentication" button and click it. 
 
 Enrolling an authenticator will require a compatible application that is installed on your mobile device, such as Google Authenticator/Authy. We would recommend Google Authenticator/Authy until other clients are fully compatible.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-10.png" alt="" style=" width:500px ; height:150px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-10.png" alt="Webmin page with the Enroll For Two-Factor Authentication button" style=" width:500px ; height:150px"/>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-11.png" alt="" style=" width:500px ; height:200px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-11.png" alt="Webmin page with a QR code for the authenticator app" style=" width:500px ; height:200px"/>
 
 
 > **NOTE:**
@@ -238,7 +240,7 @@ Enrolling an authenticator will require a compatible application that is install
 
 Step 10 : When you log in, use your two-factor authentication key as well as your username and password.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-12.png" alt="" style=" width:500px ; height:200px"/>
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/2fa-12.png" alt="Webmin login page asking for the two-factor code" style=" width:500px ; height:200px"/>
 
 Installing Webmin with two-factor authentication enabled helps secure your Webmin installation.
 

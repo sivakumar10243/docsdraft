@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2026-04-09
 last_modified_by: Mohammad_Asif
 toc: true
+meta_title: "Let's Encrypt SSL on Rocky Linux Nginx | Faveo Docs"
+description: "Install a free Let's Encrypt SSL certificate for Faveo on Rocky Linux running Nginx, and set up automatic renewal of the certificate."
 ---
 
 # Install LetsEncrypt SSL for Faveo on Rocky OS Running NGINX Web Server <!-- omit in toc -->

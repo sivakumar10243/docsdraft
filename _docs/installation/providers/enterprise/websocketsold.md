@@ -8,6 +8,8 @@ last_modified_at: 2025-11-13
 last_modified_by: Mohammad_Asif
 toc: true
 title: Enabling WebSockets in Faveo Helpdesk (Old - Socket.IO)
+meta_title: "Faveo WebSockets with Socket.IO | Faveo Docs"
+description: "Older guide to enabling WebSockets in Faveo Helpdesk with Socket.IO and Pusher settings. Newer versions use Laravel Reverb."
 ---
 
 <img alt="MeshCentral" src="https://www.svgrepo.com/show/354553/websocket.svg" width="170" height="150" />
@@ -288,11 +290,11 @@ supervisorctl
 
 Login to the Faveo HelpDesk and go to **Admin Panel > Drivers > Websockets**.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/websockets.png" alt="" style=" width:400px ; height:auto">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/websockets.png" alt="Faveo admin panel drivers with WebSockets highlighted" style=" width:400px ; height:auto">
 
 Select Pusher Settings icon ⚙️ and enter the following details:
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/websockets1.png" alt="" style=" width:400px ; height:auto">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/websockets1.png" alt="Faveo WebSockets drivers list with the Pusher settings icon highlighted" style=" width:400px ; height:auto">
 
 **Details:**
 
@@ -301,6 +303,6 @@ Select Pusher Settings icon ⚙️ and enter the following details:
 3. **SSL Private Key:**  Add the Private Key for the helpdesk domain.
 4. **SSL Passphrase:** Add SSL Password if the SSL is password protected, if not leave this field blank.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/websockets2.png" alt="" style=" width:400px ; height:auto">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/websockets2.png" alt="Pusher settings form in the Faveo admin panel" style=" width:400px ; height:auto">
 
 Save the above details. The Websockets is configured on the Helpdesk at this stage.

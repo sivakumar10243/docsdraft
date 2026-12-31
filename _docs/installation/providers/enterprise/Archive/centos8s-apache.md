@@ -6,6 +6,8 @@ redirect_from:
   - /theme-setup/
 last_modified_at: 2020-06-09
 toc: true
+meta_title: "Install Faveo on CentOS 8 Stream Apache | Faveo Docs"
+description: "Older guide to installing Faveo Helpdesk on CentOS 8 Stream with the Apache web server, including packages, database and cron job setup."
 ---
 # Installing Faveo Helpdesk Freelancer, Paid and Enterprise on CentOS-8-Stream <!-- omit in toc -->
 

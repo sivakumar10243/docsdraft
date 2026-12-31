@@ -8,6 +8,8 @@ last_modified_at: 2026-04-09
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install and configure Redis, Supervisor and Worker for Faveo on Alma Linux
+meta_title: "Redis and Supervisor on AlmaLinux | Faveo Docs"
+description: "Install and configure Redis, Supervisor and the queue worker for Faveo Helpdesk on AlmaLinux to process background jobs faster."
 ---
 
 <img alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Almalinux_logo.png" width="200"  />

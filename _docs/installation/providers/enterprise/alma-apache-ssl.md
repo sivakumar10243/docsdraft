@@ -8,6 +8,8 @@ last_modified_at: 2026-04-09
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install LetsEncrypt SSL for Faveo on Alma Linux Running Apache Web Server
+meta_title: "Let's Encrypt SSL on AlmaLinux Apache | Faveo Docs"
+description: "Install a free Let's Encrypt SSL certificate for Faveo on AlmaLinux running Apache, and set up automatic renewal of the certificate."
 ---
 
 

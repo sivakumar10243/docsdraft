@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2022-10-25
 toc: true
 title: Install Let’s Encrypt SSL for Faveo on Windows Server Running IIS Web Server
+meta_title: "Let's Encrypt SSL on Windows IIS | Faveo Docs"
+description: "Install a free Let's Encrypt SSL certificate for Faveo on Windows Server with IIS using win-acme, including automatic renewal."
 ---
 
 <img alt="Windows" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Windows_logo_and_wordmark_-_2021.svg/250px-Windows_logo_and_wordmark_-_2021.svg.png" width="200"  />
@@ -22,30 +24,30 @@ This document will lists down how to install Let’s Encrypt SSL on Windows Serv
 
 <a href="https://www.win-acme.com/" target="_blank" rel="noopener">Click Here</a> to download win-acme.v2.1.23.1315.x64.pluggable.zip.
 
-<img alt="" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/winacme.png"  />
+<img alt="win-acme website with the download button" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/winacme.png"  />
 
 ## Setting up the SSL certificate
 
 Extract the zip file under particular directory and RUN the wacs.exe application as Administrator.
 
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592304791Screenshot%20from%202020-06-16%2016-21-04.png"  />
+<img alt="Running wacs.exe as administrator in Windows" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592304791Screenshot%20from%202020-06-16%2016-21-04.png"  />
 
 **Step 1:** Type N to generate new certificate.
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592304939ssl2.png"  />
+<img alt="win-acme menu with N entered to create a certificate" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592304939ssl2.png"  />
 
 **Step 2:** Select Option 1 that means install SSL for Default Web Site
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305043ssl3.png"  />
+<img alt="win-acme asking which IIS site to use" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305043ssl3.png"  />
 
 **Step 3:** Select Option 1 this option will ask for which site you want to Install SSL.
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305174ssl4.png"  />
+<img alt="win-acme asking which site bindings to include" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305174ssl4.png"  />
 
 **Step 4:** Press y to continue with the selection.
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305273ssl5.png"  />
+<img alt="win-acme output after creating and installing the certificate" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305273ssl5.png"  />
 
 ## Setting up auto renewal of the certificate
 
 Lets encrypt installer will create the task scheduler entry
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305421ssl6.png"  />
+<img alt="win-acme output with the scheduled renewal task" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305421ssl6.png"  />
 
 Once SSL Installation is complete. You can see IIS (Internet Information Services) manager Site Bindings created.
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305700ssl7.png"  />
+<img alt="IIS Edit Site Binding window with the SSL certificate selected" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1592305700ssl7.png"  />

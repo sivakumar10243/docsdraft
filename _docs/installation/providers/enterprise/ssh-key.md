@@ -8,10 +8,12 @@ last_modified_at: 2025-06-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "SSH Key Authentication Setup Guide"
+meta_title: "SSH Key Authentication Setup | Faveo Docs"
+description: "Generate an SSH key pair on Linux, set the correct permissions and use key-based authentication for secure server access."
 ---
 
 
-<img src="https://lcdung.top/wp-content/uploads/2016/10/Create-SSH-Key.png" alt="" style=" width:600px ; height:170px ">
+<img src="https://lcdung.top/wp-content/uploads/2016/10/Create-SSH-Key.png" alt="Diagram of an SSH private key on a computer and a public key on a server" style=" width:600px ; height:170px ">
 
 ---
 

@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install and configure Redis, Supervisor and Worker for Faveo on Debian
+meta_title: "Redis and Supervisor on Debian | Faveo Docs"
+description: "Install and configure Redis, Supervisor and the queue worker for Faveo Helpdesk on Debian to process background jobs faster."
 ---
 
 <img alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="100" height="100" />

@@ -8,6 +8,8 @@ redirect_from:
 last_modified_at: 2026-02-26
 toc: true
 title: How to Configure WKHTMLTOPDF for PDF Generation in Faveo Helpdesk 
+meta_title: "Install wkhtmltopdf for Faveo | Faveo Docs"
+description: "Install wkhtmltopdf on Linux and Windows servers so that Faveo can create PDF ticket exports, invoices and reports."
 ---
 <img alt="Wkhtmltopdf" src="https://wkhtmltopdf.org/images/logo.png" width="200"  />
 
@@ -86,27 +88,27 @@ Follow the below procedure to install wkhtmltopdf plugin for Faveo Helpdesk on w
 
 -   <a href="https://wkhtmltopdf.org/downloads.html" target="_blank" rel="noopener">Click Here</a> to download 64-bit wkhtmltopdf-0.12.6-1.exe installer file.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf.png" alt="wkhtmltopdf download page with the Windows 64-bit installer highlighted" style=" width:400px ; height:250px ">
 
 - Run the downloaded *wkhtmltopdf-0.12.6-1.exe installer*.
 
 - Click *I Agree* on the license agreement screen.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf1.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf1.png" alt="wkhtmltopdf setup license agreement with I Agree highlighted" style=" width:400px ; height:250px ">
 
 - Specify the installation destination folder or leave it as default location and click *Install*
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf2.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf2.png" alt="wkhtmltopdf setup with the install location and Install button" style=" width:400px ; height:250px ">
 
 - When installation is complete, click the *Close* button.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf3.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf3.png" alt="wkhtmltopdf setup showing that installation is complete" style=" width:400px ; height:250px ">
 
 - Now copy wkhtmltox.dll located at C:\Program Files\wkhtmltopdf\bin and paste it in C:\php8.1\ext (C:\php8.1\ext - incase of Apache)
 
 - Update the Environmet variable for wkhtmltopdf.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envwkhtml.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envwkhtml.png" alt="Windows Path variable with the wkhtmltopdf bin folder added" style=" width:400px ; height:250px ">
 
 
 

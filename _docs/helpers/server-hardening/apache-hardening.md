@@ -8,6 +8,8 @@ last_modified_at: 2024-09-17
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Apache Hardening for Security Implications"
+meta_title: "Apache Security Hardening | Faveo Docs"
+description: "Harden the Apache web server for Faveo by hiding server details, disabling TRACE and directory listing, and adding security headers."
 ---
 
 <img alt="Apache" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7ZgLOdo0TtCe4GOWoPmYEhyXY-ax2iILAzizZbFomQl-K7PNJh-i_Q8syiwIlR0Bfw1A&usqp=CAU" width="180"/>

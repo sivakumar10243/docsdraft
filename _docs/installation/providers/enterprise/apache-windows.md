@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Faveo Installation on Windows with Apache Web Server
+meta_title: "Install Faveo on Windows Apache | Faveo Docs"
+description: "Deploy Faveo Helpdesk on Windows with Apache using this step-by-step self-hosted installation and configuration guide."
 ---
 
 <style>p>code, a>code, li>code, figcaption>code, td>code {background: #dedede;}</style>
@@ -49,25 +51,25 @@ Before we follow the installation steps <a href="https://notepad-plus-plus.org/d
 
 - <a href="https://www.apachelounge.com/download/" target="_blank" rel="noopener" > Click Here</a> to download 64-bit version Apache. 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-1.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-1.png" alt="Apache Lounge download page with the 64-bit Apache version highlighted" style=" width:500px ; height:250px ">
 
 - Extract its contents of the zip file to a suitable location on your Windows server to be configured. It is recommended to extract the contents in the <code><b>C drive</b></code> of the server.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache3.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache3.png" alt="Apache24 folder in the Windows C drive" style=" width:500px ; height:250px ">
 
 In addition, you need to have the relevant C++ Redistributable for Visual Studio installed on your server too.
 - <a href="https://docs.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170" target="_blank" rel="noopener" > Click Here</a> to download the Visual Studio.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4.png" alt="Visual C++ Redistributable download page with the x64 link highlighted" style=" width:500px ; height:250px ">
 
 - Execute the installer to perform the required installation.
 - Accept the License Agreement terms and click <code><b>Install</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4a.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4a.png" alt="Visual C++ Redistributable setup with the license accepted" style=" width:500px ; height:250px ">
 
 - Click <code><b>Close</b></code> to finish the installation.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4b.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache4b.png" alt="Visual C++ Redistributable setup completed successfully" style=" width:500px ; height:250px ">
 
 ### <b>b. Run Apache</b>
 
@@ -78,13 +80,13 @@ Open a Command Prompt in the <Code><b>C:\Apache24\bin</b></code> folder. (i.e., 
 ```
 Httpd.exe
 ```
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache10.png" alt="" style=" width:500px ; height:100px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache10.png" alt="Command Prompt starting Apache with httpd.exe" style=" width:500px ; height:100px ">
 
 You might see a Windows Firewall prompt. <code><b>Allow</b></code> the access to be appropriate. 
 
 Failing to allow Apache access through your server’s firewall will result in other computers/devices being unable to connect to your web server.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache11.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache11.png" alt="Windows security prompt with the Run anyway button when starting Apache" style=" width:500px ; height:300px ">
 
 You will come across a <b>could not bind to address</b> error if another service is already running on Apache’s default port (80).
 
@@ -102,7 +104,7 @@ http://127.0.0.1
 
 - If Apache is running on your Windows Server 2022 you will see the message <b>It works!</b> in your browser.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache12.png" alt="" style=" width:500px ; height:100px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache12.png" alt="Browser showing the Apache It works! page on 127.0.0.1" style=" width:500px ; height:100px ">
 
 <b>d. Install Apache as a Windows Service Default </b>
 
@@ -135,7 +137,7 @@ services.msc
 
 Look for the service <code><b>Apache HTTP Server.</b></code> You should see <code><b>Automatic</b></code> towards the left of that line. If you don’t, change the Startup Type to <b>Automatic</b> by double-clicking the line.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache13.png" alt="" style=" width:500px ; height:350px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache13.png" alt="Steps for setting the Apache HTTP Server service to start automatically" style=" width:500px ; height:350px ">
 
 Step 3: Finally, restart your server and open a web browser once you are logged back in. Navigate to the following address in the web browser: 
 
@@ -148,19 +150,19 @@ Configuring the Window's Firewall is the final step to install Apache web server
 
 - Step 1: Go to Start Menu and enter a search query, <code><b>firewall</b></code>. Select the <code><b>Windows Firewall With Advanced Security</b></code> item.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache14.png" alt="" style=" width:500px ; height:110px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache14.png" alt="Windows search result for Windows Defender Firewall with Advanced Security" style=" width:500px ; height:110px ">
 
 - Step 2: Select the <code><b>New Rule</b></code> on the right-hand sidebar.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache15.png" alt="" style=" width:500px ; height:130px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache15.png" alt="Windows Firewall inbound rules with New Rule highlighted" style=" width:500px ; height:130px ">
 
 - Step 3: Click on <code><b>Port,</b></code> and then click <code><b>Next</b></code>. 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache16.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache16.png" alt="New Inbound Rule Wizard with Port selected" style=" width:500px ; height:250px ">
 
 - Step 4: Then, select the radio button next to <code><b>Specific remote ports:</b></code> and enter the following into the input box: <code><b>80, 443.</b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache16b.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache16b.png" alt="New Inbound Rule Wizard with ports 80 and 443 entered" style=" width:500px ; height:250px ">
 
 - Step 5: Click <code><b>Next</b></code> and select the <code><b>Allow the connection</b></code> option.
 
@@ -168,7 +170,7 @@ Configuring the Window's Firewall is the final step to install Apache web server
 
 - Step 7: In the <code><b>Name</b></code> section, enter a description which ensures that you will be able to remember the rule’s purpose later such as: <code><b>Allow Incoming Apache Traffic.</b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache17.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache17.png" alt="New Inbound Rule Wizard with the rule name Allow Incoming Apache Traffic" style=" width:500px ; height:250px ">
 
 - Step 8: Click <code><b>Finish</b></code>.
 - Step 9: Test the server for other devices by connecting to your server’s IP address from a device other than the one you are using to connect to the server right now. Open a web browser on that device and enter the IP address of your server like:
@@ -179,7 +181,7 @@ Configuring the Window's Firewall is the final step to install Apache web server
 
 You will be able to see the test web page that shows the message <b>It works!</b>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache18.png" alt="" style=" width:500px ; height:100px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache18.png" alt="Browser showing the Apache It works! page on the server's public IP address" style=" width:500px ; height:100px ">
 
 If the test page works successfully and shows the message, it means that you have successfully configured Windows Firewall and other devices can connect to your web server. 
 
@@ -189,11 +191,11 @@ These were the simple steps by which you can install Apache Web Server on Window
 
 -   <a href="https://www.apachelounge.com/download/" target="_blank" rel="noopener">Click Here</a> to download Mod_fcgi zip file. 
 
- <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-11.png" alt="" style=" width:500px ; height:100px ">
+ <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-11.png" alt="mod_fcgid zip file on the download page" style=" width:500px ; height:100px ">
 
  - Step 1: Unzip the <code><b>mod_Fcgi file</b></code>, copy the <code><b>mod_fcgid.so</b></code> file to the <code><b>C:\Apache24\modules</b></code> folder.
 
-  <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache22.png" alt="" style=" width:500px ; height:100px ">
+  <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache22.png" alt="mod_fcgid.so file in the extracted folder" style=" width:500px ; height:100px ">
 
  - Step 2:Edit the <code><b>C:\Apache24\conf\httpd.conf</b></code> file using a text editor in Administrator mode, so that any changes you make are saved.
 
@@ -219,7 +221,7 @@ FcgidWrapper "/php/php-cgi.exe" .php
  ```
 
 
-  <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache24a.png" alt="" style=" width:500px ; height:170px ">
+  <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache24a.png" alt="FastCGI settings in the Apache httpd.conf file" style=" width:500px ; height:170px ">
 
 - Step 3: Search for <code><b>#ServerName www.example.com:80</b></code> and change this line to below:
 
@@ -234,7 +236,7 @@ index.php index.phtml
 ```
 After adding this, it will look like below:
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache25.png" alt="" style=" width:500px ; height:100px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache25.png" alt="DirectoryIndex line with index.php in the Apache httpd.conf file" style=" width:500px ; height:100px ">
 
 - Step 5: Set the <code><b>${SRVROOT}</b></code> variable with your Apache folder path:
 Search for the <code><b>Define SRVROOT</b></code> and edit it as follows:
@@ -248,7 +250,7 @@ Define SRVROOT "c:/Apache24"
 Options Indexes FollowSymLinks ExecCGI
 AllowOverride All
 ```
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-12.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-12.png" alt="htdocs directory settings with ExecCGI and AllowOverride All in httpd.conf" style=" width:500px">
 
 - Step 7: Search for the <code><b>IfModule mime_module</b></code> directive and add the below content above this directive:
 
@@ -259,7 +261,7 @@ AllowOverride All
     Require all granted
 </Directory>
 ```
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-13.png" alt="" style=" width:500px ; height:170px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-13.png" alt="PHP directory settings in the Apache httpd.conf file" style=" width:500px ; height:170px ">
 
 ### <b>g. Enable Necessary Modules </b>
 
@@ -281,12 +283,12 @@ name="2PHP-8.4-for-Apache-Web-Server"></a>
 
 -   <a href="https://windows.php.net/downloads/releases/archives/" target="_blank" rel="noopener">Click Here</a> to download <code>php-8.4.29-nts-Win32-vs16-x64.zip</code> file.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php84-a.png" alt="" style=" width:500px ; height:150px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php84-a.png" alt="PHP 8.4 download list with the 64-bit NTS zip file highlighted" style=" width:500px ; height:150px ">
 
 - Extract the zip file & rename it to <code><b>php</b></code>. Now move the renamed <code><b>php</b></code> folder to <code><b>C drive</b></code>.
 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache20.png" alt="" style=" width:500px ; height:150px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache20.png" alt="PHP folder in the Windows C drive" style=" width:500px ; height:150px ">
 
 ### <b>b. Configure the PHP 8.4</b>
 
@@ -294,7 +296,7 @@ With Apache active and functional, you now need to define and configure the <cod
 
 - Step 1: Access the PHP folder in <code><b>C:/</b> </code> and rename the <code><b>php.ini-development</b></code> file to <code><b>php.ini</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache28.png" alt="" style=" width:500px ; height:200px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache28.png" alt="Renaming the php.ini-development file in the PHP folder" style=" width:500px ; height:200px ">
 
 - Step 2: Access the <code><b>php.ini</b></code> file with a text editor using Administrative privileges and search for the <code><b>;extension_dir = "ext"</b></code> directive.
 
@@ -305,7 +307,7 @@ extension_dir = "C:\php\ext"
 ```
 After assigning the value <code><b>C:\php\ext</b></code>, it will look like below:
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache29.png" alt="" style=" width:300px ; height:100px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache29.png" alt="extension_dir set to the PHP ext folder in php.ini" style=" width:300px ; height:100px ">
 
 - Step 3: Enable the extensions listed below, by uncommenting them (Remove the semicolon <code><b>;</b></code> at beginning of line).
 
@@ -360,7 +362,7 @@ session.save_path = "C:\Windows\Temp"
 ```
 After adding the path, it look look like below:
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache30.png" alt="" style=" width:300px ; height:100px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache30.png" alt="session.save_path set to the Windows Temp folder in php.ini" style=" width:300px ; height:100px ">
 
 - Step 7:  Save all changes made to the <code><b>php.ini</b></code> file.
 
@@ -368,15 +370,15 @@ After adding the path, it look look like below:
 
 - Right click on This PC, go to <code><b>Properties > Advanced System Settings ></b></code> Environment Variables.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env1.png" alt="" style=" width:500px ; height:200px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env1.png" alt="Windows System page with Advanced system settings highlighted" style=" width:500px ; height:200px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env2.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env2.png" alt="System Properties window with Environment Variables highlighted" style=" width:500px ; height:300px ">
 
 - Now click on Path > Edit > New & add copied path <code><b>C:\php</b> </code> here and click OK in all 3 tabs.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envpath.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envpath.png" alt="Environment Variables window with Path and Edit highlighted" style=" width:500px ; height:300px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env5.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/env5.png" alt="Windows Path variable with the PHP folder added" style=" width:500px ; height:300px ">
 
 - Step 9:  Verify changes made through the <code><b>info.php</b></code> file. 
 - You need to create this file and place it in the <code><b>C:\Apache24\htdocs</b></code> directory with the following content:
@@ -389,7 +391,7 @@ phpinfo();
 
 - Step 10: Restart <code><b>Apache HTTP Server</b></code> Service.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-14.png" alt="" style=" width:500px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-14.png" alt="Windows Services with the Restart option for Apache HTTP Server" style=" width:500px">
 
 - After this, check the generated page in your browser by going to the URL below:
 
@@ -397,7 +399,7 @@ phpinfo();
 http://127.0.0.1/info.php
 ```
 
- <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-16.png" alt="" style=" width:500px ; height:100px ">
+ <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-16.png" alt="PHP info page in the browser" style=" width:500px ; height:100px ">
 
  
 ### <b>c. Download & Enable cacert.pem File in PHP Configuration File</b>
@@ -437,7 +439,7 @@ zend_extension = "C:\php\ext\ioncube_loader_win_8.4.dll"
 ```
 http://127.0.0.1\loader-wizard.php
 ```
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache32.png" alt="" style=" width:500px ; height:150px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache32.png" alt="ionCube Loader Wizard showing that the loader is installed" style=" width:500px ; height:150px ">
 
 <a id="4Download-&-Enable-cacert.pem-File-in-PHP-Configuration-File" 
 name="4Download-&-Enable-cacert.pem-File-in-PHP-Configuration-File"></a>
@@ -452,27 +454,27 @@ Wkhtmltopdf is an open source simple and much effective command-line shell utili
 
 -   <a href="https://wkhtmltopdf.org/downloads.html" target="_blank" rel="noopener">Click Here</a> to download 64-bit wkhtmltopdf-0.12.6-1.exe installer file.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf.png" alt="wkhtmltopdf download page with the Windows 64-bit installer highlighted" style=" width:400px ; height:250px ">
 
 - Run the downloaded <code><b>wkhtmltopdf-0.12.6-1.exe installer</b></code>.
 
 - Click <code><b>I Agree</b></code> on the license agreement screen.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf1.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf1.png" alt="wkhtmltopdf setup license agreement with I Agree highlighted" style=" width:400px ; height:250px ">
 
 - Specify the installation destination folder or leave it as default location and click <code><b>Install</b></code>
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf2.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf2.png" alt="wkhtmltopdf setup with the install location and Install button" style=" width:400px ; height:250px ">
 
 - When the installation is complete, click the <code><b>Close</b></code> button.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf3.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/wkhtmltopdf3.png" alt="wkhtmltopdf setup showing that installation is complete" style=" width:400px ; height:250px ">
 
 - Now copy <code><b>wkhtmltox.dll</b></code> located at <code><b>C:\Program Files\wkhtmltopdf\bin</b></code> and paste it in <code><b>C:\php\ext</b></code>
 
 - Update the Environment variable for wkhtmltopdf. 
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envwkhtml.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/envwkhtml.png" alt="Windows Path variable with the wkhtmltopdf bin folder added" style=" width:400px ; height:250px ">
 
 <a id="5Upload-Faveo" 
 name="5Upload-Faveo"></a>
@@ -486,11 +488,11 @@ name="5Upload-Faveo"></a>
  C:\Apache24\htdocs
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache33.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache33.png" alt="Extracting the Faveo files to the Apache htdocs folder" style=" width:500px ; height:250px ">
   
 - We need to give full write permission to <code><b>Users</b></code> for the <code><b>C:\Apache24\htdocs</b></code> folder.
   
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache33a.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache33a.png" alt="Windows permissions for the Apache htdocs folder with access allowed for Users" style=" width:500px ; height:250px ">
 
 Give full permissions (same as above) to the Windows Temp folder as well:
 
@@ -521,7 +523,7 @@ name="4Install-Ioncube-Loader"></a>
 
 Open MariaDB 10.6 or Mysql 8.0 Command Line Client and run the below command.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-15.png" alt="" style=" width:500px ; height:300px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/Win-Apache-Images/Apache-Window-15.png" alt="Windows search result for the MariaDB command line client" style=" width:500px ; height:300px ">
 
 - Create a database called ‘faveo’.
 
@@ -559,7 +561,7 @@ name="8Configure-Task-Scheduler"></a>
 - To open Task scheduler press <b>Win+R</b> and type <code><b>taskschd.msc</b></code>.
 - On the Right pane of the Task scheduler select <code><b>Create Basic Task</b></code> enter a <code><b>Name</b></code> for the task and click <code><b>Next</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache34.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache34.png" alt="Windows Task Scheduler with Create Basic Task highlighted" style=" width:500px ; height:250px ">
 
 - Under <code><b>Task Trigger</b></code>, section select <code><b>Daily</b></code> and click <code><b>Next</b></code> and leave the default values in <code><b>Daily</b></code> section tick the <code><b>Synchronize across time zones</b></code> and proceed <code><b>Next</b></code>.
 
@@ -576,17 +578,17 @@ C:\Windows\System32\cmd.exe
 ```
 /c php "c:\Apache24\htdocs\artisan" schedule:run
 ```
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache35.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache35.png" alt="Create Basic Task wizard with the program and arguments filled in" style=" width:500px ; height:250px ">
 
 - Finally under the <code><b>Finish</b></code> section select the <code><b>checkbox</b></code> to open the properties window after finish and click the <code><b>Finish</b></code> button.
 
 - In the properties window, select the <code><b>Triggers</b></code> tab, click on <code><b>Edit</b></code> and select the checkbox for <code><b>Repeat task every</b></code> set values to run every <code><b>5 minutes</b></code>, for a duration of <code><b>indefinitely</b></code> and click on <code><b>OK</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache37.png" alt="" style=" width:500px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/apache37.png" alt="Task trigger set to repeat every 5 minutes indefinitely" style=" width:500px ; height:250px ">
 
 - Similarly add two more triggers <code><b>At log on</b></code> & <code><b>At startup up</b></code>, set values to run every <code><b>5 minutes</b></code>, for a duration of <code><b>indefinitely</b></code> and click on <code><b>OK</b></code>.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/trigger.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/trigger.png" alt="Task Scheduler triggers for daily, at log on and at startup" style=" width:400px ; height:250px ">
 
 ### <b>b. Queue Drivers</b>
 

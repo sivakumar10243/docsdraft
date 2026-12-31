@@ -8,6 +8,8 @@ last_modified_at: 2024-10-04
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Enable SSH on Linux, Mac and Windows Devices"
+meta_title: "Enable SSH for Network Discovery | Faveo Docs"
+description: "Enable SSH on Linux, Mac and Windows devices so that Faveo Network Discovery can collect data from them."
 ---
 
 This document explains how to enable SSH on various operating systems for Faveo Network Discovery, allowing data collection from these devices.

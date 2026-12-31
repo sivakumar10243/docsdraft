@@ -8,6 +8,8 @@ last_modified_at: 2025-06-13
 last_modified_by: Sivakumar
 toc: true
 title: Install Self-Signed SSL for Faveo on Debian 
+meta_title: "Self-Signed SSL on Debian Nginx | Faveo Docs"
+description: "Create and install a self-signed SSL certificate for Faveo Helpdesk on Debian with Nginx, including the root CA and web server configuration."
 ---
 
 <img alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Debian-OpenLogo.svg/109px-Debian-OpenLogo.svg.png" width="120" height="120" />

@@ -8,6 +8,8 @@ last_modified_at: 2025-10-24
 last_modified_by: Sivakumar
 toc: true
 title: Windows - MySQL or MariaDB SSL Certificate Setup Guide
+meta_title: "MySQL and MariaDB SSL on Windows | Faveo Docs"
+description: "Set up SSL certificates for MySQL or MariaDB on Windows to encrypt connections between Faveo and the database server."
 ---
 <img alt="Windows - MySQL or MariaDB SSL Certificate Setup Guide" src="/docs/installation/providers/enterprise/AdvancedEncryptionEngine.png" width="200" />
 

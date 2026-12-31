@@ -8,6 +8,8 @@ last_modified_at: 2026-02-02
 last_modified_by: Mohammad Asif
 toc: true
 title: Faveo Basic Troubleshooting via Scripts
+meta_title: "Faveo Troubleshooting Script | Faveo Docs"
+description: "Diagnose common Faveo Helpdesk server and installation issues using the built-in troubleshooting script and diagnostic guide."
 ---
 
 <img alt="Troubleshoot" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2rxwH6YebmlMEZtIJSwDUehm2GRIMcwJalQ&s" width="200"  />

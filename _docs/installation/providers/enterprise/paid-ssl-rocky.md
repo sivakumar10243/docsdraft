@@ -8,6 +8,8 @@ last_modified_at: 2024-11-20
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install Paid SSL for Faveo on Rocky
+meta_title: "Paid SSL for Faveo on Rocky Linux Apache | Faveo Docs"
+description: "Install a paid SSL certificate for Faveo Helpdesk on Rocky Linux with Apache, including certificate file locations and web server configuration."
 ---
 
 <img alt="Rocky Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Rocky_Linux_wordmark.svg/800px-Rocky_Linux_wordmark.svg.png" width="200"  />

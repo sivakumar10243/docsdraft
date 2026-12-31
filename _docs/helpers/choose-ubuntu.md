@@ -8,6 +8,8 @@ last_modified_at: 2023-02-02
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Faveo on Ubuntu
+meta_title: "Install Faveo on Ubuntu | Faveo Docs"
+description: "Step-by-step guide to installing Faveo Self-Hosted Helpdesk on Ubuntu with Apache or Nginx, including server configuration."
 ---
 
 <style>

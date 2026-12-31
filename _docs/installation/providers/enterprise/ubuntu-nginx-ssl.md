@@ -8,6 +8,8 @@ last_modified_at: 2026-04-09
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install LetsEncrypt SSL for Faveo on Ubuntu Server Running Nginx Web Server
+meta_title: "Let's Encrypt SSL on Ubuntu Nginx | Faveo Docs"
+description: "Install a free Let's Encrypt SSL certificate for Faveo on Ubuntu running Nginx, and set up automatic renewal of the certificate."
 ---
 
 <img alt="Ubuntu" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Logo-ubuntu_cof-orange-hex.svg/120px-Logo-ubuntu_cof-orange-hex.svg.png" width="120" height="120" />

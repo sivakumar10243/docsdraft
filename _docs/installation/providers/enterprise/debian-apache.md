@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Faveo Helpdesk on Debian With Apache Webserver
+meta_title: "Install Faveo on Debian with Apache | Faveo Docs"
+description: "Install Faveo Helpdesk on Debian with the Apache web server. Covers packages, database, cron job, Redis, SSL and final setup."
 ---
 
 <img alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="96" height="100" />
@@ -150,15 +152,15 @@ sudo dpkg -i mysql-apt-config*
 ```
 A pop-up window displays after you run the above command. Select MySQL Server & Cluster with the Arrow key and hit Enter.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/Debian-images/mysql-debian-3.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/Debian-images/mysql-debian-3.png" alt="MySQL package configuration with MySQL Server &amp; Cluster selected" style=" width:400px ; height:250px ">
 
 In this instance, MySQL-8.0 is the version of the server that was available. Select MySQL-8.0 and click  Enter.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/Debian-images/mysql-debian-1.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/Debian-images/mysql-debian-1.png" alt="MySQL package configuration with mysql-8.0 selected" style=" width:400px ; height:250px ">
 
 Now, click OK on your screen to finish the configuration.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/Debian-images/mysql-debian-2.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/Debian-images/mysql-debian-2.png" alt="MySQL package configuration with Ok selected" style=" width:400px ; height:250px ">
 
 ```
 sudo apt update

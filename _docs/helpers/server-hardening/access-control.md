@@ -8,6 +8,8 @@ last_modified_at: 2024-09-13
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Configuring SSH Access Controls in Linux Servers"
+meta_title: "SSH Access Control on Linux | Faveo Docs"
+description: "Control which IP addresses can reach your Linux server over SSH using hosts.allow, hosts.deny and SSH daemon settings."
 ---
 
 <img alt="ssh" src="https://www.redeszone.net/app/uploads-redeszone.net/2020/04/clave-ssh-windows.jpg?x=480&y=375&quality=40" width="200" height="90" />

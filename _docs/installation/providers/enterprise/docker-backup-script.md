@@ -6,6 +6,8 @@ last_modified_at: 2026-11-30
 last_modified_by: Sivakumar
 toc: true
 title: "Automated Backup Script for Faveo on Docker (Files and Database)"
+meta_title: "Faveo Docker Backup Script | Faveo Docs"
+description: "Set up automatic backups of files and the database for Faveo Helpdesk running on Docker."
 ---
 
 <img alt="Faveo Docker backup" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/docker-backup.svg" width="320" height="170" />

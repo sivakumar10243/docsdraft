@@ -8,6 +8,8 @@ last_modified_at: 2026-11-30
 last_modified_by: Mohammad_Asif
 toc: true
 title: Faveo Backup Options Guide
+meta_title: "Faveo Backup and Automation Guide | Faveo Docs"
+description: "Explore backup options for Faveo Self-Hosted Helpdesk and configure automated backups to protect your installation and data."
 ---
 
 <img alt="Backup" src="https://static.thenounproject.com/png/4446671-200.png" width="200" />

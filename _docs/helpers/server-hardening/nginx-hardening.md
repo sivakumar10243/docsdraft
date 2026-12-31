@@ -8,6 +8,8 @@ last_modified_at: 2026-03-17
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Nginx Hardening for Security Implications"
+meta_title: "Nginx Security Hardening | Faveo Docs"
+description: "Harden the Nginx web server for Faveo with a secure virtual host configuration and recommended security headers."
 ---
 
 <img alt="NGINX" src="https://linuxctl.com/images/thumb/cover-nginx.png"/>

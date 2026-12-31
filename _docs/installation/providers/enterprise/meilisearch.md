@@ -8,6 +8,8 @@ last_modified_at: 2024-10-07
 last_modified_by: TamilSelvan_M
 toc: true
 title: Installing Meilisearch Driver for Faveo.
+meta_title: "Install Meilisearch for Faveo | Faveo Docs"
+description: "Install and configure Meilisearch for Faveo Helpdesk to enable search functionality in your self-hosted deployment."
 ---
 <img alt="Windows" src="https://assets-global.website-files.com/64c7a317aea92912392c0420/64e78fa96ece14d6a2632a57_Meilisearch_logo.webp" width="200"  />
 
@@ -151,7 +153,7 @@ Download the **Windows executable** for Meilisearch.
 
 Copy the downloaded executable to `C:\MeiliSearch`.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/meili.png" alt="" style=" width:400px ; height:150px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/meili.png" alt="Meilisearch release files with the Windows executable highlighted" style=" width:400px ; height:150px ">
 
 ### Step 2: Download WinSW (Windows Service Wrapper):
 

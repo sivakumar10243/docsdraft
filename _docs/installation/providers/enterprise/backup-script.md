@@ -8,9 +8,11 @@ last_modified_at: 2023-12-26
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Automated Backup Script for Faveo File System and Database to the FTP-Server"
+meta_title: "Faveo Automated Backup Script | Faveo Docs"
+description: "Back up the Faveo file system and database automatically, keep local copies and upload them to a remote FTP server."
 ---
 
-<img src="https://www.faveohelpdesk.com/wp-content/uploads/2022/10/faveo-logo-1.png" alt="" style=" width:200px ; height:80px ">
+<img src="https://www.faveohelpdesk.com/wp-content/uploads/2022/10/faveo-logo-1.png" alt="Faveo logo" style=" width:200px ; height:80px ">
 
 ## Backup Script
 

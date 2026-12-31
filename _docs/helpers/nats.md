@@ -8,6 +8,8 @@ last_modified_at: 2025-09-22
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Install NATS Server on Faveo Helpdesk Server"
+meta_title: "Install NATS Server for Faveo | Faveo Docs"
+description: "Install and configure the NATS server for Faveo agent software with this step-by-step server setup guide."
 ---
 
 This document is for clients using the Agent Software. NATS Server needs to be installed on the Faveo Server to ensure the Agents (Assets) data is received/listened to by the Faveo Server. This guide outlines the steps to install and configure the NATS server on a Faveo Helpdesk server.

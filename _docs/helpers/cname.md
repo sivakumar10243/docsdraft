@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Creating Custom Domains for Faveo Cloud
+meta_title: "Configure Custom Domain for Faveo | Faveo Docs"
+description: "Set up a custom domain for Faveo Cloud with this guide to domain configuration and required DNS settings."
 ---
 
 This document will guide you on how to create a custom domain for your Faveo Cloud instance.
@@ -28,31 +30,31 @@ This document will guide you on how to create a custom domain for your Faveo Clo
 
 1. Log in to the domain registrar portal that has access to the DNS management. Below is an example of how it looks. Here, we are showing an example with Freenom domain registrar.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/loginpage.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/loginpage.png?raw=true" alt="Freenom domain registrar login page" />
 
 2. Once logged in, the dashboard may vary with different vendors. Please search for the list of services and find the domain list, as shown below.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/selectingservice.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/selectingservice.png?raw=true" alt="Freenom services menu with My Domains highlighted" />
 
 3. After selecting the services, you will see the domains and services purchased from the vendor. Here, you can see three domains. Select the domain on which you want to create the custom domain.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/managedomain.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/managedomain.png?raw=true" alt="Freenom My Domains list with the Manage Domain button" />
 
 4. Click on the manage domain and go to the domain page. You will find an option called "DNS Management." Click on it.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/dnsmanagement.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/dnsmanagement.png?raw=true" alt="Freenom domain page with the Manage DNS tab highlighted" />
 
 5. This will take you to a page where you can add DNS records, as shown below.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/recordadding.png?raw=true" alt="" />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/recordadding.png?raw=true" alt="DNS form for adding a CNAME record that points to Faveo Cloud" />
 
 6. This is the final step for creating a custom domain. Enter the custom name you want for your domain (e.g., "***test.faveocloud.com***"). "***test***" represents the custom domain. Then, select the type from the dropdown menu as "***CNAME***" record. For some vendors, there may be an option to create the record type with a click button. After selecting the record type, enter the value for the record. The value should be "faveocloud.com," as shown in the snapshot below.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/recordadding.png?raw=true" alt=""  />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/recordadding.png?raw=true" alt="DNS form for adding a CNAME record that points to Faveo Cloud"  />
 
 7. Once the record is added, you will receive a success message on your dashboard, as shown below.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/addedsuccess.png?raw=true" alt=""  />
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/helpers/images/addedsuccess.png?raw=true" alt="Message confirming that the DNS record was added"  />
 
 8. The propagation of the custom domain may take 2 to 4 hours, depending on your vendor's DNS speed. You can check the status of propagation using any DNS checker in your browser, such as [dnschecker](https://dnschecker.org/).
 

@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Setup Email Server for Faveo"
+meta_title: "Configure Email Server for Faveo | Faveo Docs"
+description: "Set up the email server for Faveo Helpdesk with this technical guide to email connectivity and server configuration."
 ---
 <img alt="ftp" src="https://www.freeiconspng.com/uploads/mail-server-icon-png-14.png" width="200"  />
 
@@ -216,7 +218,7 @@ mysql roundcubemail < /var/www/roundcube/SQL/mysql.initial.sql
 
 Now open your web browser and go to http://mail.example.com/installer and you will see the following screen:
 
-<img alt="roiundcube" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/web-installer.png" width="600"  />
+<img alt="Roundcube web installer" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/web-installer.png" width="600"  />
 
 If all required modules and extensions are installed, press NEXT and go to the next step.
 
@@ -224,11 +226,11 @@ On the next page, navigate to Database Setup settings and enter the database nam
 
 Under SMTP settings, check the box ‘Use the current IMAP username and password for SMTP authentication’:
 
-<img alt="roiundcube" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/db-config.png" width="600"  />
+<img alt="Roundcube installer database settings" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/db-config.png" width="600"  />
 
 After complete configuration , Press CREATE CONFIG to finish the installation. You will then be notified that the configuration has been successfully created.
 
-<img alt="roiundcube" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/create-config.png" width="600"  />
+<img alt="Roundcube installer with the create config step" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/create-config.png" width="600"  />
 
 Once everything is setup and working, open your terminal and remove the installation directory with the following command:
 
@@ -238,7 +240,7 @@ rm -rf /var/www/roundcube/installer
 
 Access Roundcube at http://mail.yourdomain.com.
 
-<img alt="roiundcube" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/homepage.png" width="600"  />
+<img alt="Roundcube webmail login page" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/homepage.png" width="600"  />
 
 
 ### 7. Install LetsEncrypt SSL
@@ -274,16 +276,16 @@ sudo apt install -y postfix
 
 You'll get the Postfix configuration screen, as shown below. Press *Tab* and *Enter* to continue.
 
-<img alt="roiundcube" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/postfix-main.png" width="400"  />
+<img alt="Postfix configuration information screen" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/postfix-main.png" width="400"  />
 
 
 On the next screen, select Internet Site, then *Tab* and *Enter*.
 
-<img alt="roiundcube" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/postfix-internet-site.png" width="300"  />
+<img alt="Postfix configuration with Internet Site selected" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/postfix-internet-site.png" width="300"  />
 
 Enter the system mail name, which is your domain name. For instance, the server name is *mail.example.com*, so you'll enter *example.com* here.
 
-<img alt="roiundcube" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/postfix-domain.png" width="400"  />
+<img alt="Postfix configuration with the system mail name" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/roundcube-images/postfix-domain.png" width="400"  />
 
 Back up the the */etc/postfix/main.cf* file, and create a new one.
 

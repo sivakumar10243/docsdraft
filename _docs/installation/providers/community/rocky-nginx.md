@@ -8,6 +8,8 @@ last_modified_at: 2026-04-09
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Faveo Helpdesk Community Edition on Rocky OS With Nginx Webserver
+meta_title: "Faveo Community on Rocky Linux with Nginx | Faveo Docs"
+description: "Install the Faveo Helpdesk Community Edition on Rocky Linux with the Nginx web server, including packages, database, cron job and web server configuration."
 ---
 
 <img alt="Rocky OS Logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Rocky_Linux_wordmark.svg" width="200"  />

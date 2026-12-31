@@ -8,6 +8,8 @@ last_modified_at: 2025-06-13
 last_modified_by: Sivakumar
 toc: true
 title: Install Self-Signed SSL for Faveo on Ubuntu
+meta_title: "Self-Signed SSL on Ubuntu Nginx | Faveo Docs"
+description: "Create and install a self-signed SSL certificate for Faveo Helpdesk on Ubuntu with Nginx, including the root CA and web server configuration."
 ---
 
 

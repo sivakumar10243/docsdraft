@@ -8,6 +8,8 @@ last_modified_at: 2024-09-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "ConfigServer Security & Firewall (CSF) Installation and Configuration Guide"
+meta_title: "Install and Configure CSF Firewall | Faveo Docs"
+description: "Install and configure ConfigServer Security & Firewall (CSF) on Debian-based and RHEL-based Linux servers running Faveo."
 ---
 
 

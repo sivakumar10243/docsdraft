@@ -8,13 +8,15 @@ last_modified_at: 2023-10-16
 last_modified_by: Mohammad_Asif
 toc: true
 title: Resolve SSL Certificates Error for Faveo Probe Page.
+meta_title: "Fix Faveo SSL Certificate Errors | Faveo Docs"
+description: "Resolve SSL certificate errors affecting the Faveo Probe page on Linux with this troubleshooting and configuration guide."
 ---
 
 [<strong>Introduction :</strong>](#introduction:)
 
 This document provides instructions on how to resolve the SSL certificate Issue for Faveo Helpdesk.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/ssl-error/faveo-probe.png" alt="" style=" width:800px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/ssl-error/faveo-probe.png" alt="Faveo Probe page showing an SSL certificate error" style=" width:800px">
 
 
 Faveo Helpdesk validates SSL certificates at the CLI level using the PHP cURL extension. 
@@ -30,11 +32,11 @@ This can be resolved by manually adding the **root** and **Intermediate** certif
 ## For Linux Operating Systems
 Open the URL in your browser, click on the Padlock 🔒, a dropdown will open, click on *Connection is Secure > Certificate is valid > Details*.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/ssl-error/ssl-error1.gif" alt="" style=" width:800px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/ssl-error/ssl-error1.gif" alt="Animation showing how to view the site certificate in the browser" style=" width:800px">
 
 Export the First and Second Certificates and name them *root.txt* and *inter.txt* respectively.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/ssl-error/ssll-error2.gif" alt="" style=" width:800px">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/ssl-error/ssll-error2.gif" alt="Animation showing how to export the certificates from the browser" style=" width:800px">
 
 Open the two files by any text editor and copy them to the OS Trusted CA library with .crt extensions and update the CA store. 
 

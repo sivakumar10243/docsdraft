@@ -8,6 +8,8 @@ last_modified_at: 2026-09-21
 last_modified_by: Sivakumar C
 toc: true
 title: Self-Healing Setup Script
+meta_title: "Faveo Self-Healing Setup | Faveo Docs"
+description: "Configure the Faveo self-healing setup script to support automated recovery and maintenance of your self-hosted Helpdesk server."
 ---
 
 <img alt="Troubleshoot" src="/docs/installation/providers/enterprise/self-healing-shield.svg" width="200"  />

@@ -8,6 +8,8 @@ last_modified_at: 2026-02-26
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install and configure Redis for Faveo on Windows Server
+meta_title: "Install Redis on Windows Server | Faveo Docs"
+description: "Install Redis and the PHP Redis extension on Windows Server, and run the Faveo queue workers as services with WinSW."
 ---
 
 
@@ -27,7 +29,7 @@ This guide explains how to configure Redis specifically for running Faveo Helpde
 
 <a href="https://pecl.php.net/package/redis/6.1.0/windows" target="_blank" rel="noopener">Click Here</a> to download PHP 8.4 NTS x64 zip file.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php84-c.png" style=" width:400px ; height:250px ">
+<img alt="PHP Redis extension download list with PHP 8.4 NTS x64 highlighted" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/php84-c.png" style=" width:400px ; height:250px ">
 
 - Unzip the php-redis zip file, a folder will be created, go inside the folder, copy the *php_redis.dll* file and paste it in *C:\php8.4\ext.* *(C:\php\ext incase of Apache WebServer).* 
 - Now enable php redis extension in *php.ini* configuration located in *C:\php8.4.*  *(C:\php incase of Apache WebServer).*
@@ -43,28 +45,28 @@ extension=php_redis.dll
 
 <a href="https://github.com/tporadowski/redis/releases" target="_blank" rel="noopener">Click Here</a> to download last recent release of Redis.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis2.png?raw=true" style=" width:400px ; height:250px ">
+<img alt="Redis for Windows release page with the msi file highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis2.png?raw=true" style=" width:400px ; height:250px ">
 
 Execute the installer to perform the required installation steps
 - Accept the terms in the License agreement.
 - Add the Redis installation folder to the PATH environment variable.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis3.png?raw=true" style=" width:400px ; height:250px ">
+<img alt="Redis setup with the option to add Redis to the PATH variable" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis3.png?raw=true" style=" width:400px ; height:250px ">
 
 - Set the Max Memory Limit from 300-500 MB.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis4.png?raw=true" style=" width:400px ; height:250px ">
+<img alt="Redis setup with the maximum memory limit set" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis4.png?raw=true" style=" width:400px ; height:250px ">
 
 The Redis installation is finished. 
 
 - Now go to *windows menu > Run > Services*, This can be done by  following shortcut *win+R*, type *services.msc* & click *OK*, it will open a new Services tab. 
 - Find *Redis* right click on it & go to *Properties > Recovery* a new tab will open. 
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis5.png?raw=true" style=" width:400px ; height:250px ">
+<img alt="Windows Services with Properties highlighted for the Redis service" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis5.png?raw=true" style=" width:400px ; height:250px ">
 
 - Change *first failure, second failure & subsequent failure* from Take No Action to *Restart the Service* & click *OK*. 
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis6.png?raw=true" style=" width:400px ; height:250px ">
+<img alt="Redis service Recovery tab with Restart the Service selected" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/redis6.png?raw=true" style=" width:400px ; height:250px ">
 
 Redis has been successfully installed, this can be confirmed in Command Prompt by typing *redis-cli*, a loopback address will be shown in the Command Prompt.
 
@@ -80,7 +82,7 @@ Unzip the <code>WinSW-{version}.zip</code> file.
 
 Go inside the folder & copy the WinSW folder & paste it in C:\ .
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/redis19.png" style=" width:400px">
+<img alt="WinSW folder with the Faveo worker folders" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/redis19.png" style=" width:400px">
 
 ---
 
@@ -249,6 +251,6 @@ winsw start
 
 Open service manager and check status of all the services configured by WinSW.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/redis20.png" style=" width:400px">
+<img alt="Windows Services list with the Faveo worker services highlighted" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/redis20.png" style=" width:400px">
 
 ---

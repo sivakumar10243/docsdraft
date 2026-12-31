@@ -8,6 +8,8 @@ last_modified_at: 2022-11-04
 last_modified_by: Mohammad_Asif
 toc: true
 title: Configuring Database Queue Driver on Windows Server
+meta_title: "Database Queue Driver on Windows | Faveo Docs"
+description: "Configure the database queue driver for Faveo Helpdesk on Windows Server using Task Scheduler."
 ---
 
 
@@ -21,7 +23,7 @@ title: Configuring Database Queue Driver on Windows Server
 - To open Task scheduler press *Win+R* and type *taskschd.msc*.
 - On the Right pane of the Task scheduler select *Create Basic Task* enter a *Name* for the task and click *Next*.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/TaskScheduler.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/TaskScheduler.png?raw=true" alt="Run window and Task Scheduler with Create Basic Task highlighted" style=" width:400px ; height:250px ">
 
 - Under *Task Trigger*, section select *Daily* and click *Next* and leave the default values in *Daily* section tick the *Synchronize across time zones* and proceed *Next*.
 
@@ -69,17 +71,17 @@ For Apache
 ```
 
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Taskschd.gif?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Taskschd.gif?raw=true" alt="Animation showing how to create a basic task in Task Scheduler" style=" width:400px ; height:250px ">
 
 - Finally under the *Finish* section select the *checkbox* to open the properties window after finish and click the *Finish* button.
 
 - In the properties window, select the *Triggers* tab, click on *Edit* and select the checkbox for *Repeat task every* set values to run every *5 minutes*, for a duration of *indefinitely* and click on *OK*.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/TaskTrigger.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/TaskTrigger.png?raw=true" alt="Task trigger set to repeat every 5 minutes indefinitely" style=" width:400px ; height:250px ">
 
 - Similarly add two more Triggers *At log on* & *At startup up*, set values to run every *5 minutes*, for a duration of *indefinitely* and click on *OK*.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/trigger.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/trigger.png" alt="Task Scheduler triggers for daily, at log on and at startup" style=" width:400px ; height:250px ">
 
 **Note:** Database queue driver must be used only in windows server. C Panel or Linux users should not use database as queue driver.
 

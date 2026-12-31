@@ -6,6 +6,8 @@ redirect_from:
   - /theme-setup/
 last_modified_at: 2026-08-25
 toc: true
+meta_title: "Install Faveo with a Bash Script | Faveo Docs"
+description: "Install Faveo Helpdesk automatically on supported Linux servers using the installation bash scripts."
 ---
 
 # Faveo Helpesk Installation via Scripts <!-- omit in toc -->

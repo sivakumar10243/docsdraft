@@ -8,6 +8,8 @@ last_modified_at: 2024-09-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "How to secure the server for SSH"
+meta_title: "Secure SSH on Your Server | Faveo Docs"
+description: "Secure SSH access to your Linux server by disabling root login and enabling two-factor authentication."
 ---
 
 

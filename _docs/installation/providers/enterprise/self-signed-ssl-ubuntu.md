@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2025-06-13
 toc: true
 title: Install Self-Signed SSL for Faveo on Ubuntu
+meta_title: "Self-Signed SSL on Ubuntu Apache | Faveo Docs"
+description: "Create and install a self-signed SSL certificate for Faveo Helpdesk on Ubuntu with Apache, including the root CA and web server configuration."
 ---
 
 

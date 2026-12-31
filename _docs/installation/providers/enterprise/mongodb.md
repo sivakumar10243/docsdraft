@@ -6,6 +6,8 @@ last_modified_at: 2026-12-18
 last_modified_by: Sivakumar
 toc: true
 title: Installing MongoDB for Faveo Helpdesk (Elea AI Assistant)
+meta_title: "Install MongoDB for Faveo Elea AI | Faveo Docs"
+description: "Install and configure MongoDB for the Faveo Elea AI Assistant using this server setup and integration guide."
 ---
 
 <img alt="MongoDB" src="https://www.svgrepo.com/show/331488/mongodb.svg" width="150" height="150" />

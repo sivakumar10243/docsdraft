@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2020-06-09
 toc: true
 title: "Faveo CLI Installer"
+meta_title: "Faveo CLI Installer | Faveo Docs"
+description: "Install Faveo from the command line with the CLI installer: check server requirements, enter the license key and set up the database."
 ---
 
 Faveo comes with a CLI installer to help and guide you through the installation process. While the installer provides step by step guide during the installation, it's important and helpful to have general knowledge about Web servers, PHP and MySQL.
@@ -28,21 +30,21 @@ Type the command below to start the Faveo CLI installer
 php artisan install:faveo
 ```
 
-<img src="https://lh5.googleusercontent.com/Pmf71TrKPH-cHr2fBOUyJxusRodK0V56EAcGRh51z_7KXJkwdQfpbgK-EC72XlGVnpLW98Mx7FWN2bOc0WA0Zex-LxKFnWGLZxQXJRIpckE05ZFJshKtOvCDS3ksVUJsgcoJbBdL" alt="" />
+<img src="https://lh5.googleusercontent.com/Pmf71TrKPH-cHr2fBOUyJxusRodK0V56EAcGRh51z_7KXJkwdQfpbgK-EC72XlGVnpLW98Mx7FWN2bOc0WA0Zex-LxKFnWGLZxQXJRIpckE05ZFJshKtOvCDS3ksVUJsgcoJbBdL" alt="Server requirements check in the Faveo CLI installer" />
 
 <a id="step1" name="step1"></a>
 ### Step 1: Server Requirements
 
 The installer will perform the system requirement test and if it spots any errors it will report. When all your server checklists are configured correctly it displays as “Loading”. You can Continue to next installation step once all the server requirment are meet.
 
-<img src="https://lh5.googleusercontent.com/Pmf71TrKPH-cHr2fBOUyJxusRodK0V56EAcGRh51z_7KXJkwdQfpbgK-EC72XlGVnpLW98Mx7FWN2bOc0WA0Zex-LxKFnWGLZxQXJRIpckE05ZFJshKtOvCDS3ksVUJsgcoJbBdL" alt="" />
+<img src="https://lh5.googleusercontent.com/Pmf71TrKPH-cHr2fBOUyJxusRodK0V56EAcGRh51z_7KXJkwdQfpbgK-EC72XlGVnpLW98Mx7FWN2bOc0WA0Zex-LxKFnWGLZxQXJRIpckE05ZFJshKtOvCDS3ksVUJsgcoJbBdL" alt="Server requirements check in the Faveo CLI installer" />
     
 <a id="step2" name="step2"></a>
 ### Step 2: License Key
 
 Enter the license key received for the purchased product. Refer the link [How to get the product license key?](/docs/helpers/license-key)
 
-<img src="https://lh3.googleusercontent.com/hvtKHjaJN_ZHGiblc2Wzm0oQz-TnchDeNHZPQ8WA6YNd8s6Ub8queeUieYZqQbBV-wb9p8BQDjf-rS7xYuLCUsTdbl_iFnbb8w4fBKZfGOWztomUzOmrfLqLPpvy03tzGy0-ruby" alt="" />
+<img src="https://lh3.googleusercontent.com/hvtKHjaJN_ZHGiblc2Wzm0oQz-TnchDeNHZPQ8WA6YNd8s6Ub8queeUieYZqQbBV-wb9p8BQDjf-rS7xYuLCUsTdbl_iFnbb8w4fBKZfGOWztomUzOmrfLqLPpvy03tzGy0-ruby" alt="License key prompt in the Faveo CLI installer" />
 
 <a id="step3" name="step3"></a>    
 ### Step 3: Database Setup
@@ -51,7 +53,7 @@ Establish the database connection by providing the database details.
 
 Fill the Database Name, Database username, and password. The installer will create .env file and save these details in that file
 
-<img src="https://lh4.googleusercontent.com/wsH3nAq8FBYpaFkDxY4T0T92msQVmzR_NSRYJj3Q88HLGFJzwDbc7GyHtHlYdItfFb-zgtBk2DQGrJZ0QW6mlP4cg42yzpjbypy37Z6QqqQCco6B5VqRfH_i6Sm0GtOW8X2ZnXXy" alt="" />
+<img src="https://lh4.googleusercontent.com/wsH3nAq8FBYpaFkDxY4T0T92msQVmzR_NSRYJj3Q88HLGFJzwDbc7GyHtHlYdItfFb-zgtBk2DQGrJZ0QW6mlP4cg42yzpjbypy37Z6QqqQCco6B5VqRfH_i6Sm0GtOW8X2ZnXXy" alt="Database details prompts in the Faveo CLI installer" />
 
 
 <a id="step4" name="step4"></a>
@@ -63,9 +65,9 @@ Once installer has created .env file, you can run command for migrating and seed
 php artisan install:db
 ```
 
-<img src="https://lh3.googleusercontent.com/JO1GVEcDfOsObyw-AZDh24AYvXZ4LwJ7h-LKe0MtmBogRhMcBrZFh49-g_3fJ5Zcba_lRXPCGIkRfS_uWCLFTa-CIdd9XpThaNsHkpR8LGxc7YOkFt5HpFddXcHLmt5KulQdXzCS" alt="" />
+<img src="https://lh3.googleusercontent.com/JO1GVEcDfOsObyw-AZDh24AYvXZ4LwJ7h-LKe0MtmBogRhMcBrZFh49-g_3fJ5Zcba_lRXPCGIkRfS_uWCLFTa-CIdd9XpThaNsHkpR8LGxc7YOkFt5HpFddXcHLmt5KulQdXzCS" alt="Running the install:db command in the Faveo CLI installer" />
 
-<img src="https://lh6.googleusercontent.com/-Gh5codKaHw00G2a3IHezQaGl0r8KrvHpxl8hnAlbe5zn24P1ow3AQ89Q3AYCdtZmP74EUfi3LPFcAgZ3I6VnxV5KTYbwyYO1S0nrfblnl9z9xDhTLVrMiCgkLkvE-izwh2R-ppP" alt="" />
+<img src="https://lh6.googleusercontent.com/-Gh5codKaHw00G2a3IHezQaGl0r8KrvHpxl8hnAlbe5zn24P1ow3AQ89Q3AYCdtZmP74EUfi3LPFcAgZ3I6VnxV5KTYbwyYO1S0nrfblnl9z9xDhTLVrMiCgkLkvE-izwh2R-ppP" alt="Database setup result in the Faveo CLI installer" />
     
 On completion user_name, email and password are displayed on the screen. You can use this to login to Faveo
     
@@ -75,7 +77,7 @@ Congratulations! Faveo is installed and operational!
 ### Step 5: Start using Faveo
 
 Go to the browser and hit the Faveo URL to login and start using faveo
-<img src="https://lh3.googleusercontent.com/4OXyz8qOcKKrxCOz7vEhnmQz7udSeJMlXNfwnVZ12zdlYKPHr_oozdhn6AGtwazdcmqfx-BdxE6Jj4ZHS3iLY4XtRmbH7RxjdB8l2vJZ4uWaIRwIdQNZILD2TcIzkn5hUzp6J7F2" alt="" />
+<img src="https://lh3.googleusercontent.com/4OXyz8qOcKKrxCOz7vEhnmQz7udSeJMlXNfwnVZ12zdlYKPHr_oozdhn6AGtwazdcmqfx-BdxE6Jj4ZHS3iLY4XtRmbH7RxjdB8l2vJZ4uWaIRwIdQNZILD2TcIzkn5hUzp6J7F2" alt="Faveo login page after the CLI installation" />
 
 **Note:** Installer performs basic configuration, required to get Faveo up and running. Further configuration is required post-install, to make the system fully functional like
 - Email configuration

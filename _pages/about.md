@@ -6,6 +6,8 @@ title: "About"
 last_modified_at: 2025-02-24
 last_modified_by: Mohammad_Asif
 toc: true
+meta_title: "About This Documentation | Faveo Docs"
+description: "Learn what the Faveo documentation portal covers, from server requirements and installation guides to configuration and maintenance."
 ---
 
 Welcome to the official documentation portal of Faveo Helpdesk.

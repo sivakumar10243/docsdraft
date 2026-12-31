@@ -6,6 +6,8 @@ redirect_from:
   - /theme-setup/
 last_modified_at: 2020-06-09
 toc: true
+meta_title: "Let's Encrypt SSL on CentOS 7 Nginx | Faveo Docs"
+description: "Install a free Let's Encrypt SSL certificate for Faveo on CentOS 7 running Nginx."
 ---
 
 # Install LetsEncrypt SSL for Faveo on Cent OS 7 Running NGINX Web Server <!-- omit in toc -->

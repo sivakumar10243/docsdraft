@@ -8,6 +8,8 @@ last_modified_at: 2025-10-24
 last_modified_by: Sivakumar
 toc: true
 title: Ubuntu - MySQL Keyring Component Setup Guide
+meta_title: "MySQL Encryption on Ubuntu | Faveo Docs"
+description: "Enable MySQL data-at-rest encryption on Ubuntu by setting up the MySQL Keyring Component to manage encryption keys."
 ---
 <img alt="Ubuntu - MySQL Keyring Component Setup Guide" src="/docs/installation/providers/enterprise/AdvancedEncryptionEngine.png" width="200" />
 

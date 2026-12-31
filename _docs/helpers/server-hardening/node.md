@@ -8,6 +8,8 @@ last_modified_at: 20246-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Installing Node.js and Puppeteer for Faveo's Graphical Reports"
+meta_title: "Install Node.js for Faveo Reports | Faveo Docs"
+description: "Install Node.js and Puppeteer for Faveo Helpdesk graphical reports with this server configuration and setup guide."
 ---
 <img alt="node" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/3840px-Node.js_logo.svg.png" width="100"  />
 

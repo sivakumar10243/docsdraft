@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2024-08-27
 toc: true
 title: Install Self-Signed SSL for Faveo on K8s
+meta_title: "Self-Signed SSL on Kubernetes | Faveo Docs"
+description: "Create a self-signed SSL certificate with your own CA and install it for Faveo Helpdesk on Kubernetes."
 ---
 
 

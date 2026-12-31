@@ -5,7 +5,8 @@ type: docs
 author_profile: false
 toc: true
 toc_min: 2 # leave the page title out of "On this page"
-description: "Everything you need to install, deploy, configure and maintain Faveo Self-Hosted across various operating systems and server environments."
+meta_title: "Faveo Self-Hosted Installation Guide | Faveo Docs"
+description: "Install and deploy Faveo Self-Hosted Helpdesk on Linux, Windows, Docker and Kubernetes. Explore installation, configuration and troubleshooting guides."
 ---
 
 <style>
@@ -94,7 +95,7 @@ The minimum Hardware requirements for faveo to work:
 -   **RAM:**  8GiB
 -   **Storage:** 40GiB
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/serverspec.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/serverspec.png" alt="Faveo server specifications: minimum 4 vCPU, 8 GB RAM and 40 GB storage; recommended 8 vCPU, 16 GB RAM and 100 GB storage" style=" width:400px ; height:250px ">
 
 The above is the minimum requirements for Faveo Helpdesk, and will vary accordingly with the frequency of tickets and workflows.
 

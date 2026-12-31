@@ -8,6 +8,8 @@ last_modified_at: 2023-12-19
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Faveo Helpdesk Community Edition on Rhel OS With Nginx Webserver
+meta_title: "Faveo Community on RHEL with Nginx | Faveo Docs"
+description: "Install the Faveo Helpdesk Community Edition on RHEL with the Nginx web server, including packages, database, cron job and web server configuration."
 ---
 
 <img alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />

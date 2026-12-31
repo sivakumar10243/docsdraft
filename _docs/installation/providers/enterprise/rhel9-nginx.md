@@ -8,6 +8,8 @@ last_modified_at: 2024-11-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: Installing Faveo Helpdesk on Rhel OS With Nginx Webserver
+meta_title: "Install Faveo on RHEL with Nginx | Faveo Docs"
+description: "Install Faveo Helpdesk on RHEL with the Nginx web server. Covers packages, database, cron job, Redis, SSL and final setup."
 ---
 
 <img alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />

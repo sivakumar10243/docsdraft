@@ -6,6 +6,8 @@ redirect_from:
   - /theme-setup/
 last_modified_at: 2020-06-09
 toc: true
+meta_title: "Self-Signed SSL on CentOS | Faveo Docs"
+description: "Create and install a self-signed SSL certificate for Faveo Helpdesk on CentOS."
 ---
 
 # Install Self-Signed SSL for Faveo on Cent OS <!-- omit in toc -->

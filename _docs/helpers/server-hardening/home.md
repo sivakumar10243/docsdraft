@@ -8,6 +8,8 @@ last_modified_at: 2024-09-13
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Server Hardening Guidelines for Faveo Helpdesk"
+meta_title: "Faveo Server Security Hardening | Faveo Docs"
+description: "Secure your Faveo Helpdesk server with recommended hardening practices, security configurations and deployment guidelines."
 ---
 
 <img alt="ssh" src="https://static.thenounproject.com/png/3190015-200.png" width="150" height="100" />

@@ -7,10 +7,12 @@ redirect_from:
 last_modified_at: 2026-09-29
 last_modified_by: Sivakumar_C
 toc: true
+meta_title: "Install Faveo Network Discovery on Docker"
+description: "Deploy Faveo Network Discovery using Docker with this step-by-step container installation and configuration guide."
 ---
 ---
 # <b>Deploying Faveo Network Discovery on Docker</b>   <!-- omit in toc -->
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/960px-Docker_%28container_engine%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="drawing" width="300"/>
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/960px-Docker_%28container_engine%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Docker logo" width="300"/>
 
 ## <b>Faveo Network Discovery Docker</b>
 

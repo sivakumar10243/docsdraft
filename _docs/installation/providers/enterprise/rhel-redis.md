@@ -9,6 +9,8 @@ last_modified_by: TamilSelvan_M
 toc: true
 title: Install and configure Redis, Supervisor and Worker for Faveo on RHEL OS
 
+meta_title: "Redis and Supervisor on RHEL | Faveo Docs"
+description: "Install and configure Redis, Supervisor and the queue worker for Faveo Helpdesk on RHEL to process background jobs faster."
 ---
 
 

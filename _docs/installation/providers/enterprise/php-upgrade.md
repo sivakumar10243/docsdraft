@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2022-11-26
 toc: true
 title: Upgrade From PHP 7.3.x to PHP 8.1.x 
+meta_title: "Upgrade PHP 7.3 to 8.1 for Faveo | Faveo Docs"
+description: "Upgrade from PHP 7.3 to PHP 8.1 for Faveo Helpdesk on Ubuntu, Debian, CentOS, RHEL, Windows Server and cPanel."
 ---
 
 #  <!-- omit in toc -->
@@ -231,17 +233,17 @@ Note: After the update, if you came across an ioncube not loaded issue please re
 - To enable PHP 8.1 in Cpanel the PHP version has to be installed in the server this is done through WHM, This can be done by contacting your Hosting Provider.
 - After installing PHP 8.1 on the server we need to change the php version for the faveo domain, follow the below steps to do so.
 - Login to the Cpanel and search for **MultiPHP Manager** as shown in the below snap.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/multi-php-manager.png?raw=true"/>
+<img alt="cPanel search results with MultiPHP Manager highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/multi-php-manager.png?raw=true"/>
 - After opening the MultiPHP Manager select the "checkbox" of the domain, change the PHP version from the drop-down to PHP 8.1 and click apply as shown in the below snap
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/php-version-change-apply.png?raw=true"/>
+<img alt="Changing a domain to PHP 8.1 in the cPanel MultiPHP Manager" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/php-version-change-apply.png?raw=true"/>
 Note: if you are not able to find the PHP version in the drop-down then it is not installed on the server Please contact your Hosting provider and install PHP-8.1 and try again.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/after-php-change.png?raw=true"/>
+<img alt="cPanel message confirming the PHP version change" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/after-php-change.png?raw=true"/>
 - Once PHP 8.1 is updated to the domain we need to update PHP version in cron as well to do so, search for cron jobs in the Cpanel search and click on it to open the cron jobs page as below.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/cron-search.png?raw=true"/>
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/Screenshot%20from%202022-11-28%2011-30-14.png?raw=true"/>
+<img alt="cPanel search results with Cron Jobs highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/cron-search.png?raw=true"/>
+<img alt="Cron Jobs page in cPanel" src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/GUI-images/Screenshot%20from%202022-11-28%2011-30-14.png?raw=true"/>
 - Once we get to the cronjobs page we need to edit the cron to use the php8.1 to do so we need to edit the cron job to use the domain-specific php path and save as shown in the below snap with the below commands.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/GUI-images/cron-before-change.png?raw=true"/>
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/GUI-images/cron-after-change.png?raw=true"/>
+<img alt="cPanel cron job before changing the PHP path" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/GUI-images/cron-before-change.png?raw=true"/>
+<img alt="cPanel cron job after changing the PHP path to PHP 8.1" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/GUI-images/cron-after-change.png?raw=true"/>
 
       ```sh
       /usr/local/bin/php (we need to change this path to the below)
@@ -252,11 +254,11 @@ Note: if you are not able to find the PHP version in the drop-down then it is no
 ## For Windows Servers
 
 -   <a href="https://windows.php.net/downloads/releases/archives/" target="_blank" rel="noopener">Click Here</a> to download "php-8.1.12-nts-Win32-vs16-x64.zip" file. Extract the zip file & "rename it to *php8.1*. Now move the renamed *php8.1* folder to *C:\php8.1*.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/php-8.1.png?raw=true"/>
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/movphp8.1.png?raw=true"/>
+<img alt="PHP download list with the PHP 8.1.12 NTS x64 zip file highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/php-8.1.png?raw=true"/>
+<img alt="PHP 8.1 folder in the Windows C drive" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/movphp8.1.png?raw=true"/>
 
 - Open php8.1 folder, find php.ini-development & rename it to php.ini to make it php configuration file.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/phpconfig.png?raw=true"/>
+<img alt="Renaming the php.ini-development file in the PHP folder" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/phpconfig.png?raw=true"/>
 
 - Open php.ini using Notepad++, add the below lines at the end of this file & save the file:
 Required configuration changes for Faveo Helpdesk.
@@ -294,21 +296,21 @@ extension=openssl
 extension=pdo_mysql
 ```
 ### Update the Environment Variable for PHP BinaryPermalink
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/env1.png?raw=true"/>
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/env2.png?raw=true"/>
+<img alt="Windows System page with Advanced system settings highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/env1.png?raw=true"/>
+<img alt="System Properties window with Environment Variables highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/env2.png?raw=true"/>
 
 - Now click on Path > Edit. Delete the old PHP 7.3 path and add PHP 8.1 path and click on ok.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/php8.1-path.png?raw=true"/>
+<img alt="Windows Path variable with the PHP 8.1 folder added" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/php8.1-path.png?raw=true"/>
 
 ### Create FastCGI Handler Mapping
 - Open Server Manager, locate Tools on the top right corner of the Dashboard, and Open Internet Information Services (IIS) Manager.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/iis.png?raw=true"/>
+<img alt="Server Manager Tools menu with IIS Manager highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/iis.png?raw=true"/>
 
 - Now in the Left Panel of the IIS Manager select the server then you will find the Handler Mappings it will populate the available options to configure.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/handlermap.png?raw=true"/>
+<img alt="IIS Manager home with Handler Mappings highlighted" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/handlermap.png?raw=true"/>
 
 - Open Handler Mappings, Select "FastCGI" Click on Edit in the Right Panel, and update the new "c:\php8.1\php-cgi.exe" path.
-<img alt="" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/fastcgiphp8.1.png?raw=true"/>
+<img alt="IIS module mapping with the PHP 8.1 FastCGI path" src="https://github.com/ladybirdweb/faveo-server-images/blob/6bfb7af0993f57bb9c975aaf3978083b8c7353f1/_docs/installation/providers/enterprise/windows-images/fastcgiphp8.1.png?raw=true"/>
 - Click on "ok" and restart the IIS server once.
 
 ### Configure Ioncube PHP 8.1 loader

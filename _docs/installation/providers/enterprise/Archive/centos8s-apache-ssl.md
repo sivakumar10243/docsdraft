@@ -6,6 +6,8 @@ redirect_from:
   - /theme-setup/
 last_modified_at: 2020-06-09
 toc: true
+meta_title: "Let's Encrypt SSL on CentOS 8 Stream Apache | Faveo Docs"
+description: "Install a free Let's Encrypt SSL certificate for Faveo on CentOS 8 Stream running Apache."
 ---
 
 # Install LetsEncrypt SSL for Faveo on CentOS-8-Stream Running Apache Web Server <!-- omit in toc -->

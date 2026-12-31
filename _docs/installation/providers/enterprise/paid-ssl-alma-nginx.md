@@ -8,6 +8,8 @@ last_modified_at: 2024-11-20
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install Paid SSL for Faveo on Alma Linux
+meta_title: "Paid SSL for Faveo on AlmaLinux Nginx | Faveo Docs"
+description: "Install a paid SSL certificate for Faveo Helpdesk on AlmaLinux with Nginx, including certificate file locations and web server configuration."
 ---
 
 <img alt="Alma linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/AlmaLinux_Icon_Logo.svg/1024px-AlmaLinux_Icon_Logo.svg.png?20211201021832" width="100"  />
@@ -45,7 +47,7 @@ ssl_certificate /etc/ssl/certs/your_domain.crt;
 ssl_certificate_key /etc/pki/tls/private/your_domain.key; 
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/ssl-nginx-config.png" style=" width:500px ; height:250px ">
+<img alt="Nginx configuration with the SSL certificate and key paths highlighted" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/ssl-nginx-config.png" style=" width:500px ; height:250px ">
 
 ## After Creating the Virtual Host file we need to add the local host for the domain.
 

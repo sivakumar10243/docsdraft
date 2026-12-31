@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2020-06-09
 toc: true
 title: "Faveo Installation on CentOS Web Panel"
+meta_title: "Install Faveo on CentOS Web Panel | Faveo Docs"
+description: "Install Faveo Helpdesk on a CentOS server with CentOS Web Panel, including domain, database, cron job, backup and SSL setup."
 ---
 
 This document will list on how to install Faveo Helpdesk on a new Centos Web Panel on Centos server.
@@ -33,7 +35,7 @@ wget https://github.com/ladybirdweb/faveo-server-images/blob/master/installation
 chmod +x cwp.sh
 ./cwp.sh
 ```
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591247846cwp.png"  />
+<img alt="Terminal running the CentOS Web Panel installer" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591247846cwp.png"  />
 
 Please be patient as the installation progress can take between 10 and 20 minutes to complete. Once the install has finished you should see a screen saying “CWP” installed and list of credentials required to access the panel. Make sure to copy or write down the information and keep it safe:
 
@@ -53,7 +55,7 @@ Now log in to your CentOS Web Panel server using the link provided by the instal
 
 <img alt="Cent OS Logo" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591248703Screenshot%20from%202020-06-04%2011-01-07.png"  />
 
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591248805cwp2.png"  />
+<img alt="CentOS Web Panel admin dashboard" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591248805cwp2.png"  />
 
 ## 3. Point domain to CentOS Web Panel server
 As the Centos Web panel is now installed. You can host Faveo in this Centos Web Panel.
@@ -102,9 +104,9 @@ Please download Faveo Helpdesk from [https://store.faveohelpdesk.com](https://st
 
 Click on File Management > File manager and upload Faveo files 
 
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591278035Screenshot%20from%202020-06-04%2019-10-18.png"  />
+<img alt="CentOS Web Panel user dashboard with the File Management menu" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591278035Screenshot%20from%202020-06-04%2019-10-18.png"  />
 
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591278060Screenshot%20from%202020-06-04%2019-10-48.png"  />
+<img alt="Faveo files in the CentOS Web Panel file manager" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591278060Screenshot%20from%202020-06-04%2019-10-48.png"  />
 
 At this point you need to make some changes to public/.htaccess file inside the Faveo root directory. This is done beacuse CWP limits some HTTP Headers in its global configuration in order to bypass the global settings this step is necessary.
 
@@ -125,7 +127,7 @@ Now you can install Faveo via [GUI](/docs/installation/installer/gui) Wizard or 
 
 Please set cron for Faveo to fetch mails
 
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591279511Screenshot%20from%202020-06-04%2019-34-55.png"  />
+<img alt="Manage Backups page in CentOS Web Panel" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591279511Screenshot%20from%202020-06-04%2019-34-55.png"  />
 
 In Addition to that please Enable server Backup, Firewall and SSL Configuration.
 
@@ -133,19 +135,19 @@ In Addition to that please Enable server Backup, Firewall and SSL Configuration.
 
 CWP settings > Backup configuration
 
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591279511Screenshot%20from%202020-06-04%2019-34-55.png"  />
+<img alt="Manage Backups page in CentOS Web Panel" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591279511Screenshot%20from%202020-06-04%2019-34-55.png"  />
     
 ## 11. SSL Configuration.
 
 Webserver Settings > SSL Certificates. CWP offers free SSL certificate via LetEncrypt plugin .We recommend you to go with that if you cannot afford a Paid SSL certificate. 
 
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591336632Screenshot%20from%202020-06-05%2011-23-56.png"  />
+<img alt="SSL certificates page in CentOS Web Panel" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591336632Screenshot%20from%202020-06-05%2011-23-56.png"  />
     
 ## 12. Firewall Configuration
 
 Security > CSF firewall > Click on Enable firewall by default the CSF firewall is configured to allow only a certain sets of Ports, if you want some other ports to be opened or closed it can be done here.
     
-<img alt="" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591323259Screenshot%20from%202020-06-04%2019-36-20.png"  />
+<img alt="ConfigServer Security &amp; Firewall page in CentOS Web Panel" src="https://support.faveohelpdesk.com/ckeditor_attachements/2020/06/1591323259Screenshot%20from%202020-06-04%2019-36-20.png"  />
 
 <a id="redis-installation" name="redis-installation"></a>
 ### 13. Redis Installation

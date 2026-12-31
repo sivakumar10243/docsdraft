@@ -8,6 +8,8 @@ last_modified_at: 2024-11-20
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install Paid SSL for Faveo on RHEL Linux
+meta_title: "Paid SSL for Faveo on RHEL Apache | Faveo Docs"
+description: "Install a paid SSL certificate for Faveo Helpdesk on RHEL with Apache, including certificate file locations and web server configuration."
 ---
 
 <img alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />

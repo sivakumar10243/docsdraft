@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2020-09-29
 toc: true
 title: "Faveo Installation on Plesk Panel Windows Server"
+meta_title: "Install Faveo on Plesk for Windows | Faveo Docs"
+description: "Install Faveo Helpdesk on Windows Server with the Plesk panel, including domain, PHP, database and handler mapping setup."
 ---
 
 This document will guide you  on how to install Faveo Helpdesk on a Plesk Panel Windows Server.
@@ -20,13 +22,13 @@ Download the one click Plesk installer by visiting the  official plesk site. you
 ```sh
 https://www.plesk.com/blog/various/how-to-install-plesk-on-windows/
 ```
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk1.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk1.png" alt="Plesk website guide for installing Plesk on Windows"/>
 
 Now upon executing the installer you will shown a login page. Input the Administrator password and click login button.
 
 Note: If you have logged in as a different user intead of "Administrator" then input that respective user's password.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk2.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk2.png" alt="Plesk Installer login page"/>
 
 Select Install or Upgrade Product.
 
@@ -34,22 +36,22 @@ Select Install or Upgrade Product.
 
 Enable the Checkbox for Plesk and click on continue
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/Plesk4.png" alt="" />
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/Plesk4.png" alt="Plesk Installer with the Plesk product selected" />
 
 You will be prompted again asking for the Installation type select recommended or Full and click on continue.
 
 <img src="https://support.faveohelpdesk.com/uploads/2020/9/29/Plesk5.png
-" alt="" />
+" alt="Plesk Installer with the installation type selected" />
 
 Now you can also set custom installation path for plesk and also set the default root directory of your choice or leave it with default values and proceed by inputing the administrator password.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk6.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk6.png" alt="Plesk Installer with folder paths and administrator password"/>
 
 It will take around 20 to 30 minutes to complete the installtion, do not interupt or close anywhere in middle until completes.
 
 After the successfull installation click on OK. Now select add/remove components and make sure to add IIS rewrite module , MariaDB 10.5 and expand plesk hosting feature make sure php 7.3 is selected beacuse Faveo solely depends on these packages finally click on continue
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk8.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk8.png" alt="Plesk Installer list of components to install"/>
 
 
 
@@ -62,13 +64,13 @@ Once the Plesk installation is finished, the access to Plesk is possible via URL
 
 Note: Suppose in future if you want to visit the add/remove components page you can use 8447 port.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/zn3N_plesk9.png" alt="" />
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/zn3N_plesk9.png" alt="Plesk login page" />
 
 Now enter your email address, generate new password for "admin" user and accept to the license of your choice and click on Enter Plesk.
 
 Note: Next time when you login to plesk you should use the username "admin" and newly generated password.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk10.png" alt="" />
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk10.png" alt="Plesk first login form with contact, password and license details" />
 
 You will be landed into plesk dashboard and by now you should have properly propagated FQDN pointing to your server IP.
 
@@ -77,11 +79,11 @@ If you are running your server behind NAT or your server is on either AWS, GCP o
 (Only for NAT-ed network)If your Plesk server is behind NAT, you can match private IP addresses on the server to the corresponding public IP addresses via the Plesk interface. This way, instead of private IP addresses, the corresponding public IP addresses are displayed in the Plesk interface, making the existence of NAT transparent to customers and resellers.
 
 To match a public IP address to a private one, go to Tools & Settings > IP Addresses, click the IP address which you want to match to a public one, and type in the corresponding public IP address in the Public IP address field.
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk11.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk11.png" alt="Plesk IP address settings with the public IP address field"/>
 
 Now get back to home dashboard and click on Add Domain and enter the FQDN and fill the rest of the account details. You can also use the Free SSL provided by LetsEncrypt and which will be renewed by Plesk panel itself every month by enabling the SSL Checkbox.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk12.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk12.png" alt="Plesk new domain form with the SSL certificate option"/>
 
 Now that we have created a domain account in plesk its time to move our faveo files. Download the Faveo Variant of your choice from store.faveohelpdesk.com .
 
@@ -89,23 +91,23 @@ Open file manager of your domain account and delete the default files under http
 
 
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk13.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk13.png" alt="Uploading the Faveo zip file in the Plesk File Manager"/>
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk14.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk14.png" alt="Extract Files window in the Plesk File Manager"/>
 
 
 Open Hosting settings of your domain account and set the Document root to httpdocs/public to avoid /public appearing in URL. This should be done before proceeding with further steps.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk18.png" alt="" />
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk18.png" alt="Plesk Hosting Settings with the document root" />
  
 Enable some PHP plugins by navigating to Tools & Settings > General Settings > PHP settings > Click on PHP 7.3 and enable checkbox for soap, ldap, imap, Ioncube.
 
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk16.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk16.png" alt="Plesk PHP extensions list for the FastCGI application"/>
 
 Create a Database for Faveo by navigating to left pane Databases > Add Database and input the database user and name of your choice.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk17.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk17.png" alt="Plesk form for adding a database and database user"/>
 
 
 
@@ -169,7 +171,7 @@ Now you can install Faveo via [GUI](/docs/installation/installer/gui) Wizard or 
 
 If you face trouble logging in faveo or if the pages does not load fully and you find mod_security error in your logs you should disabled it by going to  Tools & Settings > Web Application Firewall (ModSecurity) and turn it off.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk19.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk19.png" alt="Plesk Web Application Firewall turned off"/>
 
 
 ## 5. Configure IIS WebServer
@@ -186,23 +188,23 @@ Open the Start menu and type "IIS" in to the find box. You should see an applica
 
 On the left, there is a "Connections" pane. You should see your computer listed here. Click on your computer name which should load the a dashboard with a handful of icons.
  
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/28/Screenshot-2014-06-04-14.59.44.png" alt=""/>
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/28/Screenshot-2014-06-04-14.59.44.png" alt="IIS Manager home with feature icons"/>
 
 <b>Step 3: Open PHP Handler Mapping</b>
 
 Double-click on the Handler Mappings icon to bring up the Handler Mappings screen.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/28/Screenshot-2014-06-04-15.01.17.png" alt="" />
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/28/Screenshot-2014-06-04-15.01.17.png" alt="IIS Handler Mappings list with the PHP FastCGI handler selected" />
 
 Then double-click on the handler for PHP files to bring up the "Edit Module Mapping" window:
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/28/Screenshot-2014-06-04-15.03.15.png" alt="" />
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/28/Screenshot-2014-06-04-15.03.15.png" alt="Edit Module Mapping window for PHP files in IIS" />
 
 <b>Step 4: Edit Verbs</b>
 
 Click on the "Request Restrictions" button, then switch to the [Verbs] tab. Switch the radio button to "All Verbs", then click "OK" to close the window, then "OK" again to close the other window.
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/28/Screenshot-2014-06-04-15.04.02.png" alt="" />
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/28/Screenshot-2014-06-04-15.04.02.png" alt="IIS Request Restrictions window with All verbs selected" />
 
 Note: You may be prompted with an alert to "fix" the path to the PHP executable. If so, just put double-quotation marks around the path that already exists in the "Executable" box and it will save successfully.
 
@@ -229,7 +231,7 @@ Click Ok, Ok, and Ok. You've now added the PHP Environment variable
 
 
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk20.png" alt=" "  />
+<img src="https://support.faveohelpdesk.com/uploads/2020/9/29/plesk20.png" alt="Adding the Plesk PHP folder to the Path environment variable"  />
 
 
 To open Taskscheduler press ctrl + R and Type "taskschd.msc".

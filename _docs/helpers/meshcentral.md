@@ -8,6 +8,8 @@ last_modified_at: 2026-04-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: MeshCentral Setup for Agent Remote Access
+meta_title: "Set Up MeshCentral for Faveo | Faveo Docs"
+description: "Configure MeshCentral for remote access through Faveo agents with this installation and server integration guide."
 ---
 
 <img alt="MeshCentral" src="https://repository-images.githubusercontent.com/101663032/a0f76700-4b4f-11eb-981e-ee7eea9fddf2" width="200"/>
@@ -431,19 +433,19 @@ a. Log in and Create Group
 
 - Open https://YOURDOMAIN.COM in your browser.
 
-<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/helpers/images/agent-sw/mesh1.png" alt="" style=" width:400px ; height:250px  ">
+<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/helpers/images/agent-sw/mesh1.png" alt="MeshCentral login page" style=" width:400px ; height:250px  ">
 
 - Create a new user account.
 
-<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/helpers/images/agent-sw/mesh2.png" alt="" style=" width:400px ; height:250px  ">
+<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/helpers/images/agent-sw/mesh2.png" alt="MeshCentral account creation form" style=" width:400px ; height:250px  ">
 
 - Add a New Device Group for Faveo.
 
-<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/helpers/images/agent-sw/mesh3.png" alt="" style=" width:400px ; height:250px  ">
+<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/helpers/images/agent-sw/mesh3.png" alt="MeshCentral My Devices page with the link to create a device group" style=" width:400px ; height:250px  ">
 
 - A new window will open where you can create the New Device Group
 
-<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/helpers/images/agent-sw/mesh4.png" alt="" style=" width:400px ; height:270px  ">
+<img src="https://raw.githubusercontent.com/faveosuite/faveo-server-images/refs/heads/master/_docs/helpers/images/agent-sw/mesh4.png" alt="MeshCentral New Device Group form" style=" width:400px ; height:270px  ">
 
 b. Run below commands to get the Device Group ID
 

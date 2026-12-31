@@ -8,6 +8,8 @@ last_modified_at: 2023-07-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "ConfigServer Security & Firewall  installation on Webmin"
+meta_title: "Install CSF Firewall on Webmin | Faveo Docs"
+description: "Install the ConfigServer Security & Firewall (CSF) module in Webmin and configure the firewall for your Linux server."
 ---
 <img alt="Windows" src="https://community.time4vps.com/uploads/editor/p2/mxdl93nqqtxy.png" width="500"  />
 
@@ -79,15 +81,15 @@ http://your-server-ip:10000
 
 After successfully login you should select *Webmin* and *Webmin Configuration*:
 
-<img src="https://community.time4vps.com/uploads/editor/iz/pjb88drmelmd.png" alt="" style=" width:350px ; height:200px"/>
+<img src="https://community.time4vps.com/uploads/editor/iz/pjb88drmelmd.png" alt="Webmin menu with Webmin Configuration" style=" width:350px ; height:200px"/>
 
 In *Webmin Configuration* select *Webmin Modules*:
 
-<img src="https://community.time4vps.com/uploads/editor/75/ah6qrakw95ij.png" alt="" style=" width:500px ; height:250px"/>
+<img src="https://community.time4vps.com/uploads/editor/75/ah6qrakw95ij.png" alt="Webmin Configuration page with Webmin Modules" style=" width:500px ; height:250px"/>
 
 In *Webmin modules* select *From local files* and specify the path to module archive and isntall module.
 
-<img src="https://community.time4vps.com/uploads/editor/39/7tr2ct4zgtr6.png" alt="" style=" width:500px ; height:250px"/>
+<img src="https://community.time4vps.com/uploads/editor/39/7tr2ct4zgtr6.png" alt="Webmin Modules page for installing a module from a local file" style=" width:500px ; height:250px"/>
 
 > **NOTE:**
 > If you are using "Authentic Theme 18.10" you should remove "csf.min.js" file because of a bug.
@@ -102,21 +104,21 @@ rm /usr/libexec/webmin/authentic-theme/extensions/csf.min.js -f
 
 After successfully installation you can now configure your ConfigServer Security & Firewall. Select *System* and *ConfigServer Security & Firewall* in your Webmin instance:
 
-<img src="https://community.time4vps.com/uploads/editor/5h/0wx98dvaa200.png" alt="" style=" width:350px ; height:200px"/>
+<img src="https://community.time4vps.com/uploads/editor/5h/0wx98dvaa200.png" alt="ConfigServer Security &amp; Firewall in the Webmin System menu" style=" width:350px ; height:200px"/>
 
 You should now use the *Module config* button at the top left corner of the module:
 
 
-<img src="https://images.time4vps.com/images/2020/02/28/8d1950d6a6e500213ae02be5b6f4650b.png" alt="" style=" width:500px ; height:250px"/>
+<img src="https://images.time4vps.com/images/2020/02/28/8d1950d6a6e500213ae02be5b6f4650b.png" alt="Module config button in the CSF module in Webmin" style=" width:500px ; height:250px"/>
 
 
 First, we will turn of testing mode:
 
-<img src="https://community.time4vps.com/uploads/editor/i6/bmrazrq3bwko.png" alt="" style=" width:500px ; height:100px"/>
+<img src="https://community.time4vps.com/uploads/editor/i6/bmrazrq3bwko.png" alt="CSF setting for turning off testing mode" style=" width:500px ; height:100px"/>
 
 And then we should restrict syslog/rsyslog access:
 
-<img src="https://community.time4vps.com/uploads/editor/oa/7skmrd3f18r6.png" alt="" style=" width:500px ; height:100px"/>
+<img src="https://community.time4vps.com/uploads/editor/oa/7skmrd3f18r6.png" alt="CSF setting for restricting syslog and rsyslog access" style=" width:500px ; height:100px"/>
 
 After these changes press the button *Change* at the bottom of the page and *Restart csf+lfd* afterward.
 

@@ -8,6 +8,8 @@ last_modified_at: 2023-06-15
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Enable File Sysyem and Database Backup in Faveo"
+meta_title: "Enable System Backup in Faveo | Faveo Docs"
+description: "Enable the built-in file system and database backup in Faveo Helpdesk by creating a storage folder and setting the backup path."
 ---
 Faveo has an inbuilt backup option which needs to be setup before taking backups. Let's configure backup for the Faveo by following the below steps.
 
@@ -37,23 +39,23 @@ chown -R apache:apache /var/www/storage/
 
 Make a storage directory under the path C:\inetpub\
 
-<img src="https://toolbox.easeus.com/images/toolbox/file-lock/screenshots/create-new-folder-1.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://toolbox.easeus.com/images/toolbox/file-lock/screenshots/create-new-folder-1.png" alt="Windows right-click menu with New and Folder selected" style=" width:400px ; height:250px ">
 
 Right click on storage directory and in the security tab click on edit and add user IUSR. Give full permissions to IIS_IUSRS, IUSR and Users for the storage folder.
 
-<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Permission.png?raw=true" alt="" style=" width:400px ; height:250px ">
+<img src="https://github.com/ladybirdweb/faveo-server-images/blob/master/_docs/installation/providers/enterprise/windows-images/Permission.png?raw=true" alt="Windows folder permissions with full control allowed for Users" style=" width:400px ; height:250px ">
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/permissioniis.png" alt="" style=" width:400px ; height:250px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/windows-images/permissioniis.png" alt="Windows folder permissions with full control allowed for IIS_IUSRS" style=" width:400px ; height:250px ">
 
 ## 2. Setup Backup Directory in Faveo.
 
 Login into the Faveo and go to *Admin Panel > Settings > System Backup*.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/helpers/images/backup1.png" alt="" style=" width:400px ; height:170px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/helpers/images/backup1.png" alt="Faveo admin panel settings with System Backup highlighted" style=" width:400px ; height:170px ">
 
 You will see the **Backup Storage Path** option, set it to /var/www/storage/ incase of Linux Servers and C:\inetpub\storage incase of Windows servers.
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/helpers/images/backup2.png" alt="" style=" width:400px ; height:70px ">
+<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/helpers/images/backup2.png" alt="Faveo System Backup page with the backup storage path" style=" width:400px ; height:70px ">
 
 ---
 

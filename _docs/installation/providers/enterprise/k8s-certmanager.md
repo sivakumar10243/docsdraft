@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2024-08-27
 toc: true
 title: Install Let’s Encrypt SSL for Faveo on K8s
+meta_title: "Let's Encrypt SSL on Kubernetes | Faveo Docs"
+description: "Secure Faveo on Kubernetes with a Let's Encrypt SSL certificate using Cert-Manager and a ClusterIssuer."
 ---
 
 

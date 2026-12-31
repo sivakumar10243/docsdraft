@@ -9,6 +9,8 @@ last_modified_by: Sivakumar
 toc: true
 title: Install Self-Signed SSL for Faveo on RHEL
 
+meta_title: "Self-Signed SSL on RHEL Nginx | Faveo Docs"
+description: "Create and install a self-signed SSL certificate for Faveo Helpdesk on RHEL with Nginx, including the root CA and web server configuration."
 ---
 
 ## Introduction
@@ -123,7 +125,7 @@ ssl_certificate /etc/ssl/certs/faveolocal.crt;
 ssl_certificate_key /etc/pki/tls/private/private.key; 
 ```
 
-<img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/ssl-nginx-config.png" style=" width:500px ; height:250px ">
+<img alt="Nginx configuration with the SSL certificate and key paths highlighted" src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/GUI-images/ssl-nginx-config.png" style=" width:500px ; height:250px ">
 
 ## After Creating the Virtual Host file we need to add the local host for the domain.
 

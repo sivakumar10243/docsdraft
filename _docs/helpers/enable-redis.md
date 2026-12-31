@@ -7,6 +7,8 @@ redirect_from:
 last_modified_at: 2020-06-09
 toc: true
 title: "Enable Redis in Faveo"
+meta_title: "Enable Redis in Faveo | Faveo Docs"
+description: "Configure Redis as the queue driver in the Faveo admin panel so that emails are queued and system performance improves."
 ---
 Faveo can also be configured with Redis. This will help improve system performance as emails can be qued. We will go through the steps to configure Redis for Faveo.
 
@@ -18,7 +20,7 @@ Faveo can also be configured with Redis. This will help improve system performan
 
 ### Step 2: Goto Admin Panel->Queues and click on "redis" and input the values as driver="redis" queue="default"
 
-<img src="https://support.faveohelpdesk.com/uploads/2020/10/5/redis.png" alt="" />
+<img src="https://support.faveohelpdesk.com/uploads/2020/10/5/redis.png" alt="Redis queue settings in the Faveo admin panel" />
 
 ### Step 3: Open Queues Click on Activate for redis.
 

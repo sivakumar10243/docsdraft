@@ -8,6 +8,8 @@ last_modified_at: 2024-09-12
 last_modified_by: Mohammad_Asif
 toc: true
 title: "Installing ClamAV and Setting Up a Cron Job"
+meta_title: "Install ClamAV on Linux | Faveo Docs"
+description: "Install ClamAV antivirus on Ubuntu, Debian, AlmaLinux, Rocky Linux and RHEL servers, and schedule regular scans with a cron job."
 ---
 
 This guide provides step-by-step instructions for installing and configuring ConfigServer Security & Firewall (CSF) on a server.

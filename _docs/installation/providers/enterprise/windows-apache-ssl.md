@@ -8,6 +8,8 @@ last_modified_at: 2025-07-11
 last_modified_by: Mohammad_Asif
 toc: true
 title: Install Self-Signed SSL for Faveo on Windows
+meta_title: "Self-Signed SSL on Windows Apache | Faveo Docs"
+description: "Create a self-signed SSL certificate with OpenSSL and install it for Faveo Helpdesk on Windows running the Apache web server."
 ---
 <style>p>code, a>code, li>code, figcaption>code, td>code {background: #dedede;}</style>
 

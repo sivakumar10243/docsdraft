@@ -8,6 +8,8 @@ last_modified_at: 2025-10-24
 last_modified_by: Sivakumar
 toc: true
 title: DB SSL and Encryption Setup
+meta_title: "Faveo Database SSL & Encryption | Faveo Docs"
+description: "Configure SSL connections and database encryption for Faveo Helpdesk to secure communication with your database server."
 ---
 <img alt="DB SSL and Encryption Setup" src="/docs/installation/providers/enterprise/AdvancedEncryptionEngine.png" width="200" />
 

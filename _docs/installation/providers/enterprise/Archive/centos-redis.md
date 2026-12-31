@@ -6,6 +6,8 @@ redirect_from:
   - /theme-setup/
 last_modified_at: 2020-06-09
 toc: true
+meta_title: "Redis and Supervisor on CentOS 7 | Faveo Docs"
+description: "Install and configure Redis, Supervisor and the queue worker for Faveo Helpdesk on CentOS 7."
 ---
 
 # Install and configure Redis, Supervisor and Worker for Faveo on Cent OS 7 <!-- omit in toc -->
