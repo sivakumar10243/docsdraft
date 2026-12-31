@@ -12,7 +12,7 @@ meta_title: "Install Faveo on RHEL with Nginx | Faveo Docs"
 description: "Install Faveo Helpdesk on RHEL with the Nginx web server. Covers packages, database, cron job, Redis, SSL and final setup."
 ---
 
-<img alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
+<img class="logo-dark-text" alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
 
 Faveo can run on [RHEL](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux).
 

@@ -12,7 +12,7 @@ meta_title: "Faveo Backup and Automation Guide | Faveo Docs"
 description: "Explore backup options for Faveo Self-Hosted Helpdesk and configure automated backups to protect your installation and data."
 ---
 
-<img alt="Backup" src="https://static.thenounproject.com/png/4446671-200.png" width="200" />
+<img class="logo-dark-text" alt="Backup" src="https://static.thenounproject.com/png/4446671-200.png" width="200" />
 
 ---
 

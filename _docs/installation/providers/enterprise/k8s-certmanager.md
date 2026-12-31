@@ -12,7 +12,7 @@ description: "Secure Faveo on Kubernetes with a Let's Encrypt SSL certificate us
 ---
 
 
-<img alt="Ubuntu" src="https://cert-manager.io/images/cert-manager-logo-icon.svg" width="120" height="120" />
+<img alt="cert-manager logo" src="https://cert-manager.io/images/cert-manager-logo-icon.svg" width="120" height="120" />
 
 
 ## Exposing the App Ingress Using Cert-Manager

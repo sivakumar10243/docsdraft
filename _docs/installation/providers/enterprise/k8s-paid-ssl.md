@@ -12,7 +12,7 @@ description: "Install a paid SSL certificate for Faveo on Kubernetes using Secre
 ---
 
 
-<img alt="Ubuntu" src="https://raw.githubusercontent.com/kubernetes/kubernetes/7436ca32bc766ff202109a7541d2e7bb41ee7d13/logo/logo.svg" width="120" height="120" />
+<img alt="Kubernetes logo" src="https://raw.githubusercontent.com/kubernetes/kubernetes/7436ca32bc766ff202109a7541d2e7bb41ee7d13/logo/logo.svg" width="120" height="120" />
 
 # Setting Up a Paid SSL Certificate in Kubernetes
 

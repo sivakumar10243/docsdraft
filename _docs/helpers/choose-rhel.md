@@ -12,7 +12,7 @@ meta_title: "Install Faveo on RHEL | Faveo Docs"
 description: "Install Faveo Self-Hosted Helpdesk on Red Hat Enterprise Linux with Apache or Nginx using this technical installation guide."
 ---
 
-<img alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
+<img class="logo-dark-text" alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
 
 Faveo can run on [RHEL](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux).
 

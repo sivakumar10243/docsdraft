@@ -16,7 +16,7 @@ description: "Install Redis and the PHP Redis extension on Windows Server, and r
 <img alt="Windows" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Windows_logo_and_wordmark_-_2021.svg/250px-Windows_logo_and_wordmark_-_2021.svg.png" width="200"  />   
 
 
-<img alt="Redis" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Logo-redis_%28old%29.svg/3840px-Logo-redis_%28old%29.svg.png" width="200"  /> 
+<img class="logo-dark-text" alt="Redis" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Logo-redis_%28old%29.svg/3840px-Logo-redis_%28old%29.svg.png" width="200"  /> 
 
 This guide explains how to configure Redis specifically for running Faveo Helpdesk Enterprise on Windows servers.
 

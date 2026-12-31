@@ -9,7 +9,7 @@ toc: true
 title: Install Self-Signed SSL for Faveo on Alma Linux
 ---
 
-<img alt="Alma linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/AlmaLinux_Icon_Logo.svg/1024px-AlmaLinux_Icon_Logo.svg.png?20211201021832" width="200"  />
+<img alt="Alma linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/1/13/AlmaLinux_Icon_Logo.svg" width="200"  />
 
 
 ## Introduction

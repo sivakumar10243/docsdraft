@@ -12,7 +12,7 @@ meta_title: "Install Faveo on AlmaLinux with Nginx | Faveo Docs"
 description: "Install Faveo Helpdesk on AlmaLinux with the Nginx web server. Covers packages, database, cron job, Redis, SSL and final setup."
 ---
 
-<img alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Almalinux_logo.png" width="150"  />
+<img class="logo-dark-text" alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Almalinux_logo.png" width="150"  />
 
 Faveo can run on [Alma Linux](https://almalinux.org/).
 

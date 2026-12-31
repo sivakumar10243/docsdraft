@@ -16,7 +16,7 @@ description: "Download and install MariaDB 10.6 on Windows Server for Faveo Help
 <img alt="Windows" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Windows_logo_and_wordmark_-_2021.svg/250px-Windows_logo_and_wordmark_-_2021.svg.png" width="200"  /> 
 
 
-<img alt="mariadb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/MariaDB_colour_logo.svg/3840px-MariaDB_colour_logo.svg.png" width="200"  />
+<img class="logo-dark-text" alt="mariadb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/MariaDB_colour_logo.svg/3840px-MariaDB_colour_logo.svg.png" width="200"  />
 
 [<strong>Install MariaDB 10.6  on Windows Server</strong>](#Install-MariaDB-10.6-on-Windows-Server)
 

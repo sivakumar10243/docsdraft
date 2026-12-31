@@ -12,7 +12,7 @@ meta_title: "Install Faveo on AlmaLinux | Faveo Docs"
 description: "Learn how to install Faveo Self-Hosted Helpdesk on AlmaLinux with Apache or Nginx, including server prerequisites and configuration."
 ---
 
-<img alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Almalinux_logo.png" width="150"  />
+<img class="logo-dark-text" alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Almalinux_logo.png" width="150"  />
 
 Faveo can run on [Alma Linux](https://almalinux.org/).
 

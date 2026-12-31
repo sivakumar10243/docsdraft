@@ -12,7 +12,7 @@ meta_title: "Faveo Server Security Hardening | Faveo Docs"
 description: "Secure your Faveo Helpdesk server with recommended hardening practices, security configurations and deployment guidelines."
 ---
 
-<img alt="ssh" src="https://static.thenounproject.com/png/3190015-200.png" width="150" height="100" />
+<img class="logo-dark-text" alt="ssh" src="https://static.thenounproject.com/png/3190015-200.png" width="150" height="100" />
 
 - [<strong>Introduction :</strong>](#introduction-) 
     - [<strong>1. Secure SSH Configuration</strong>](#1-secure-ssh-configuration)

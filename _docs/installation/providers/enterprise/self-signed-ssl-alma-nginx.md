@@ -12,7 +12,7 @@ meta_title: "Self-Signed SSL on AlmaLinux Nginx | Faveo Docs"
 description: "Create and install a self-signed SSL certificate for Faveo Helpdesk on AlmaLinux with Nginx, including the root CA and web server configuration."
 ---
 
-<img alt="Alma linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/AlmaLinux_Icon_Logo.svg/1024px-AlmaLinux_Icon_Logo.svg.png?20211201021832" width="200"  />
+<img alt="Alma linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/1/13/AlmaLinux_Icon_Logo.svg" width="200"  />
 
 
 ## Introduction

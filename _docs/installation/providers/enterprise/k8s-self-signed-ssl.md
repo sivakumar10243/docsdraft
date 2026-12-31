@@ -12,7 +12,7 @@ description: "Create a self-signed SSL certificate with your own CA and install 
 ---
 
 
-<img alt="Ubuntu" src="https://raw.githubusercontent.com/kubernetes/kubernetes/7436ca32bc766ff202109a7541d2e7bb41ee7d13/logo/logo.svg" width="120" height="120" />
+<img alt="Kubernetes logo" src="https://raw.githubusercontent.com/kubernetes/kubernetes/7436ca32bc766ff202109a7541d2e7bb41ee7d13/logo/logo.svg" width="120" height="120" />
 
 
 

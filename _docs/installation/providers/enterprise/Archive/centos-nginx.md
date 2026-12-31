@@ -13,7 +13,7 @@ description: "Older guide to installing Faveo Helpdesk on CentOS 7 with the Ngin
 # Installing Faveo Helpdesk Freelancer, paid and Enterprise on CentOS 7 with nginx <!-- omit in toc -->
 
 
-<img alt="Ubuntu" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Centos-logo-light.svg/300px-Centos-logo-light.svg.png" width="200"  />
+<img class="logo-dark-text" alt="CentOS logo" src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Centos-logo-light.svg" width="200"  />
 
 Faveo can run on [CentOS 7 ](https://www.centos.org/download/).
 

@@ -14,7 +14,7 @@ description: "Learn how to install Faveo Self-Hosted Helpdesk on Windows using W
 
 <style>p>code, a>code, li>code, figcaption>code, td>code {background: #dedede;}</style>
 
-<img alt="Wamp" src="https://i.pinimg.com/originals/69/78/47/697847ca00eef7069db9aef07c602389.png" width="200"  /> 
+<img class="logo-dark-text" alt="Wamp" src="https://i.pinimg.com/originals/69/78/47/697847ca00eef7069db9aef07c602389.png" width="200"  /> 
 
 [<strong>Faveo Installation on Windows with Wamp Server</strong>](#Faveo-Installation-on-Windows-with-Wamp-Server)
 

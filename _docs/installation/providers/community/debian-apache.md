@@ -12,7 +12,7 @@ meta_title: "Faveo Community on Debian with Apache | Faveo Docs"
 description: "Install the Faveo Helpdesk Community Edition on Debian with the Apache web server, including packages, database, cron job and web server configuration."
 ---
 
-<img alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="96" height="100" />
+<img class="logo-dark-text" alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="96" height="100" />
 
 Faveo can run on Debian 11 (Bullseye), Debian 12 (Bookworm).
 

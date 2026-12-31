@@ -14,7 +14,7 @@ title: Faveo Installation on Windows with Apache Web Server
 
 
 
-<img alt="Apache" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Apache_HTTP_server_logo_%282019-present%29.svg/2560px-Apache_HTTP_server_logo_%282019-present%29.svg.png" width="200"  /> 
+<img class="logo-dark-text" alt="Apache" src="https://upload.wikimedia.org/wikipedia/commons/1/10/Apache_HTTP_server_logo_%282019-present%29.svg" width="200"  /> 
 
 [<strong>Faveo Installation on Windows with Apache Web Server</strong>](#Faveo-Installation-on-Windows-with-Apache-Web-Server)
 

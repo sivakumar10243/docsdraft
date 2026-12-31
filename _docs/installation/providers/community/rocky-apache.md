@@ -12,7 +12,7 @@ meta_title: "Faveo Community on Rocky Linux with Apache | Faveo Docs"
 description: "Install the Faveo Helpdesk Community Edition on Rocky Linux with the Apache web server, including packages, database, cron job and web server configuration."
 ---
 
-<img alt="Rocky OS Logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Rocky_Linux_wordmark.svg" width="200"  />
+<img class="logo-dark-text" alt="Rocky Linux logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Rocky_Linux_wordmark.svg" width="200"  />
 
 Faveo can run on [Rocky](https://rockylinux.org/download/).
 

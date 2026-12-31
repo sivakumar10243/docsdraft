@@ -13,7 +13,7 @@ description: "Install a paid SSL certificate for Faveo Helpdesk on Debian with N
 ---
 
 
-<img alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Debian-OpenLogo.svg/109px-Debian-OpenLogo.svg.png" width="120" height="120" />
+<img class="logo-dark-text" alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Debian-OpenLogo.svg" width="120" height="120" />
 
 ## Introduction
 

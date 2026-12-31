@@ -11,7 +11,7 @@ meta_title: "Install Faveo on RHEL 8 and 9 Apache | Faveo Docs"
 description: "Older guide to installing Faveo Helpdesk on RHEL 8 and 9 with the Apache web server."
 ---
 
-<img alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
+<img class="logo-dark-text" alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
 
 Faveo can run on [RHEL](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux).
 

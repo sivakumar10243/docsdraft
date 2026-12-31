@@ -12,7 +12,7 @@ meta_title: "Close Unsecured Ports with CSF | Faveo Docs"
 description: "Find open ports on your Linux server and close unsecured ones using ConfigServer Security & Firewall (CSF)."
 ---
 
-<img alt="Icon showing an unsecured channel" src="https://www.svgrepo.com/show/451509/channel-insecure.svg" width="100" height="90" />
+<img class="logo-dark-text" alt="Icon showing an unsecured channel" src="https://www.svgrepo.com/show/451509/channel-insecure.svg" width="100" height="90" />
 
 This document guides you on how to identify and disable unsecured ports on a Linux server using ConfigServer Security & Firewall (CSF). Closing unnecessary and insecure ports is vital for hardening your server’s security and reducing its vulnerability to attacks.
 

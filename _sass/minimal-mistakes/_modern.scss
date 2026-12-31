@@ -196,10 +196,12 @@ hr { border-top-color: var(--fv-border); }
   .header-link { display: none; }
   h1[id], h2[id], h3[id], h4[id], h5[id], h6[id] { cursor: pointer; }
 
-  img {
-    border-radius: $fv-radius-box;
-    border: 1px solid var(--fv-border);
-    box-shadow: var(--fv-shadow);
+  // Images are shown plain: no box, border or shadow
+  img,
+  a:not(.btn):hover img {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   blockquote {
@@ -538,4 +540,13 @@ input, textarea, select {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
+}
+
+/* ---------- Logos without a background ----------
+   logo-dark-text:  logo has dark text, so lighten it in the dark theme
+   logo-white-text: logo has white text, so darken it in the light theme */
+
+[data-theme="dark"] .page__content img.logo-dark-text,
+html:not([data-theme="dark"]) .page__content img.logo-white-text {
+  filter: invert(1) hue-rotate(180deg);
 }

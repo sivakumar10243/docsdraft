@@ -14,7 +14,7 @@ description: "Upgrade from PHP 8.2 to PHP 8.4 for Faveo Helpdesk on Ubuntu, Debi
 
 #  <!-- omit in toc -->
 
-<img alt="PHP" src="https://media.daily.dev/image/upload/s--necFnRUa--/f_auto/v1716104784/posts/ou00RvLB7" width="200" />
+<img class="logo-dark-text" alt="PHP" src="/assets/images/logos/php84.png" width="200" />
 
 ---
 

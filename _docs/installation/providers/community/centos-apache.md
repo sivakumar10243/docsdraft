@@ -11,7 +11,7 @@ description: "Install the Faveo Helpdesk Community Edition on CentOS 7 with the 
 ---
 # Installing Faveo Helpdesk Community on Cent OS 7 <!-- omit in toc -->
 
-<img alt="Cent OS Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Centos-logo-light.svg/300px-Centos-logo-light.svg.png" width="200"  />
+<img class="logo-dark-text" alt="CentOS logo" src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Centos-logo-light.svg" width="200"  />
 
 Faveo can run on [Cent OS 7 ](https://www.centos.org/download/).
 

@@ -13,7 +13,7 @@ description: "Older guide to installing Faveo Helpdesk on CentOS 8 Stream with t
 # Installing Faveo Helpdesk Freelancer, paid and Enterprise on Cent OS 8 Stream <!-- omit in toc -->
 
 
-<img alt="Centos-8-stream" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Centos-logo-light.svg/300px-Centos-logo-light.svg.png" width="200"  />
+<img class="logo-dark-text" alt="CentOS logo" src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Centos-logo-light.svg" width="200"  />
 
 Faveo can run on [CentOS-8-Stream](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Centos-logo-light.svg/300px-Centos-logo-light.svg.png).
 

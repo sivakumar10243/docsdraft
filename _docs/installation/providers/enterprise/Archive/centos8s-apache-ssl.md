@@ -13,7 +13,7 @@ description: "Install a free Let's Encrypt SSL certificate for Faveo on CentOS 8
 # Install LetsEncrypt SSL for Faveo on CentOS-8-Stream Running Apache Web Server <!-- omit in toc -->
 
 
-<img alt="CentOS-8-Stream OS Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Centos-logo-light.svg/300px-Centos-logo-light.svg.png"  width="200"  />
+<img class="logo-dark-text" alt="CentOS logo" src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Centos-logo-light.svg"  width="200"  />
 
 
 ## Introduction

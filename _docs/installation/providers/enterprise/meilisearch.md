@@ -11,7 +11,7 @@ title: Installing Meilisearch Driver for Faveo.
 meta_title: "Install Meilisearch for Faveo | Faveo Docs"
 description: "Install and configure Meilisearch for Faveo Helpdesk to enable search functionality in your self-hosted deployment."
 ---
-<img alt="Windows" src="https://assets-global.website-files.com/64c7a317aea92912392c0420/64e78fa96ece14d6a2632a57_Meilisearch_logo.webp" width="200"  />
+<img class="logo-dark-text" alt="Meilisearch logo" src="https://assets-global.website-files.com/64c7a317aea92912392c0420/64e78fa96ece14d6a2632a57_Meilisearch_logo.webp" width="200"  />
 
 - [<strong>Introduction :</strong>](#introduction-) 
     - [<strong>1. For Linux Server</strong>](#1-for-linux-server)

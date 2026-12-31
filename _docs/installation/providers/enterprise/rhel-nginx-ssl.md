@@ -14,7 +14,7 @@ description: "Install a free Let's Encrypt SSL certificate for Faveo on RHEL run
 # Install LetsEncrypt SSL for Faveo on RHEL OS Running NGINX Web Server <!-- omit in toc -->
 
 
-<img alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
+<img class="logo-dark-text" alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
 
 
 ## Introduction

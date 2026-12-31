@@ -11,7 +11,7 @@ meta_title: "Introduction to Agora Invoicing | Faveo Docs"
 description: "Learn about Agora Invoicing, an open-source billing system for software companies to manage invoices and subscriptions."
 ---
 
-<img alt="cPanel" src="https://www.agorainvoicing.com/wp-content/uploads/2018/11/agora-logo-2.png" width="200"  />
+<img alt="Agora Invoicing logo" src="https://www.agorainvoicing.com/wp-content/uploads/2018/11/agora-logo-2.png" width="200"  />
 
 ---
 

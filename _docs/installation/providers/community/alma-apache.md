@@ -12,7 +12,7 @@ meta_title: "Faveo Community on AlmaLinux with Apache | Faveo Docs"
 description: "Install the Faveo Helpdesk Community Edition on AlmaLinux with the Apache web server, including packages, database, cron job and web server configuration."
 ---
 
-<img alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Almalinux_logo.png" width="200"  />
+<img class="logo-dark-text" alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Almalinux_logo.png" width="200"  />
 
 Faveo can run on [Alma Linux](https://almalinux.org/).
 

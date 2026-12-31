@@ -11,7 +11,7 @@ title: "Setup Email Server for Faveo"
 meta_title: "Configure Email Server for Faveo | Faveo Docs"
 description: "Set up the email server for Faveo Helpdesk with this technical guide to email connectivity and server configuration."
 ---
-<img alt="ftp" src="https://www.freeiconspng.com/uploads/mail-server-icon-png-14.png" width="200"  />
+<img class="logo-dark-text" alt="ftp" src="https://www.freeiconspng.com/uploads/mail-server-icon-png-14.png" width="200"  />
 
 # Introduction: 
 Setting up your own email server on Ubuntu Server allows you to have complete control over your email communication without relying on third-party services. By following these instructions, you can bypass daily email limits and ensure reliable delivery for your business or personal needs.

@@ -12,7 +12,7 @@ meta_title: "Paid SSL for Faveo on RHEL Nginx | Faveo Docs"
 description: "Install a paid SSL certificate for Faveo Helpdesk on RHEL with Nginx, including certificate file locations and web server configuration."
 ---
 
-<img alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
+<img class="logo-dark-text" alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
 
 
 ## Introduction

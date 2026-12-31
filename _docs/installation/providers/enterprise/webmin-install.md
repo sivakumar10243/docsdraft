@@ -67,7 +67,7 @@ http://your-server-ip:10000
 Installing ConfigServer Security & Firewall (CSF) on Webmin
 ---
 
-<img alt="Windows" src="https://community.time4vps.com/uploads/editor/p2/mxdl93nqqtxy.png" width="500"  />
+<img alt="CSF firewall logo" src="https://community.time4vps.com/uploads/editor/p2/mxdl93nqqtxy.png" width="500"  />
 
 
   - [<strong> Preliminary requirements</strong>](#Preliminary-requirements)

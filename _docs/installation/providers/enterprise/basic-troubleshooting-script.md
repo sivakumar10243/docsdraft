@@ -12,7 +12,7 @@ meta_title: "Faveo Troubleshooting Script | Faveo Docs"
 description: "Diagnose common Faveo Helpdesk server and installation issues using the built-in troubleshooting script and diagnostic guide."
 ---
 
-<img alt="Troubleshoot" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2rxwH6YebmlMEZtIJSwDUehm2GRIMcwJalQ&s" width="200"  />
+<img class="logo-dark-text" alt="Troubleshoot" src="/assets/images/logos/troubleshooting.png" width="200"  />
 
 
 #### Troubleshooting Faveo Helpdesk via Bash Script for:

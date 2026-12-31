@@ -14,7 +14,7 @@ title: Installing Redis on Windows Server
 <img alt="Windows" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Windows_logo_and_wordmark_-_2021.svg/250px-Windows_logo_and_wordmark_-_2021.svg.png" width="200"  />   
 
 
-<img alt="Windows" src="https://upload.wikimedia.org/wikipedia/en/6/6b/Redis_Logo.svg" width="200"  /> 
+<img class="logo-dark-text" alt="Redis logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo-redis_%28old%29.svg" width="200"  /> 
 
 [<strong>Install Redis & Configure it with NSSM</strong>](#Install-Redis-&-Configure-it-with-NSSM)
 

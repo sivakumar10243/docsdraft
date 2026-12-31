@@ -14,7 +14,7 @@ description: "Install and configure Redis and Supervisor for Faveo Helpdesk on a
 
 <style>p>code, a>code, li>code, figcaption>code, td>code {background: #dedede;}</style>
 
-<img alt="Wamp" src="https://contabo.com/blog/wp-content/uploads/2019/11/Plesk-OBSIDIAN-logo_positive-1024x341.png" width="200"  /> 
+<img class="logo-dark-text" alt="Plesk logo" src="https://contabo.com/blog/wp-content/uploads/2019/11/Plesk-OBSIDIAN-logo_positive-1024x341.png" width="200"  /> 
 
 ## Introduction
 This document will list steps on how to install Redis, Supervisor and Worker for Faveo.

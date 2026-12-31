@@ -13,7 +13,7 @@ description: "Install a free Let's Encrypt SSL certificate for Faveo on AlmaLinu
 ---
 
 
-<img alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Almalinux_logo.png" width="200"  />
+<img class="logo-dark-text" alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Almalinux_logo.png" width="200"  />
 
 
 ## Introduction

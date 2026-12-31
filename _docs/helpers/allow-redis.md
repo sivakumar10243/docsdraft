@@ -12,7 +12,7 @@ meta_title: "Allow Redis for Network Discovery | Faveo Docs"
 description: "Allow the Faveo Network Discovery server to connect securely to the Redis database on your Faveo Helpdesk server, on Linux and Windows."
 ---
 
-<img alt="Redis" src="https://upload.wikimedia.org/wikipedia/en/6/6b/Redis_Logo.svg" width="200"  /> 
+<img class="logo-dark-text" alt="Redis logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Logo-redis_%28old%29.svg" width="200"  /> 
 
 
 - [<strong>Introduction :</strong>](#introduction)

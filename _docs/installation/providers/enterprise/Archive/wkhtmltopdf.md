@@ -11,7 +11,7 @@ title: How to Configure WKHTMLTOPDF for PDF Generation in Faveo Helpdesk
 meta_title: "Install wkhtmltopdf for Faveo | Faveo Docs"
 description: "Install wkhtmltopdf on Linux and Windows servers so that Faveo can create PDF ticket exports, invoices and reports."
 ---
-<img alt="Wkhtmltopdf" src="https://wkhtmltopdf.org/images/logo.png" width="200"  />
+<img class="logo-white-text" alt="Wkhtmltopdf" src="https://wkhtmltopdf.org/images/logo.png" width="200"  />
 
 # <strong>Introduction :</strong>
 This guide explains how to install and configure WKHTMLTOPDF specifically for generating PDFs within Faveo Helpdesk Enterprise.

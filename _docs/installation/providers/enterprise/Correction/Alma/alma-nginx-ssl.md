@@ -11,7 +11,7 @@ toc: true
 # Install LetsEncrypt SSL for Faveo on Alma Running NGINX Web Server <!-- omit in toc -->
 
 
-<img alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/AlmaLinux_Icon_Logo.svg/1024px-AlmaLinux_Icon_Logo.svg.png?20211201021832" width="200"  />
+<img alt="Alma Linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/1/13/AlmaLinux_Icon_Logo.svg" width="200"  />
 
 
 ## Introduction

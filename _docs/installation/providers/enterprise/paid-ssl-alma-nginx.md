@@ -12,7 +12,7 @@ meta_title: "Paid SSL for Faveo on AlmaLinux Nginx | Faveo Docs"
 description: "Install a paid SSL certificate for Faveo Helpdesk on AlmaLinux with Nginx, including certificate file locations and web server configuration."
 ---
 
-<img alt="Alma linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/AlmaLinux_Icon_Logo.svg/1024px-AlmaLinux_Icon_Logo.svg.png?20211201021832" width="100"  />
+<img alt="Alma linux Logo" src="https://upload.wikimedia.org/wikipedia/commons/1/13/AlmaLinux_Icon_Logo.svg" width="100"  />
 
 
 ## Introduction

@@ -11,7 +11,7 @@ toc: true
 # Install LetsEncrypt SSL for Faveo on Rocky OS Running NGINX Web Server <!-- omit in toc -->
 
 
-<img alt="Rocky OS Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Rocky_Linux_wordmark.svg/800px-Rocky_Linux_wordmark.svg.png" width="200"  />
+<img class="logo-dark-text" alt="Rocky Linux logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Rocky_Linux_wordmark.svg" width="200"  />
 
 
 ## Introduction

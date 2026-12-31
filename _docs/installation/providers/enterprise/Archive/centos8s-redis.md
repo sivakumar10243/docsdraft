@@ -12,7 +12,7 @@ description: "Install and configure Redis, Supervisor and the queue worker for F
 
 # Install and configure Redis, Supervisor and Worker for Faveo on CentOS-8-Stream <!-- omit in toc -->
 
-<img alt="Cent OS Logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Centos-logo-light.svg/300px-Centos-logo-light.svg.png" width="200"  />
+<img class="logo-dark-text" alt="CentOS logo" src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Centos-logo-light.svg" width="200"  />
 
 ## Introduction
 

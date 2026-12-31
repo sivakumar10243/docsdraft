@@ -12,7 +12,7 @@ meta_title: "Let's Encrypt SSL on Debian Nginx | Faveo Docs"
 description: "Install a free Let's Encrypt SSL certificate for Faveo on Debian running Nginx, and set up automatic renewal of the certificate."
 ---
 
-<img alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="100" height="100" />
+<img class="logo-dark-text" alt="debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="100" height="100" />
 
 ## Introduction
 This document will list on how to install LetsEncrypt SSL on Debian Running Nginx Web Server

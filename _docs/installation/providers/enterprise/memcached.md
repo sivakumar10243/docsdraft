@@ -11,7 +11,7 @@ title: Installing Memcached for Faveo
 meta_title: "Install Memcached for Faveo | Faveo Docs"
 description: "Set up Memcached for Faveo Helpdesk with installation instructions, server configuration and integration steps."
 ---
-<img alt="Memcached" src="https://cdn.icon-icons.com/icons2/2699/PNG/512/memcached_logo_icon_170963.png" width="200"  />
+<img alt="Memcached" src="/assets/images/logos/memcached.png" width="200"  />
 
 
 - [<strong>Introduction :</strong>](#introduction-) 

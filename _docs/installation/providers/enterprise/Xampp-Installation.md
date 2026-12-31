@@ -14,7 +14,7 @@ description: "Set up Faveo Helpdesk on Windows with XAMPP using this step-by-ste
 
 <style>p>code, a>code, li>code, figcaption>code, td>code {background: #dedede;}</style>
 
-<img alt="XAMPP logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Xampp_logo.svg/1280px-Xampp_logo.svg.png" width="200"  /> 
+<img class="logo-dark-text" alt="XAMPP logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Xampp_logo.svg/1280px-Xampp_logo.svg.png" width="200"  /> 
 
 [<strong>Faveo Installation on Windows with Xampp Server</strong>](#Faveo-Installation-on-Windows-with-Xampp-Server)
 

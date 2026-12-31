@@ -15,7 +15,7 @@ description: "Deploy Faveo Self-Hosted Helpdesk using Docker with this step-by-s
 
 # Faveo Helpdesk on Docker - Installation Guide   <!-- omit in toc -->
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/960px-Docker_%28container_engine%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Docker" width="220"/>
+<img class="logo-dark-text" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/960px-Docker_%28container_engine%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Docker" width="220"/>
 
 This guide explains how to install **Faveo Helpdesk** (paid editions) on Docker with the installer **`faveo-run.sh`**: every way to run it, every option, what is required, what the installer does, and what happens when something goes wrong.
 

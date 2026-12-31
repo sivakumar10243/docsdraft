@@ -11,7 +11,7 @@ title: "ConfigServer Security & Firewall  installation on Webmin"
 meta_title: "Install CSF Firewall on Webmin | Faveo Docs"
 description: "Install the ConfigServer Security & Firewall (CSF) module in Webmin and configure the firewall for your Linux server."
 ---
-<img alt="Windows" src="https://community.time4vps.com/uploads/editor/p2/mxdl93nqqtxy.png" width="500"  />
+<img alt="CSF firewall logo" src="https://community.time4vps.com/uploads/editor/p2/mxdl93nqqtxy.png" width="500"  />
 
 
   - [<strong> Preliminary requirements</strong>](#Preliminary-requirements)

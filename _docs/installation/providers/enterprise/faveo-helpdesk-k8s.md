@@ -11,7 +11,7 @@ meta_title: "Deploy Faveo on Kubernetes | Faveo Docs"
 description: "Deploy Faveo Helpdesk on managed Kubernetes with configuration steps for ingress, SSL, databases and application services."
 ---
 # Deploying Faveo Helpdesk on managed Kubernetes Cluster <!-- omit in toc -->
-<img src="https://support.faveohelpdesk.com/uploads/2021/kubernetes-logo.png" alt="Kubernetes logo" width="300"/>
+<img class="logo-dark-text" src="https://support.faveohelpdesk.com/uploads/2021/kubernetes-logo.png" alt="Kubernetes logo" width="300"/>
 
 # Introduction
 

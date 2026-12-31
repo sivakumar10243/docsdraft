@@ -12,7 +12,7 @@ meta_title: "Apache Security Hardening | Faveo Docs"
 description: "Harden the Apache web server for Faveo by hiding server details, disabling TRACE and directory listing, and adding security headers."
 ---
 
-<img alt="Apache" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7ZgLOdo0TtCe4GOWoPmYEhyXY-ax2iILAzizZbFomQl-K7PNJh-i_Q8syiwIlR0Bfw1A&usqp=CAU" width="180"/>
+<img alt="Apache" src="/assets/images/logos/apache-hardening.png" width="180"/>
 
 The web server has a crucial role in web-based applications. Since most of us leave it to the default configuration, it can leak sensitive data regarding the web server.
 

@@ -11,7 +11,7 @@ title: Install and configure Redis, Supervisor and Worker for Faveo on RHEL OS
 ---
 
 
-<img alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
+<img class="logo-dark-text" alt="Rhel OS Logo" src="https://1000logos.net/wp-content/uploads/2021/04/Red-Hat-logo.png" width="200"  />
 
 ## Introduction
 

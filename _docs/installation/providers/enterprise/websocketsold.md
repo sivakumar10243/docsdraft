@@ -12,7 +12,7 @@ meta_title: "Faveo WebSockets with Socket.IO | Faveo Docs"
 description: "Older guide to enabling WebSockets in Faveo Helpdesk with Socket.IO and Pusher settings. Newer versions use Laravel Reverb."
 ---
 
-<img alt="MeshCentral" src="https://www.svgrepo.com/show/354553/websocket.svg" width="170" height="150" />
+<img class="logo-dark-text" alt="WebSocket logo" src="https://www.svgrepo.com/show/354553/websocket.svg" width="170" height="150" />
 
 
 ## Introduction:

@@ -15,7 +15,7 @@ description: "Install Faveo Helpdesk on Debian with the Nginx web server. Covers
 #  <!-- omit in toc -->
 
 
-<img alt="Debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="100" height="100" />
+<img class="logo-dark-text" alt="Debian" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Debian_logo.png" width="100" height="100" />
 
 Faveo can run on Debian 11(Bullseye), Debian 12 (Bookworm).
 

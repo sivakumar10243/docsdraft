@@ -16,7 +16,7 @@ description: "Download and install MySQL 8.0 on Windows Server for Faveo Helpdes
 <img alt="Windows" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Windows_logo_and_wordmark_-_2021.svg/250px-Windows_logo_and_wordmark_-_2021.svg.png" width="200"  /> 
 
 
-<img alt="mysql" src="https://upload.wikimedia.org/wikipedia/fr/thumb/6/62/MySQL.svg/3840px-MySQL.svg.png" width="200"  />
+<img class="logo-dark-text" alt="mysql" src="https://upload.wikimedia.org/wikipedia/fr/thumb/6/62/MySQL.svg/3840px-MySQL.svg.png" width="200"  />
 
 [<strong>Install MySQL 8.0 on Windows Server</strong>](#Install-MySQL-8.0-on-Windows-Server)
 

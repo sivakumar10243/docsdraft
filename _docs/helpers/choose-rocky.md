@@ -12,7 +12,7 @@ meta_title: "Install Faveo on Rocky Linux | Faveo Docs"
 description: "Step-by-step guide to installing Faveo Helpdesk on Rocky Linux with Apache or Nginx for self-hosted deployments."
 ---
 
-<img alt="Rocky OS Logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Rocky_Linux_wordmark.svg" width="200"  />
+<img class="logo-dark-text" alt="Rocky Linux logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Rocky_Linux_wordmark.svg" width="200"  />
 
 Faveo can run on [Rocky](https://rockylinux.org/download/).
 

@@ -13,7 +13,7 @@ description: "Install and configure Redis, Supervisor and the queue worker for F
 ---
 
 
-<img alt="Rocky OS Logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Rocky_Linux_wordmark.svg" width="200"  />
+<img class="logo-dark-text" alt="Rocky Linux logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Rocky_Linux_wordmark.svg" width="200"  />
 
 ## Introduction
 
