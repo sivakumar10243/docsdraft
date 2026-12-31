@@ -24,16 +24,11 @@ description: "Install and deploy Faveo Self-Hosted Helpdesk on Linux, Windows, D
 }
 .button1 {background-color: #4CAF50;} /* Green */
 .button2 {background-color: #F70A0A;} /* Red */
-.NEW {background-color: #FFF933;} /* yellow */
 </style>
 
 # Faveo Installation Guide
 
 Everything you need to install, deploy, configure and maintain Faveo Self-Hosted across various operating systems and server environments.
-
-## Browse the Guides
-
-{% include home-cards.html %}
 
 ## About Faveo
 
@@ -50,6 +45,10 @@ Faveo offers self-hosted and cloud deployment options, giving organizations the 
 
 [Find out more >>](https://www.faveohelpdesk.com){: .btn .btn--info}
 
+## Browse the Guides
+
+{% include home-cards.html %}
+
 ## Installation Documentation
 
 Explore step-by-step technical guides for installing and configuring Faveo across Linux, Windows, Docker and Kubernetes environments.
@@ -62,31 +61,6 @@ Explore step-by-step technical guides for installing and configuring Faveo acros
 - [One click installers](#one-click-installers)
 - [Installation via scripts](#installation-via-scripts)
 - [Help](#help)
-
-
-## How To's <button class="button NEW"><b>NEW</b></button>
-- Upgrade to PHP 8.4 [click here](/docs/installation/providers/enterprise/php84-upgrade/)
-- Upgrade to PHP 8.2 [click here](/docs/installation/providers/enterprise/php82-upgrade/)
-- Upgrade to PHP 8.1 [click here](/docs/installation/providers/enterprise/php-upgrade/)
-- Migrate or Clone Faveo Helpdesk [click here](/docs/installation/providers/enterprise/generic-migration/)
-- Install Wkhtmltopdf [click here](/docs/installation/providers/enterprise/wkhtmltopdf/)
-- Faveo Backup Script [click here](/docs/installation/providers/enterprise/backup-script/)
-- UrBackup Tool [click here](/docs/installation/providers/enterprise/backup-tool/)
-- Custom Domain for Faveo Cloud [click here](/docs/helper/cname)
-- Resolve SSL Error for Linux [click here](/docs/installation/providers/enterprise/ssl-error/)
-- Install Meilisearch for Faveo [click here](/docs/installation/providers/enterprise/meilisearch/)
-- Install Memcached for Faveo [click here](/docs/installation/providers/enterprise/memcached/)
-- Enable Websockets for Faveo [click here](/docs/installation/providers/enterprise/websockets/)
-- Install MongoDB for Elea AI Assistant [click here](/docs/installation/providers/enterprise/mongodb/)
-- Set up the Elea Voice Bot service for Twilio [click here](/docs/installation/providers/enterprise/elea-voice-bot/)
-- Setup Email Server for Faveo [click here](/docs/helpers/email-server/)
-- Configure LDAPS for Faveo [click here](/docs/helpers/ldaps/)
-- Secure Server for security implications [click here](/docs/helpers/server-hardening/home)
-- Install Node for Graphical reports [click here](/docs/helpers/node)
-- Install NATS Server for Agent Software [click here](/docs/helpers/nats)
-- Troubleshooting script [click here](/docs/installation/providers/enterprise/basic-troubleshooting-script)
-- DB SSL and Encryption Setup [click here](/docs/installation/providers/enterprise/db-ssl-encryption)
-- MeshCentral for Agent Remote Access [click here](/docs/helpers/meshcentral/)
 
 
 <a id="markdown-requirements" name="requirements"></a>

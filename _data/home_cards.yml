@@ -68,6 +68,8 @@
       url: /docs/helpers/meshcentral/
     - title: "Custom domain"
       url: /docs/helper/cname/
+    - title: "Wkhtmltopdf"
+      url: /docs/installation/providers/enterprise/wkhtmltopdf/
 
 - title: "Security & SSL"
   text: "Protect your server, data and logins"
@@ -88,6 +90,10 @@
       url: /docs/helpers/choose-php/
     - title: "Automated backup"
       url: /docs/helpers/choose-backup/
+    - title: "Backup script"
+      url: /docs/installation/providers/enterprise/backup-script/
+    - title: "UrBackup"
+      url: /docs/installation/providers/enterprise/backup-tool/
     - title: "Migrate or clone"
       url: /docs/installation/providers/enterprise/generic-migration/
 
