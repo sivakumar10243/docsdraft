@@ -192,17 +192,9 @@ hr { border-top-color: var(--fv-border); }
 
   h3 { font-size: 1.2rem; margin-top: 1.75em; }
 
-  // Link to a heading: a small # on mouse over, instead of the word "Permalink"
-  .header-link {
-    color: var(--fv-muted);
-    font-weight: 500;
-    text-decoration: none;
-
-    &::before { content: "#"; }
-    i, svg { display: none; }
-    &:hover { color: $primary-color; }
-    &:focus { opacity: 1 !important; }
-  }
+  // Permalinks: nothing is shown; clicking the heading itself opens its link
+  .header-link { display: none; }
+  h1[id], h2[id], h3[id], h4[id], h5[id], h6[id] { cursor: pointer; }
 
   img {
     border-radius: $fv-radius-box;

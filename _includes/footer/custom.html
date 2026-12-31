@@ -22,10 +22,12 @@
       });
     });
 
-    // Heading links: no "Permalink" tooltip on mouse over
-    document.addEventListener('mouseover', function (e) {
-      var link = e.target.closest && e.target.closest('.header-link');
-      if (link) link.removeAttribute('title');
+    // Permalinks: clicking a heading puts its link in the address bar
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest || e.target.closest('a, button') || String(window.getSelection())) return;
+      var heading = e.target.closest('.page__content :is(h1, h2, h3, h4, h5, h6)[id]');
+      var link = heading && heading.querySelector('.header-link');
+      if (link) link.click();
     });
 
     // Sidebar: bring the current page into view when it is below the fold
