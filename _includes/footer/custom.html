@@ -22,6 +22,12 @@
       });
     });
 
+    // Heading links: no "Permalink" tooltip on mouse over
+    document.addEventListener('mouseover', function (e) {
+      var link = e.target.closest && e.target.closest('.header-link');
+      if (link) link.removeAttribute('title');
+    });
+
     // Sidebar: bring the current page into view when it is below the fold
     var sidebar = document.querySelector('.sidebar.sticky');
     var currentPage = sidebar && sidebar.querySelector('a.active');
