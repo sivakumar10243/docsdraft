@@ -685,7 +685,7 @@ html:not([data-theme="dark"]) .page__content img.logo-white-text {
       &:hover {
         background: var(--fv-nav-hover-bg);
         color: var(--fv-nav-hover-text);
-        text-decoration: none;
+        text-decoration: none !important; /* stronger than the general link underline */
 
         &::before { left: 0.6rem; }
       }

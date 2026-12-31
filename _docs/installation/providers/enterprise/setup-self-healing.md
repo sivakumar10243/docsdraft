@@ -4,7 +4,7 @@ type: docs
 permalink: /docs/installation/providers/enterprise/setup-self-healing/
 redirect_from:
   - /theme-setup/
-last_modified_at: 2026-09-21
+last_modified_at: 2026-12-31
 last_modified_by: Sivakumar C
 toc: true
 title: Self-Healing Setup Script
@@ -40,6 +40,7 @@ Below are step-by-step instructions to get it running on your server.
 - [Alternative: Skip the questions with flags](#alternative-skip-the-questions-with-flags)
   - [Full list of options](#full-list-of-options)
 - [Preview before committing (optional)](#preview-before-committing-optional)
+- [Enable or edit notifications later](#enable-or-edit-notifications-later)
 - [Adding another app later](#adding-another-app-later)
 - [Removing it](#removing-it)
 
@@ -170,6 +171,84 @@ sudo ./setup-self-healing.sh --dry-run
 ```
 
 ---
+
+## Enable or edit notifications later
+
+You can turn notifications on, change them or turn them off at any time. You
+do not need to install the script again.
+
+**1. Open the settings file:**
+
+```bash
+sudo nano /etc/self-healing/config.conf
+```
+
+**2. Change the lines you need:**
+
+```bash
+EXISTING_SLACK_WEBHOOK="https://hooks.slack.com/services/..."
+EXISTING_GOOGLECHAT_WEBHOOK=""
+EXISTING_EMAIL_TO="you@example.com"
+EXISTING_EMAIL_FROM="self-healing@example.com"
+COOLDOWN_SECONDS="1800"
+DISK_COOLDOWN_SECONDS="1800"
+```
+
+| Setting | What it does |
+|---|---|
+| `EXISTING_SLACK_WEBHOOK` | Slack webhook URL that receives the alerts |
+| `EXISTING_GOOGLECHAT_WEBHOOK` | Google Chat webhook URL that receives the alerts |
+| `EXISTING_EMAIL_TO` | Email address that receives the alerts |
+| `EXISTING_EMAIL_FROM` | "From" address for email alerts |
+| `COOLDOWN_SECONDS` | Minimum time between repeat "still down" alerts, in seconds |
+| `DISK_COOLDOWN_SECONDS` | Minimum time between repeat disk space alerts, in seconds |
+
+- **To turn a channel on or change it**, put the new value between the quotes.
+- **To turn a channel off**, leave the quotes empty, for example
+  `EXISTING_SLACK_WEBHOOK=""`.
+- You can use Slack, Google Chat and email at the same time.
+
+Save the file. The new notification settings are used from the next alert, so
+no restart is needed.
+
+**3. For email alerts only, make sure the `mail` command is installed:**
+
+Debian / Ubuntu:
+
+```bash
+sudo apt install -y mailutils
+```
+
+RHEL / CentOS / AlmaLinux / Rocky:
+
+```bash
+sudo dnf install -y mailx
+```
+
+On RHEL 9, AlmaLinux 9 and Rocky 9 or later, the package is called `s-nail`:
+
+```bash
+sudo dnf install -y s-nail
+```
+
+The server must also be able to send email.
+
+**4. Send a test notification:**
+
+```bash
+sudo /usr/local/bin/self-healing-notify.sh test-alert RECOVERED 0 "Test message"
+```
+
+You should receive a "RESOLVED: test-alert" message on every channel you turned
+on. If nothing arrives, check the log for the reason:
+
+```bash
+sudo tail -n 20 /var/log/self-healing/events.log
+```
+
+> **Note:** Edit this file instead of running the script again with options. A
+> new run with options also starts monitoring every supported service that is
+> running, including the ones you answered **No** to during setup.
 
 ## Adding another app later
 
