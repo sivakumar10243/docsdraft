@@ -656,7 +656,8 @@ html:not([data-theme="dark"]) .page__content img.logo-white-text {
 
     a {
       display: block;
-      padding: 0.4rem 0.5rem;
+      position: relative;
+      padding: 0.4rem 0.4rem 0.4rem 1.6rem;
       border-radius: $border-radius;
       color: var(--fv-text);
       font-size: 0.88rem;
@@ -664,11 +665,11 @@ html:not([data-theme="dark"]) .page__content img.logo-white-text {
       line-height: 1.4;
       text-decoration: none;
 
-      /* Arrow after each guide name; the no-break space keeps it with the last word */
-      &::after {
-        content: "\00a0\2192";
-        position: relative;
-        left: 0;
+      /* Arrow before each guide name; long names wrap in line with the text */
+      &::before {
+        content: "\2192";
+        position: absolute;
+        left: 0.4rem;
         color: var(--fv-primary);
         font-weight: 700;
         transition: left 0.15s ease;
@@ -679,7 +680,7 @@ html:not([data-theme="dark"]) .page__content img.logo-white-text {
         color: var(--fv-nav-hover-text);
         text-decoration: none !important; /* stronger than the general link underline */
 
-        &::after { left: 0.2rem; }
+        &::before { left: 0.55rem; }
       }
     }
   }
