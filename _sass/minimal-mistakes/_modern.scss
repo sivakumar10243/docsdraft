@@ -551,7 +551,7 @@ html:not([data-theme="dark"]) .page__content img.logo-white-text {
   filter: invert(1) hue-rotate(180deg);
 }
 
-/* ---------- Footer: social logos, Sitemap and Feed links ---------- */
+/* ---------- Footer: links with logos ---------- */
 
 .page__footer-follow .social-icons {
   display: flex;
@@ -559,7 +559,7 @@ html:not([data-theme="dark"]) .page__content img.logo-white-text {
   align-items: center;
   gap: 0.25rem 1.25rem;
 
-  li { text-transform: none; }
+  li { display: inline-flex; align-items: center; text-transform: none; }
   li + li:before { content: none; }
 
   a {
@@ -571,19 +571,4 @@ html:not([data-theme="dark"]) .page__content img.logo-white-text {
   }
 
   .social-logo { width: 1.1rem; height: 1.1rem; fill: currentColor; }
-}
-
-.page__footer-copyright {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1.25rem;
-}
-
-.page__footer-links {
-  display: inline-flex;
-  gap: 1.25rem;
-
-  a { font-weight: 600; }
 }
