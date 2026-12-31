@@ -11,7 +11,7 @@ title: Installing DynamoDB for Faveo.
 meta_title: "Install DynamoDB Local for Faveo | Faveo Docs"
 description: "Install and run DynamoDB Local on your server for use with Faveo Helpdesk."
 ---
-<img alt="DynamoDB" src="https://insightsoftware.com/wp-content/uploads/2022/12/DynamoDB-ODBC-Driver.png" width="200"  />
+<img alt="DynamoDB logo" src="/assets/images/logos/dynamodb.svg" width="120" />
 
 ## Introduction:
 Amazon DynamoDB is a fast and flexible NoSQL database service for all applications that require consistent single-digit millisecond latency at any scale. It is a fully managed database that supports both document and key-value data models. 

@@ -12,7 +12,7 @@ meta_title: "Set Up MeshCentral for Faveo | Faveo Docs"
 description: "Configure MeshCentral for remote access through Faveo agents with this installation and server integration guide."
 ---
 
-<img alt="MeshCentral" src="https://repository-images.githubusercontent.com/101663032/a0f76700-4b4f-11eb-981e-ee7eea9fddf2" width="200"/>
+<img alt="MeshCentral logo" src="/assets/images/logos/meshcentral.png" width="130" />
 
 
 ## Introduction:

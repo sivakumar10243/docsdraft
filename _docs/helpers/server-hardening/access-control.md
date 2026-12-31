@@ -12,7 +12,7 @@ meta_title: "SSH Access Control on Linux | Faveo Docs"
 description: "Control which IP addresses can reach your Linux server over SSH using hosts.allow, hosts.deny and SSH daemon settings."
 ---
 
-<img alt="ssh" src="https://www.redeszone.net/app/uploads-redeszone.net/2020/04/clave-ssh-windows.jpg?x=480&y=375&quality=40" width="200" height="90" />
+<img alt="SSH access" src="/assets/images/logos/ssh.svg" width="180" />
 
 This guide explains how to configure SSH access controls on Linux servers using `/etc/hosts.allow` and `/etc/hosts.deny`. It also covers additional SSH daemon settings to enhance security. The steps apply to both APT-based (Ubuntu, Debian) and YUM-based (Alma,Centos,Rocky,RHEL) systems.
 

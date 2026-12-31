@@ -16,7 +16,7 @@ description: "Install and configure ConfigServer Security & Firewall (CSF) on De
 
 This guide provides step-by-step instructions for installing and configuring ConfigServer Security & Firewall (CSF) on a server.
 
-<img alt="CSF firewall logo" src="https://community.time4vps.com/uploads/editor/p2/mxdl93nqqtxy.png" width="500"  />
+<img alt="CSF firewall logo" src="/assets/images/logos/csf.png" width="300" />
 
 - [<strong>Introduction :</strong>](#introduction-) 
     - [<strong>1. CSF Installation</strong>](#1-csf-installation)
