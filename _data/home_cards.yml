@@ -1,5 +1,6 @@
 # Cards on the home page (shown by _includes/home-cards.html).
 # To add a guide, copy a "- title / url" pair under the right card.
+# "wide: true" makes a card use the full row.
 # "badge" is optional and shows a small label next to the link.
 
 - title: "Linux Installation"
@@ -46,9 +47,49 @@
     - title: "Network Discovery on Docker"
       url: /docs/installation/providers/enterprise/faveo-nd-docker/
 
-- title: "Services & Add-ons"
-  text: "Extra services that work with Faveo"
+- title: "Upgrade, Backup & Migration"
+  text: "Keep Faveo up to date and your data safe"
+  icon: '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" />'
+  links:
+    - title: "Upgrade PHP"
+      url: /docs/helpers/choose-php/
+    - title: "Automated backup"
+      url: /docs/helpers/choose-backup/
+    - title: "Backup script"
+      url: /docs/installation/providers/enterprise/backup-script/
+    - title: "UrBackup"
+      url: /docs/installation/providers/enterprise/backup-tool/
+    - title: "Migrate or clone"
+      url: /docs/installation/providers/enterprise/generic-migration/
+
+- title: "Security & SSL"
+  text: "Protect your server, data and logins"
+  icon: '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" />'
+  links:
+    - title: "Secure your server"
+      url: /docs/helpers/server-hardening/home
+    - title: "Database SSL and encryption"
+      url: /docs/installation/providers/enterprise/db-ssl-encryption
+    - title: "LDAPS"
+      url: /docs/helpers/ldaps/
+
+- title: "Troubleshooting & Support"
+  text: "Find and fix problems, or ask for help"
+  icon: '<circle cx="12" cy="12" r="10" /><path d="m4.93 4.93 4.24 4.24" /><path d="m14.83 9.17 4.24-4.24" /><path d="m14.83 14.83 4.24 4.24" /><path d="m9.17 14.83-4.24 4.24" /><circle cx="12" cy="12" r="4" />'
+  links:
+    - title: "Troubleshooting script"
+      url: /docs/installation/providers/enterprise/basic-troubleshooting-script/
+    - title: "Self-healing script"
+      url: /docs/installation/providers/enterprise/setup-self-healing/
+    - title: "SSL errors on Linux"
+      url: /docs/installation/providers/enterprise/ssl-error/
+    - title: "Contact support"
+      url: https://support.faveohelpdesk.com/
+
+- title: "Add-ons, Services & Elea AI"
+  text: "Extra services, integrations and the Elea AI assistant"
   icon: '<path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2" /><rect x="14" y="2" width="8" height="8" rx="1" />'
+  wide: true
   links:
     - title: "WebSockets"
       url: /docs/installation/providers/enterprise/websockets/
@@ -70,51 +111,7 @@
       url: /docs/helper/cname/
     - title: "Wkhtmltopdf"
       url: /docs/installation/providers/enterprise/wkhtmltopdf/
-
-- title: "Security & SSL"
-  text: "Protect your server, data and logins"
-  icon: '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" />'
-  links:
-    - title: "Secure your server"
-      url: /docs/helpers/server-hardening/home
-    - title: "Database SSL and encryption"
-      url: /docs/installation/providers/enterprise/db-ssl-encryption
-    - title: "LDAPS"
-      url: /docs/helpers/ldaps/
-
-- title: "Upgrade, Backup & Migration"
-  text: "Keep Faveo up to date and your data safe"
-  icon: '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" />'
-  links:
-    - title: "Upgrade PHP"
-      url: /docs/helpers/choose-php/
-    - title: "Automated backup"
-      url: /docs/helpers/choose-backup/
-    - title: "Backup script"
-      url: /docs/installation/providers/enterprise/backup-script/
-    - title: "UrBackup"
-      url: /docs/installation/providers/enterprise/backup-tool/
-    - title: "Migrate or clone"
-      url: /docs/installation/providers/enterprise/generic-migration/
-
-- title: "Elea AI"
-  text: "Set up the AI assistant and voice bot"
-  icon: '<path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" />'
-  links:
-    - title: "MongoDB for Elea"
+    - title: "MongoDB for Elea AI"
       url: /docs/installation/providers/enterprise/mongodb/
-    - title: "Voice bot with Twilio"
+    - title: "Elea voice bot (Twilio)"
       url: /docs/installation/providers/enterprise/elea-voice-bot/
-
-- title: "Troubleshooting & Support"
-  text: "Find and fix problems, or ask for help"
-  icon: '<circle cx="12" cy="12" r="10" /><path d="m4.93 4.93 4.24 4.24" /><path d="m14.83 9.17 4.24-4.24" /><path d="m14.83 14.83 4.24 4.24" /><path d="m9.17 14.83-4.24 4.24" /><circle cx="12" cy="12" r="4" />'
-  links:
-    - title: "Troubleshooting script"
-      url: /docs/installation/providers/enterprise/basic-troubleshooting-script/
-    - title: "Self-healing script"
-      url: /docs/installation/providers/enterprise/setup-self-healing/
-    - title: "SSL errors on Linux"
-      url: /docs/installation/providers/enterprise/ssl-error/
-    - title: "Contact support"
-      url: https://support.faveohelpdesk.com/

@@ -1,5 +1,5 @@
 <div class="home-cards">
-{% for card in site.data.home_cards %}<div class="home-card">
+{% for card in site.data.home_cards %}<div class="home-card{% if card.wide %} home-card--wide{% endif %}">
 <div class="home-card__head">
 <span class="home-card__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{ card.icon }}</svg></span>
 <div>
