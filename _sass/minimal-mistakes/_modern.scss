@@ -192,7 +192,8 @@ hr { border-top-color: var(--fv-border); }
 
   h3 { font-size: 1.2rem; margin-top: 1.75em; }
 
-  .header-link { color: var(--fv-muted); }
+  // The theme adds a "Permalink" link beside every heading; not wanted here
+  .header-link { display: none; }
 
   img {
     border-radius: $fv-radius-box;
@@ -524,3 +525,16 @@ input, textarea, select {
 }
 
 .back-to-top { color: var(--fv-muted); }
+
+// Text meant only for screen readers (the theme expects this style from Font Awesome)
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
