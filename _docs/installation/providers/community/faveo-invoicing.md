@@ -5,6 +5,7 @@ permalink: /docs/installation/providers/community/faveo-invoicing/
 redirect_from:
   - /theme-setup/
 last_modified_at: 2026-12-31
+last_modified_by: Sivakumar C
 toc: true
 title: "Introduction to Faveo Invoicing"
 meta_title: "Introduction to Faveo Invoicing | Faveo Docs"
@@ -37,7 +38,7 @@ To run Faveo Invoicing your host just needs a couple of things:
 
 The installation steps of Faveo Invoicing are same as that of **Faveo Helpdesk Community**. Follow the below installation guides till step 8 (Step 9 for Ubuntu) to install Faveo Invoicing on:
 
-> **Important:** These guides install **PHP 8.1**, but Faveo Invoicing needs **PHP 8.4 or later**. When you follow them, use PHP 8.4 in place of 8.1 in the commands and file paths (for example, `php8.4` instead of `php8.1`), and choose **MySQL 8.0** as the database.
+> **Important:** Choose **MySQL 8.0** as the database when you follow these guides.
 
 * [Ubuntu with Apache](/docs/installation/providers/community/ubuntu-apache)
 * [Ubuntu with NGINX](/docs/installation/providers/community/ubuntu-nginx)

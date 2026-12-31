@@ -4,8 +4,8 @@ type: docs
 permalink: /docs/installation/providers/enterprise/paid-ssl-debian-nginx/
 redirect_from:
   - /theme-setup/
-last_modified_at: 2025-06-13
-last_modified_by: Sivakumar
+last_modified_at: 2026-12-31
+last_modified_by: Sivakumar C
 toc: true
 title: Install Paid SSL for Faveo on Debain
 meta_title: "Paid SSL for Faveo on Debian Nginx | Faveo Docs"
@@ -56,7 +56,7 @@ server {
 
     location ~ \.php$ {
                include snippets/fastcgi-php.conf;
-               fastcgi_pass unix:/var/run/php/php8.1-fpm.sock;
+               fastcgi_pass unix:/var/run/php/php8.4-fpm.sock;
                fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
                include fastcgi_params;
     }

@@ -4,8 +4,8 @@ type: docs
 permalink: /docs/helpers/ldaps/
 redirect_from:
   - /theme-setup/
-last_modified_at: 2024-07-23
-last_modified_by: Mohammad_Asif
+last_modified_at: 2026-12-31
+last_modified_by: Sivakumar C
 toc: true
 title: "LDAPS Self-Signed Certificate Trust Configuration"
 meta_title: "Configure LDAPS for Faveo | Faveo Docs"
@@ -183,7 +183,7 @@ openssl s_client -connect ldap.demo.com:636 -showcerts
 
 Copy the certificate from <code><b>-----BEGIN CERTIFICATE-----</b></code> to <code><b>-----END CERTIFICATE-----</b></code> and save it to a file, e.g., ldap.crt.
 
-Save the <code><b>ldap.crt</b></code> file inside php folder <code><b>C:\php8.1</b></code> 
+Save the <code><b>ldap.crt</b></code> file inside php folder <code><b>C:\php8.4</b></code> 
 
 **b. Install the Certificate:**
 
@@ -193,16 +193,16 @@ Install the Certificate for both <code><b>Current User</b></code>  and <code><b>
 
 **c. Create System Environment Variable:**
 
-Create a file ldap.conf inside php folder i.e, <code><b>C:\php8.1\ldap.conf</b></code>
+Create a file ldap.conf inside php folder i.e, <code><b>C:\php8.4\ldap.conf</b></code>
 
 The Content of ldap.conf file is the path of ldap.crt file as shown below:
 ```
-TLS_CACERT C:\php8.1\ldap.crt
+TLS_CACERT C:\php8.4\ldap.crt
 ```
 
 Now Create a System Environment Variable <code><b>LDAPCONF</b></code> and pass the value as the path of ldap.crt file
 ```
-C:\php8.1\ldap.conf
+C:\php8.4\ldap.conf
 ``` 
 
 Open Command Prompt and Verify the saved Environment Variable Path by running below command:

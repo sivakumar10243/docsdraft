@@ -4,8 +4,8 @@ type: docs
 permalink: /docs/installation/providers/enterprise/plesk-redis/
 redirect_from:
   - /theme-setup/
-last_modified_at: 2023-11-3
-last_modified_by: TamilSelvan_M
+last_modified_at: 2026-12-31
+last_modified_by: Sivakumar C
 toc: true
 title: Redis Installation on Ubuntu with Plesk Panel
 meta_title: "Install Redis on Ubuntu with Plesk | Faveo Docs"
@@ -56,7 +56,7 @@ Pick a editor of your choice copy the following and replace <code><b>"–DOMAINN
 ```bash
 [program:faveo-Horizon]
 process_name=%(program_name)s
-command=/opt/plesk/php/8.1/bin/php /var/www/vhosts/"–DOMAINNAME–"/httpdocs/artisan horizon
+command=/opt/plesk/php/8.4/bin/php /var/www/vhosts/"–DOMAINNAME–"/httpdocs/artisan horizon
 autostart=true
 autorestart=true
 user=root

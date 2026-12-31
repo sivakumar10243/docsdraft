@@ -4,8 +4,8 @@ type: docs
 permalink: /docs/installation/providers/enterprise/plesk-ubuntu/
 redirect_from:
   - /theme-setup/
-last_modified_at: 2023-11-3
-last_modified_by: TamilSelvan_M
+last_modified_at: 2026-12-31
+last_modified_by: Sivakumar C
 toc: true
 title: Faveo Installation on Ubuntu with Plesk Panel
 meta_title: "Install Faveo on Ubuntu with Plesk | Faveo Docs"
@@ -22,7 +22,7 @@ description: "Install Faveo Helpdesk on Ubuntu with the Plesk panel, including d
 
   - [<strong> 1. Plesk Installation </strong>](#1)
   - [<strong> 2. Adding Domains </strong>](#2)
-  - [<strong> 3. Configure the PHP 8.1 </strong>](#3)
+  - [<strong> 3. Configure the PHP 8.4 </strong>](#3)
   - [<strong> 4. Setup the database </strong>](#6)
   - [<strong> 5. Scheduling Tasks </strong>](#7)
   - [<strong> 6. Redis Installation </strong>](#8)
@@ -65,7 +65,7 @@ Go to <b>Websites & Domains > domain name > Files</b>.
 
 
 <a id="3" name="3"></a>
-## 3. Configure the PHP 8.1
+## 3. Configure the PHP 8.4
 
 ### 3.a. Switch PHP Versions
 
@@ -89,7 +89,7 @@ Step 4: Go to <b>Websites & Domains > Hosting Settings > PHP version</b>.
 
 <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/php-version.png" alt="Plesk domain dashboard with PHP highlighted" style=" width:600px">
 
-Step 5: Now select the <code><b>PHP Version 8.1.X</b></code>, then scroll down and press <code><b>OK</b></code>:
+Step 5: Now select the <code><b>PHP Version 8.4.X</b></code>, then scroll down and press <code><b>OK</b></code>:
 
 <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/change-php-version.png" alt="Plesk PHP settings with version and performance values highlighted" style=" width:600px">
 
@@ -99,7 +99,7 @@ Go to <b>Tools & Settings > PHP Settings</b>
 
 <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/php-settings.png" alt="Plesk Tools &amp; Settings page with PHP Settings highlighted" style=" width:600px">
 
-Click on the required PHP handler, for example, <code><b>8.1.X FPM application</b></code>
+Click on the required PHP handler, for example, <code><b>8.4.X FPM application</b></code>
 
 <img src="https://raw.githubusercontent.com/ladybirdweb/faveo-server-images/master/_docs/installation/providers/enterprise/plesk-images/fpm-application.png" alt="Plesk PHP handlers with the 8.1 FPM application highlighted" style=" width:600px">
 
@@ -164,7 +164,7 @@ Fill in the Command text field with the cron command
 Pick a editor of your choice copy the following and replace <code><b>"–DOMAINNAME–"</b></code> 
 
 ```bash
-/opt/plesk/php/8.1/bin/php /var/www/vhosts/"–DOMAINNAME"–/httpdocs/artisan schedule:run 2>&1
+/opt/plesk/php/8.4/bin/php /var/www/vhosts/"–DOMAINNAME"–/httpdocs/artisan schedule:run 2>&1
 ```
 
 Click <code><b>Add task</b></code> and set specify Run parameter to <code><b>Cron style</b></code>.
